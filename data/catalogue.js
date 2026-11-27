@@ -1,0 +1,893 @@
+/* Généré par scripts/construire_site.py — ne pas éditer à la main. */
+window.LOGOS = [
+ {
+  "id": "armoiries-maroc",
+  "element": "armoiries-maroc",
+  "variante": "couleur",
+  "categorie": "royaume",
+  "description": "Armoiries du Royaume (couleur)",
+  "formats": {
+   "svg": {
+    "kb": 223.5
+   },
+   "pdf": {
+    "kb": 60.0
+   },
+   "png": {
+    "kb": 1066.3,
+    "px": "1719x1752"
+   },
+   "nb": {
+    "kb": 526.8
+   }
+  }
+ },
+ {
+  "id": "armoiries-maroc-filigrane",
+  "element": "armoiries-maroc",
+  "variante": "filigrane pâle",
+  "categorie": "royaume",
+  "description": "Armoiries en gris très clair — filigrane / fond de page",
+  "formats": {
+   "png": {
+    "kb": 263.6,
+    "px": "900x920"
+   },
+   "nb": {
+    "kb": 206.8
+   }
+  }
+ },
+ {
+  "id": "royaume-maroc-entete-ar-fr-tifinagh",
+  "element": "armoiries-maroc",
+  "variante": "en-tête armoiries + texte trilingue",
+  "categorie": "royaume",
+  "description": "Armoiries + « المملكة المغربية / Royaume du Maroc / ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⵍⵎⵖⵔⵉⴱ » (horizontal)",
+  "formats": {
+   "png": {
+    "kb": 91.6,
+    "px": "703x261"
+   },
+   "nb": {
+    "kb": 52.4
+   }
+  }
+ },
+ {
+  "id": "drapeau-maroc",
+  "element": "drapeau-maroc",
+  "variante": "standard",
+  "categorie": "royaume",
+  "description": "Drapeau du Maroc",
+  "formats": {
+   "svg": {
+    "kb": 0.9
+   },
+   "pdf": {
+    "kb": 144.1
+   },
+   "png": {
+    "kb": 29.7,
+    "px": "2000x1300"
+   },
+   "nb": {
+    "kb": 15.9
+   }
+  }
+ },
+ {
+  "id": "carte-maroc",
+  "element": "carte-maroc",
+  "variante": "silhouette",
+  "categorie": "royaume",
+  "description": "Carte du Maroc (silhouette rouge, intégrité territoriale)",
+  "formats": {
+   "svg": {
+    "kb": 3.8
+   },
+   "pdf": {
+    "kb": 627.5
+   },
+   "png": {
+    "kb": 33.2,
+    "px": "1657x1761"
+   },
+   "nb": {
+    "kb": 23.2
+   }
+  }
+ },
+ {
+  "id": "carte-maroc-regions",
+  "element": "carte-maroc",
+  "variante": "12 régions",
+  "categorie": "royaume",
+  "description": "Carte du Maroc avec les 12 régions",
+  "formats": {
+   "svg": {
+    "kb": 29.3
+   },
+   "pdf": {
+    "kb": 706.1
+   },
+   "png": {
+    "kb": 81.9,
+    "px": "1656x1760"
+   },
+   "nb": {
+    "kb": 49.8
+   }
+  }
+ },
+ {
+  "id": "carte-maroc-etoile",
+  "element": "carte-maroc",
+  "variante": "avec étoile",
+  "categorie": "royaume",
+  "description": "Carte du Maroc rouge avec l'étoile verte",
+  "formats": {
+   "png": {
+    "kb": 92.5,
+    "px": "1955x2043"
+   },
+   "nb": {
+    "kb": 46.5
+   }
+  }
+ },
+ {
+  "id": "ms-embleme",
+  "element": "ministere-sante",
+  "variante": "emblème seul",
+  "categorie": "ministere-sante",
+  "description": "Emblème MS seul (carré bleu, croissant, vague) — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 7.2
+   },
+   "pdf": {
+    "kb": 3.0
+   },
+   "png": {
+    "kb": 39.2,
+    "px": "1194x1092"
+   },
+   "nb": {
+    "kb": 24.1
+   }
+  }
+ },
+ {
+  "id": "msps-logo-vertical",
+  "element": "ministere-sante",
+  "variante": "vertical trilingue",
+  "categorie": "ministere-sante",
+  "description": "Logo MSPS : emblème + texte arabe / tifinagh / français dessous — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 183.2
+   },
+   "pdf": {
+    "kb": 33.9
+   },
+   "png": {
+    "kb": 258.3,
+    "px": "1736x1415"
+   },
+   "nb": {
+    "kb": 159.6
+   }
+  }
+ },
+ {
+  "id": "msps-logo-horizontal",
+  "element": "ministere-sante",
+  "variante": "horizontal trilingue",
+  "categorie": "ministere-sante",
+  "description": "Logo MSPS horizontal : texte trilingue à gauche, emblème à droite",
+  "formats": {
+   "png": {
+    "kb": 50.9,
+    "px": "875x199"
+   },
+   "nb": {
+    "kb": 29.0
+   }
+  }
+ },
+ {
+  "id": "ms-entete-royaume-bleu",
+  "element": "ministere-sante",
+  "variante": "bandeau Royaume, ancien nom",
+  "categorie": "ministere-sante",
+  "description": "Bandeau d'en-tête bleu : Royaume du Maroc / Ministère de la Santé + armoiries (ancien nom)",
+  "formats": {
+   "png": {
+    "kb": 225.0,
+    "px": "1564x288"
+   },
+   "nb": {
+    "kb": 103.2
+   }
+  }
+ },
+ {
+  "id": "msps-entete-royaume",
+  "element": "ministere-sante",
+  "variante": "bandeau Royaume + MSPS",
+  "categorie": "ministere-sante",
+  "description": "Bandeau d'en-tête : Royaume du Maroc / Ministère de la Santé et de la Protection sociale + armoiries",
+  "formats": {
+   "png": {
+    "kb": 105.1,
+    "px": "1209x193"
+   },
+   "nb": {
+    "kb": 55.0
+   }
+  }
+ },
+ {
+  "id": "chu-mohammed-vi-embleme",
+  "element": "chu-mohammed-vi",
+  "variante": "vertical grand",
+  "categorie": "chu-marrakech",
+  "description": "CHU Mohammed VI Marrakech — palmier + nom (vertical, grand)",
+  "formats": {
+   "png": {
+    "kb": 258.2,
+    "px": "724x863"
+   },
+   "nb": {
+    "kb": 117.0
+   }
+  }
+ },
+ {
+  "id": "chu-mohammed-vi-paysage",
+  "element": "chu-mohammed-vi",
+  "variante": "horizontal",
+  "categorie": "chu-marrakech",
+  "description": "CHU Mohammed VI — palmier + nom ar/fr (horizontal)",
+  "formats": {
+   "png": {
+    "kb": 185.1,
+    "px": "1004x498"
+   },
+   "nb": {
+    "kb": 94.4
+   }
+  }
+ },
+ {
+  "id": "chu-mohammed-vi-entete-msps",
+  "element": "chu-mohammed-vi",
+  "variante": "bandeau Royaume + MSPS + CHU",
+  "categorie": "chu-marrakech",
+  "description": "Bandeau Royaume + MSPS + CHU Mohammed VI (ar/fr, très large)",
+  "formats": {
+   "png": {
+    "kb": 77.8,
+    "px": "1044x202"
+   },
+   "nb": {
+    "kb": 45.0
+   }
+  }
+ },
+ {
+  "id": "chu-mohammed-vi-portrait",
+  "element": "chu-mohammed-vi",
+  "variante": "portrait petit",
+  "categorie": "chu-marrakech",
+  "description": "CHU Mohammed VI — version portrait (petite, 180 px)",
+  "formats": {
+   "png": {
+    "kb": 29.5,
+    "px": "163x246"
+   },
+   "nb": {
+    "kb": 14.4
+   }
+  }
+ },
+ {
+  "id": "hopital-ibn-tofail-entete",
+  "element": "hopital-ibn-tofail",
+  "variante": "en-tête",
+  "categorie": "chu-marrakech",
+  "description": "En-tête Hôpital Ibn Tofail (CHU Mohammed VI)",
+  "formats": {
+   "png": {
+    "kb": 53.1,
+    "px": "690x141"
+   },
+   "nb": {
+    "kb": 28.5
+   }
+  }
+ },
+ {
+  "id": "radiologie-ibn-tofail-hit",
+  "element": "hopital-ibn-tofail",
+  "variante": "service imagerie HIT",
+  "categorie": "chu-marrakech",
+  "description": "Service Imagerie Médicale HIT (Ibn Tofail) — petit, 192 px",
+  "formats": {
+   "png": {
+    "kb": 17.2,
+    "px": "189x67"
+   },
+   "nb": {
+    "kb": 8.9
+   }
+  }
+ },
+ {
+  "id": "fmpm-uca-couleur",
+  "element": "fmpm",
+  "variante": "palmes + texte, horizontal",
+  "categorie": "fmpm-uca",
+  "description": "FMPM + UCA (palmes cuivre + texte ar/fr, horizontal)",
+  "formats": {
+   "png": {
+    "kb": 387.4,
+    "px": "1709x696"
+   },
+   "nb": {
+    "kb": 174.0
+   }
+  }
+ },
+ {
+  "id": "fmpm-nouveau-logo",
+  "element": "fmpm",
+  "variante": "nouveau logo, séparateur vertical",
+  "categorie": "fmpm-uca",
+  "description": "FMPM + UCA, nouvelle version vectorielle (palmes cuivre, MARRAKECH, séparateur vertical, texte ar/fr)",
+  "formats": {
+   "svg": {
+    "kb": 52.8
+   },
+   "pdf": {
+    "kb": 30.2
+   },
+   "png": {
+    "kb": 183.5,
+    "px": "2400x969"
+   },
+   "nb": {
+    "kb": 120.3
+   }
+  }
+ },
+ {
+  "id": "fmpm-texte-bleu",
+  "element": "fmpm",
+  "variante": "texte bleu seul",
+  "categorie": "fmpm-uca",
+  "description": "FMPM texte seul ar/fr en bleu",
+  "formats": {
+   "png": {
+    "kb": 280.9,
+    "px": "1744x899"
+   },
+   "nb": {
+    "kb": 109.6
+   }
+  }
+ },
+ {
+  "id": "fmpm-uca-encadre",
+  "element": "fmpm",
+  "variante": "cartouche arrondi",
+  "categorie": "fmpm-uca",
+  "description": "FMPM + UCA avec cadre arrondi (petit, 339 px)",
+  "formats": {
+   "png": {
+    "kb": 37.4,
+    "px": "345x159"
+   },
+   "nb": {
+    "kb": 16.9
+   }
+  }
+ },
+ {
+  "id": "fmpm-palmes-texte-bleu-cartouche-gris",
+  "element": "fmpm",
+  "variante": "palmes cuivre + texte bleu, cartouche gris",
+  "categorie": "fmpm-uca",
+  "description": "FMPM + UCA : palmes cuivre, MARRAKECH, texte ar/fr bleu dans un cartouche gris clair à barre verticale bleue",
+  "formats": {
+   "png": {
+    "kb": 267.4,
+    "px": "974x388"
+   },
+   "nb": {
+    "kb": 110.7
+   }
+  }
+ },
+ {
+  "id": "uca-universite-cadi-ayyad",
+  "element": "universite-cadi-ayyad",
+  "variante": "vertical",
+  "categorie": "fmpm-uca",
+  "description": "Université Cadi Ayyad Marrakech — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 39.8
+   },
+   "pdf": {
+    "kb": 10.5
+   },
+   "png": {
+    "kb": 109.9,
+    "px": "949x1191"
+   },
+   "nb": {
+    "kb": 67.1
+   }
+  }
+ },
+ {
+  "id": "oms-fr",
+  "element": "oms",
+  "variante": "français",
+  "categorie": "international",
+  "description": "OMS — Organisation mondiale de la Santé (français)",
+  "formats": {
+   "svg": {
+    "kb": 18.9
+   },
+   "png": {
+    "kb": 185.7,
+    "px": "2612x700"
+   },
+   "nb": {
+    "kb": 134.7
+   }
+  }
+ },
+ {
+  "id": "who-en",
+  "element": "oms",
+  "variante": "anglais",
+  "categorie": "international",
+  "description": "WHO — World Health Organization (anglais) — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 105.5
+   },
+   "pdf": {
+    "kb": 30.5
+   },
+   "png": {
+    "kb": 104.5,
+    "px": "1199x385"
+   },
+   "nb": {
+    "kb": 68.1
+   }
+  }
+ },
+ {
+  "id": "ordre-medecins-embleme",
+  "element": "ordre-medecins",
+  "variante": "emblème doré",
+  "categorie": "organismes-sante",
+  "description": "Conseil National de l'Ordre des Médecins — emblème doré — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 154.4
+   },
+   "pdf": {
+    "kb": 43.4
+   },
+   "png": {
+    "kb": 259.2,
+    "px": "1202x1204"
+   },
+   "nb": {
+    "kb": 138.2
+   }
+  }
+ },
+ {
+  "id": "ordre-medecins-bandeau",
+  "element": "ordre-medecins",
+  "variante": "bandeau ar/fr",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins — bandeau ar/fr + armoiries",
+  "formats": {
+   "png": {
+    "kb": 19.1,
+    "px": "586x81"
+   },
+   "nb": {
+    "kb": 11.9
+   }
+  }
+ },
+ {
+  "id": "croissant-rouge-marocain",
+  "element": "croissant-rouge-marocain",
+  "variante": "standard",
+  "categorie": "organismes-sante",
+  "description": "Croissant-Rouge Marocain — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 50.1
+   },
+   "pdf": {
+    "kb": 15.6
+   },
+   "png": {
+    "kb": 179.2,
+    "px": "1190x1190"
+   },
+   "nb": {
+    "kb": 99.9
+   }
+  }
+ },
+ {
+  "id": "ligue-lutte-tuberculose",
+  "element": "ligue-lutte-tuberculose",
+  "variante": "standard",
+  "categorie": "organismes-sante",
+  "description": "Ligue Marocaine de Lutte contre la Tuberculose — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 43.2
+   },
+   "pdf": {
+    "kb": 10.0
+   },
+   "png": {
+    "kb": 69.7,
+    "px": "1199x852"
+   },
+   "nb": {
+    "kb": 45.1
+   }
+  }
+ },
+ {
+  "id": "cts-centre-transfusion-sanguine",
+  "element": "centre-transfusion-sanguine",
+  "variante": "générique",
+  "categorie": "organismes-sante",
+  "description": "Centre (Régional) de Transfusion Sanguine — générique, sans nom de ville — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 96.2
+   },
+   "pdf": {
+    "kb": 21.6
+   },
+   "png": {
+    "kb": 170.3,
+    "px": "1160x1224"
+   },
+   "nb": {
+    "kb": 109.3
+   }
+  }
+ },
+ {
+  "id": "cts-errachidia",
+  "element": "centre-transfusion-sanguine",
+  "variante": "Errachidia",
+  "categorie": "organismes-sante",
+  "description": "Centre Régional de Transfusion Sanguine Errachidia — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 95.5
+   },
+   "pdf": {
+    "kb": 33.9
+   },
+   "png": {
+    "kb": 93.7,
+    "px": "930x1205"
+   },
+   "nb": {
+    "kb": 61.6
+   }
+  }
+ },
+ {
+  "id": "fondation-mohammed-v",
+  "element": "fondation-mohammed-v",
+  "variante": "standard",
+  "categorie": "organismes-sante",
+  "description": "Fondation Mohammed V pour la Solidarité — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 93.6
+   },
+   "pdf": {
+    "kb": 24.6
+   },
+   "png": {
+    "kb": 102.6,
+    "px": "560x1201"
+   },
+   "nb": {
+    "kb": 56.0
+   }
+  }
+ },
+ {
+  "id": "far-forces-armees-royales",
+  "element": "far",
+  "variante": "écusson",
+  "categorie": "militaire",
+  "description": "Forces Armées Royales (écusson) — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 103.0
+   },
+   "pdf": {
+    "kb": 30.9
+   },
+   "png": {
+    "kb": 231.3,
+    "px": "725x1185"
+   },
+   "nb": {
+    "kb": 119.7
+   }
+  }
+ },
+ {
+  "id": "hopital-militaire-marrakech",
+  "element": "hopital-militaire-marrakech",
+  "variante": "écusson + texte",
+  "categorie": "militaire",
+  "description": "Hôpital Militaire Marrakech — écusson + texte",
+  "formats": {
+   "png": {
+    "kb": 101.0,
+    "px": "928x417"
+   },
+   "nb": {
+    "kb": 51.6
+   }
+  }
+ },
+ {
+  "id": "hopital-militaire-marrakech-v2",
+  "element": "hopital-militaire-marrakech",
+  "variante": "avec anneaux",
+  "categorie": "militaire",
+  "description": "Hôpital Militaire Marrakech — variante (écusson avec anneaux)",
+  "formats": {
+   "png": {
+    "kb": 116.2,
+    "px": "919x455"
+   },
+   "nb": {
+    "kb": 57.0
+   }
+  }
+ },
+ {
+  "id": "faculte-pharmacie-paris-saclay",
+  "element": "faculte-pharmacie-paris-saclay",
+  "variante": "standard",
+  "categorie": "autres",
+  "description": "Faculté de Pharmacie — Université Paris-Saclay",
+  "formats": {
+   "svg": {
+    "kb": 19.7
+   },
+   "png": {
+    "kb": 83.4,
+    "px": "2040x397"
+   },
+   "nb": {
+    "kb": 54.2
+   }
+  }
+ },
+ {
+  "id": "banque-populaire",
+  "element": "banque-populaire",
+  "variante": "standard",
+  "categorie": "autres",
+  "description": "Banque Populaire du Maroc — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 45.7
+   },
+   "pdf": {
+    "kb": 13.2
+   },
+   "png": {
+    "kb": 50.5,
+    "px": "1202x593"
+   },
+   "nb": {
+    "kb": 33.8
+   }
+  }
+ },
+ {
+  "id": "ministere-transition-numerique",
+  "element": "ministere-transition-numerique",
+  "variante": "en-tête",
+  "categorie": "autres",
+  "description": "Ministère de la Transition numérique et de la Réforme de l'Administration (en-tête)",
+  "formats": {
+   "svg": {
+    "kb": 590.2
+   },
+   "png": {
+    "kb": 297.4,
+    "px": "1629x603"
+   },
+   "nb": {
+    "kb": 151.0
+   }
+  }
+ },
+ {
+  "id": "ministere-jeunesse-culture-communication",
+  "element": "ministere-jeunesse-culture-communication",
+  "variante": "blanc, fond sombre",
+  "categorie": "autres",
+  "description": "Ministère de la Jeunesse, de la Culture et de la Communication (blanc, pour fond sombre)",
+  "formats": {
+   "svg": {
+    "kb": 274.7
+   },
+   "png": {
+    "kb": 217.4,
+    "px": "1632x592"
+   },
+   "nb": {
+    "kb": 132.0
+   }
+  }
+ },
+ {
+  "id": "region-marrakech-safi-embleme",
+  "element": "region-marrakech-safi",
+  "variante": "emblème seul",
+  "categorie": "region-marrakech-safi",
+  "description": "Région Marrakech-Safi — emblème (rosace bleue/orange) seul",
+  "formats": {
+   "png": {
+    "kb": 12.1,
+    "px": "336x366"
+   },
+   "nb": {
+    "kb": 9.1
+   }
+  }
+ },
+ {
+  "id": "region-marrakech-safi-vertical",
+  "element": "region-marrakech-safi",
+  "variante": "vertical ar/fr",
+  "categorie": "region-marrakech-safi",
+  "description": "Région Marrakech-Safi — emblème + « جهة مراكش أسفي / Région Marrakech Safi » dessous",
+  "formats": {
+   "png": {
+    "kb": 97.8,
+    "px": "341x428"
+   },
+   "nb": {
+    "kb": 43.8
+   }
+  }
+ },
+ {
+  "id": "region-marrakech-safi-horizontal",
+  "element": "region-marrakech-safi",
+  "variante": "horizontal trilingue",
+  "categorie": "region-marrakech-safi",
+  "description": "Région Marrakech-Safi — texte ar/tifinagh/fr + emblème à droite (petit, 297 px)",
+  "formats": {
+   "png": {
+    "kb": 28.8,
+    "px": "297x77"
+   },
+   "nb": {
+    "kb": 15.0
+   }
+  }
+ },
+ {
+  "id": "drapeau-region-marrakech-safi",
+  "element": "drapeau-region-marrakech-safi",
+  "variante": "standard",
+  "categorie": "region-marrakech-safi",
+  "description": "Drapeau de la Région Marrakech-Safi — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 12.2
+   },
+   "pdf": {
+    "kb": 5.1
+   },
+   "png": {
+    "kb": 44.9,
+    "px": "2000x1333"
+   },
+   "nb": {
+    "kb": 23.8
+   }
+  }
+ },
+ {
+  "id": "armoiries-ville-marrakech",
+  "element": "armoiries-ville-marrakech",
+  "variante": "grandes armoiries",
+  "categorie": "region-marrakech-safi",
+  "description": "Grandes armoiries de la ville de Marrakech (couronne, Koutoubia) — vectoriel",
+  "formats": {
+   "svg": {
+    "kb": 178.2
+   },
+   "pdf": {
+    "kb": 27.0
+   },
+   "png": {
+    "kb": 289.1,
+    "px": "822x1600"
+   },
+   "nb": {
+    "kb": 154.5
+   }
+  }
+ },
+ {
+  "id": "almoquim-association-medecins-residents-marrakech",
+  "element": "almoquim",
+  "variante": "badge rond",
+  "categorie": "associations",
+  "description": "ALMOQUIM (المقيم) — Association des Médecins Résidents de Marrakech — badge rond vectoriel : illustration et textes tracés, anneaux en cercles exacts, rosace marocaine redessinée en traits continus sur la géométrie mesurée de l'original",
+  "formats": {
+   "svg": {
+    "kb": 107.3
+   },
+   "pdf": {
+    "kb": 56.1
+   },
+   "png": {
+    "kb": 517.8,
+    "px": "1992x1992"
+   },
+   "nb": {
+    "kb": 270.1
+   }
+  }
+ },
+ {
+  "id": "amima-association-medecins-internes-marrakech",
+  "element": "amima",
+  "variante": "badge rond",
+  "categorie": "associations",
+  "description": "A.M.I.M.A — Association des Médecins Internes de Marrakech (جمعية الأطباء الداخليين بمراكش) — badge rond — vectorisé (tracé depuis JPG 447 agrandi ×4) ; couleurs aplaties",
+  "formats": {
+   "svg": {
+    "kb": 108.9
+   },
+   "pdf": {
+    "kb": 58.4
+   },
+   "png": {
+    "kb": 357.2,
+    "px": "2000x2000"
+   },
+   "nb": {
+    "kb": 184.0
+   }
+  }
+ }
+];
