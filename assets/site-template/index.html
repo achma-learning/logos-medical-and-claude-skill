@@ -158,7 +158,9 @@ footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);f
   function size(kb){return kb>=1024?(kb/1024).toFixed(1)+" Mo":Math.round(kb)+" Ko";}
 
   LOGOS.forEach(function(l){
-    l._t = norm([l.id,l.element,pretty(l.element),ALIAS[l.element]||"",l.variante,CATS[l.categorie]||l.categorie,l.description].join(" "));
+    // synonymes des variantes noir & blanc (id en -nb) : ALIAS est par élément, pas par variante
+    var nb = /-nb$/.test(l.id) ? "noir et blanc n&b nb impression black and white bw أبيض وأسود" : "";
+    l._t = norm([l.id,l.element,pretty(l.element),ALIAS[l.element]||"",l.variante,CATS[l.categorie]||l.categorie,l.description,nb].join(" "));
   });
 
   // catégories
