@@ -1,6 +1,6 @@
 ---
 name: logos-officiels-maroc
-description: Bibliothèque de 48 logos marocains optimisés (PNG transparent + SVG/PDF vectoriels quand disponibles) — armoiries, drapeau et carte du Maroc, Région Marrakech-Safi (logo, drapeau) et armoiries de la ville de Marrakech, Ministère de la Santé / MSPS, CHU Mohammed VI et Hôpital Ibn Tofail, FMPM, Université Cadi Ayyad, associations AMIMA (médecins internes) et ALMOQUIM (médecins résidents) de Marrakech, OMS/WHO, Ordre des Médecins, Croissant-Rouge, Centre de Transfusion Sanguine, Fondation Mohammed V, FAR et Hôpital Militaire Marrakech — avec un script qui remet le logo demandé en PNG téléchargeable, plus les générateurs PDF des formulaires de la Préfecture de Marrakech (cessation/reprise de service, note de stage 5ème année). À utiliser DÈS que l'utilisateur demande, cite ou a besoin d'un logo, d'un emblème, des armoiries, d'un en-tête officiel, d'une page de garde, d'une attestation, d'un formulaire ou d'une lettre à en-tête — même s'il a joint son propre fichier.
+description: Bibliothèque de 53 logos marocains optimisés (PNG transparent + SVG/PDF vectoriels quand disponibles) — armoiries, drapeau et carte du Maroc, Région Marrakech-Safi (logo, drapeau) et armoiries de la ville de Marrakech, Ministère de la Santé / MSPS, CHU Mohammed VI et Hôpital Ibn Tofail, FMPM, Université Cadi Ayyad, associations AMIMA (médecins internes) et ALMOQUIM (médecins résidents) de Marrakech, OMS/WHO, Ordre des Médecins, Croissant-Rouge, Centre de Transfusion Sanguine, Fondation Mohammed V, FAR et Hôpital Militaire Avicenne de Marrakech — avec un script qui remet le logo demandé en PNG téléchargeable, plus les générateurs PDF des formulaires de la Préfecture de Marrakech (cessation/reprise de service, note de stage 5ème année). À utiliser DÈS que l'utilisateur demande, cite ou a besoin d'un logo, d'un emblème, des armoiries, d'un en-tête officiel, d'une page de garde, d'une attestation, d'un formulaire ou d'une lettre à en-tête — même s'il a joint son propre fichier.
 ---
 
 # Logos officiels marocains + formulaires MS Marrakech
@@ -77,6 +77,7 @@ Chaque entrée = un **élément** (organisme) + une **variante** ; un élément 
 | ministere-sante | horizontal trilingue | `msps-logo-horizontal` | png 875x199 |
 | ministere-sante | bandeau Royaume, ancien nom | `ms-entete-royaume-bleu` | png 1564x288 |
 | ministere-sante | bandeau Royaume + MSPS | `msps-entete-royaume` | png 1209x193 |
+| ministere-sante | bandeau trilingue centré (tifinagh · armoiries · arabe, « Royaume du Maroc » entre filets) | `msps-entete-trilingue-centre` | svg, pdf, png 2399x864 |
 | ministere-sante | emblème seul — noir & blanc | `ms-embleme-nb` | svg, pdf, png 1020x932 |
 | ministere-sante | vertical trilingue — noir & blanc | `msps-logo-vertical-nb` | svg, pdf, png 1655x1349 |
 | ministere-sante | horizontal trilingue — noir & blanc | `msps-logo-horizontal-nb` | png 875x199 |
@@ -99,6 +100,8 @@ Chaque entrée = un **élément** (organisme) + une **variante** ; un élément 
 | fmpm | palmes + texte, horizontal | `fmpm-uca-couleur` | png 1709x696 |
 | fmpm | texte bleu seul | `fmpm-texte-bleu` | png 1744x899 |
 | fmpm | cartouche arrondi | `fmpm-uca-encadre` | png 345x159 |
+| fmpm | nouveau logo, séparateur vertical | `fmpm-nouveau-logo` | svg, pdf, png 2400x969 |
+| fmpm | palmes cuivre + texte bleu, cartouche gris | `fmpm-palmes-texte-bleu-cartouche-gris` | png 974x388 |
 | universite-cadi-ayyad | vertical | `uca-universite-cadi-ayyad` | svg, pdf, png 949x1191 |
 
 ### Associations médicales (Marrakech)
@@ -134,6 +137,8 @@ Chaque entrée = un **élément** (organisme) + une **variante** ; un élément 
 | far | écusson | `far-forces-armees-royales` | svg, pdf, png 725x1185 |
 | hopital-militaire-marrakech | écusson + texte | `hopital-militaire-marrakech` | png 928x417 |
 | hopital-militaire-marrakech | avec anneaux | `hopital-militaire-marrakech-v2` | png 919x455 |
+| hopital-militaire-marrakech | badge rond Avicenne ar/fr | `hopital-militaire-marrakech-badge-avicenne` | svg, pdf, png 2000x2000 |
+| hopital-militaire-marrakech | écusson à caducée | `hopital-militaire-marrakech-ecusson-caducee` | svg, pdf, png 976x1400 |
 
 ### Autres
 
@@ -164,7 +169,17 @@ Sources où chercher (dans cet ordre) : site officiel de l'organisme (version à
 2. **Nouvelle variante d'un élément existant** (cas le plus courant) : réutiliser son `element` exact, choisir une `variante` courte et distinctive (ex. « vertical bleu », « bandeau 2024 », « arabe seul ») et un `id` = `<element>-<variante-en-slug>`. Vérifier d'abord avec `--apercu` que ce n'est pas un doublon visuel d'une variante déjà présente (même dessin, simple différence de taille → garder la meilleure résolution, ne pas ajouter).
    **Nouvel élément** : nouvel `element` en slug (nom de l'organisme).
    Fichiers : `assets/logos/<categorie>/<id>.<ext>` ; entrée dans `catalogue.json` (`element`, `variante`, `id`, `categorie`, `description`, `fichiers` avec `px` pour le PNG).
-3. Régénérer `catalogue.png` (`python3 scripts/planche_catalogue.py`), mettre à jour le tableau ci-dessus et celui du `README.md`, cocher la ligne correspondante dans `to-add.md` du dépôt et la déplacer dans « Fait », puis repackager : `./build.sh` à la racine du dépôt (vérifie que `assets/`, `catalogue.json`, `SKILL.md` et `README.md` listent les mêmes logos, puis crée `dist/logos-officiels-maroc.zip`).
+3. Régénérer `catalogue.png` (`python3 scripts/planche_catalogue.py`), mettre à jour le tableau ci-dessus et celui du `README.md`, cocher la ligne correspondante dans `to-add.md` du dépôt et la déplacer dans « Fait », puis repackager : `./build.sh` à la racine du dépôt (vérifie que `assets/`, `catalogue.json`, `SKILL.md` et `README.md` listent les mêmes logos, puis crée `dist/logos-officiels-maroc.zip`). Enfin reconstruire le site (section suivante).
+
+## Site web des logos (index.html + data/) — hors ligne et en ligne
+
+`python3 scripts/construire_site.py <dossier>` construit un site statique à partir de `assets/catalogue.json` (gabarit : `assets/site-template/`) :
+`index.html`, `manifest.json`, `sw.js`, `icons/`, `data/catalogue.js` et les images **séparées par format** : `data/png/`, `data/svg/`, `data/pdf/`, `data/png-nb/` (N&B pour impression). Recherche sans accents + synonymes, filtre par catégorie, fond d'aperçu (damier/blanc/sombre/bleu), téléchargement par format.
+- ⚠️ Le script **efface entièrement** `<dossier>` avant de le reconstruire : ne jamais lui donner la racine du dépôt. Dans le dépôt, utiliser `outils/publier_site.sh` (construit dans un dossier temporaire puis copie le site à la racine, servie par GitHub Pages).
+- **Hors ligne** : double-clic sur `index.html` (catalogue chargé par `<script>`, pas de `fetch` → marche en `file://`).
+- **En ligne** : héberger le dossier tel quel (GitHub Pages…) ; le service worker met tout en cache à la 1re visite (PWA installable). La version du cache (`sw.js`) est un hash du contenu : elle change d'elle-même à chaque reconstruction qui modifie un fichier.
+- **Après chaque ajout de logo** (catalogue.json mis à jour) : relancer le script, puis republier le dossier. Les noms d'affichage et synonymes de recherche sont dans les tables `NAMES` / `ALIAS` de `assets/site-template/index.html` — y ajouter le nouvel élément s'il est nouveau.
+- Pas de redimensionnement ni de N&B calculé dans le navigateur (canvas bloqué en `file://`) : le N&B est précalculé ; pour une largeur précise, utiliser `donner_logo.py --largeur`.
 
 ## Formulaires prêts (A4, vectoriels, optimisés impression N&B)
 
@@ -174,6 +189,7 @@ python3 scripts/formulaire_note_stage.py sortie.pdf          # Note de stage de 
 ```
 
 Dépendances : `pip install --break-system-packages reportlab arabic-reshaper python-bidi cairosvg scipy pillow`.
+Vectorisation (`vectoriser_logo.py`) : `pip install --break-system-packages "vtracer<0.7"` (la 1.0 n’a plus `convert_image_to_svg_py`).
 Polices : Liberation Serif (latin) et FreeSerif (arabe) — `/usr/share/fonts/truetype/{liberation,freefont}/`.
 Arabe avec reportlab : toujours `get_display(arabic_reshaper.reshape(texte))`, sinon lettres détachées et inversées.
 Fidélité aux originaux scannés : textes, ordre et en-têtes conservés ; seules corrections : « cessaion » → « cessation », « المؤسسات الصحة » → « المؤسسات الصحية ». Ne pas ajouter de tableau à la note de stage sans demande explicite.

@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logos officiels marocains</title>
+<meta name="theme-color" content="#1f5f8b">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<style>
+:root{
+  --bg:#f4f5f7; --surface:#fff; --text:#1c2430; --muted:#667085; --line:#d9dde3;
+  --accent:#1f5f8b; --accent-text:#fff; --radius:12px;
+  --check-a:#ffffff; --check-b:#e6e8ec;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#14181f; --surface:#1d232c; --text:#e8ebf0; --muted:#98a2b3; --line:#323a47;
+    --accent:#5aa7d8; --accent-text:#0d1620; --check-a:#2a313b; --check-b:#222831; }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding:12px 16px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;max-width:1400px;margin:0 auto}
+h1{font-size:18px;margin:0 12px 0 0;white-space:nowrap}
+h1 small{color:var(--muted);font-weight:400;font-size:13px;margin-left:6px}
+#q{flex:1 1 260px;min-width:180px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);color:var(--text);font:inherit}
+#q:focus,button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+select,.btn{padding:8px 12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);color:var(--text);font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn:hover,select:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-text);border-color:var(--accent);font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.seg button{border:0;background:var(--surface);color:var(--text);padding:8px 10px;cursor:pointer;font:inherit}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-text)}
+label.chk{display:inline-flex;gap:6px;align-items:center;color:var(--muted);cursor:pointer}
+main{max-width:1400px;margin:0 auto;padding:16px}
+#info{color:var(--muted);margin:0 0 12px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;display:flex;flex-direction:column;text-align:left;padding:0;color:inherit;font:inherit}
+.card:hover{border-color:var(--accent);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.thumb{height:150px;display:flex;align-items:center;justify-content:center;padding:12px;border-bottom:1px solid var(--line)}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.meta{padding:10px 12px 12px}
+.meta b{display:block}
+.meta span{color:var(--muted);font-size:13px;display:block}
+.tags{margin-top:6px;display:flex;gap:4px;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;padding:1px 6px;border-radius:6px;border:1px solid var(--line);color:var(--muted)}
+/* fonds d'aperçu */
+.bgbox{background:var(--check-a)}
+body[data-bg=checker] .bgbox{background-color:var(--check-a);background-image:linear-gradient(45deg,var(--check-b) 25%,transparent 25%,transparent 75%,var(--check-b) 75%),linear-gradient(45deg,var(--check-b) 25%,transparent 25%,transparent 75%,var(--check-b) 75%);background-size:16px 16px;background-position:0 0,8px 8px}
+body[data-bg=white] .bgbox{background:#fff;background-image:none}
+body[data-bg=dark] .bgbox{background:#222;background-image:none}
+body[data-bg=color] .bgbox{background:#1f5f8b;background-image:none}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--text);padding:0;width:min(860px,94vw);max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.dhead{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.dhead h2{margin:0;font-size:18px}
+.dhead p{margin:2px 0 0;color:var(--muted)}
+.close{border:0;background:transparent;color:var(--muted);font-size:26px;line-height:1;cursor:pointer}
+.big{height:min(46vh,380px);display:flex;align-items:center;justify-content:center;padding:18px}
+.big img{max-width:100%;max-height:100%;object-fit:contain}
+.dbody{padding:14px 18px 18px}
+.dbody p{margin:0 0 10px;color:var(--muted)}
+.dl{display:flex;gap:8px;flex-wrap:wrap}
+code{background:var(--bg);padding:1px 6px;border-radius:6px;border:1px solid var(--line)}
+#empty{display:none;text-align:center;color:var(--muted);padding:60px 0}
+footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);font-size:13px}
+@media (max-width:600px){h1 small{display:none}}
+</style>
+</head>
+<body data-bg="checker">
+<header>
+  <div class="row">
+    <h1>Logos officiels <small id="count"></small></h1>
+    <input id="q" type="search" placeholder="Rechercher : chu, croissant rouge, armoiries… ( / )" autocomplete="off" aria-label="Rechercher un logo">
+    <select id="cat" aria-label="Catégorie"></select>
+    <label class="chk"><input id="vec" type="checkbox"> Vectoriel</label>
+    <div class="seg" role="group" aria-label="Fond d'aperçu">
+      <button data-bg="checker" aria-pressed="true" title="Damier">▦</button>
+      <button data-bg="white" aria-pressed="false" title="Fond blanc">□</button>
+      <button data-bg="dark" aria-pressed="false" title="Fond sombre">■</button>
+      <button data-bg="color" aria-pressed="false" title="Fond bleu">◧</button>
+    </div>
+  </div>
+</header>
+<main>
+  <p id="info"></p>
+  <div id="grid"></div>
+  <div id="empty">Aucun logo ne correspond. Essayez un autre mot-clé.</div>
+</main>
+<footer>
+  Les PNG sont à fond transparent. « N&amp;B » = version en gris assombri pour impression noir &amp; blanc.
+  Fonctionne hors ligne : ouvrez simplement <code>index.html</code> ; en ligne, le site se met en cache et s'installe comme une application.
+</footer>
+
+<dialog id="dlg">
+  <div class="dhead">
+    <div><h2 id="dt"></h2><p id="dv"></p></div>
+    <button class="close" id="dx" aria-label="Fermer">×</button>
+  </div>
+  <div class="big bgbox"><img id="dimg" alt=""></div>
+  <div class="dbody">
+    <p id="dd"></p>
+    <div class="dl" id="dl"></div>
+  </div>
+</dialog>
+
+<script src="data/catalogue.js"></script>
+<script>
+(function(){
+  "use strict";
+  var LOGOS = window.LOGOS || [];
+  var CATS = {
+    "royaume":"Royaume du Maroc","region-marrakech-safi":"Région / Ville de Marrakech",
+    "ministere-sante":"Ministère de la Santé","chu-marrakech":"CHU & hôpitaux",
+    "fmpm-uca":"FMPM / Université Cadi Ayyad","associations":"Associations médicales",
+    "international":"International","organismes-sante":"Organismes de santé",
+    "militaire":"Militaire","autres":"Autres"
+  };
+  var ACRO = {fmpm:1,uca:1,chu:1,oms:1,far:1,msps:1,ms:1,cts:1,hit:1};
+  var FMT = {png:"PNG",svg:"SVG",pdf:"PDF",nb:"PNG N&B"};
+  var DIR = {png:"png",svg:"svg",pdf:"pdf",nb:"png-nb"};
+  var EXT = {png:"png",svg:"svg",pdf:"pdf",nb:"png"};
+  var $ = function(id){return document.getElementById(id);};
+
+  function norm(t){return String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/-/g," ");}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var NAMES = {
+    "almoquim":"ALMOQUIM (médecins résidents)","amima":"AMIMA (médecins internes)",
+    "armoiries-maroc":"Armoiries du Maroc","armoiries-ville-marrakech":"Armoiries de la ville de Marrakech",
+    "banque-populaire":"Banque Populaire","carte-maroc":"Carte du Maroc",
+    "centre-transfusion-sanguine":"Centre de transfusion sanguine","chu-mohammed-vi":"CHU Mohammed VI",
+    "croissant-rouge-marocain":"Croissant-Rouge marocain","drapeau-maroc":"Drapeau du Maroc",
+    "drapeau-region-marrakech-safi":"Drapeau Région Marrakech-Safi",
+    "faculte-pharmacie-paris-saclay":"Faculté de Pharmacie Paris-Saclay","far":"Forces Armées Royales",
+    "fmpm":"FMPM Marrakech","fondation-mohammed-v":"Fondation Mohammed V",
+    "hopital-ibn-tofail":"Hôpital Ibn Tofail","hopital-militaire-marrakech":"Hôpital militaire Avicenne Marrakech",
+    "ligue-lutte-tuberculose":"Ligue contre la tuberculose",
+    "ministere-jeunesse-culture-communication":"Ministère Jeunesse, Culture et Communication",
+    "ministere-sante":"Ministère de la Santé (MSPS)","ministere-transition-numerique":"Ministère de la Transition numérique",
+    "oms":"OMS / WHO","ordre-medecins":"Ordre des médecins","region-marrakech-safi":"Région Marrakech-Safi",
+    "universite-cadi-ayyad":"Université Cadi Ayyad"
+  };
+  var ALIAS = {
+    "fmpm":"faculte medecine pharmacie marrakech uca cadi ayyad faculty of medicine كلية الطب والصيدلة مراكش","universite-cadi-ayyad":"uca cadi ayyad universite",
+    "chu-mohammed-vi":"centre hospitalier universitaire hopital marrakech","ministere-sante":"sante ministere msps protection sociale ministry of health social protection وزارة الصحة والحماية الاجتماعية",
+    "hopital-militaire-marrakech":"hma avicenne ibn sina militaire armee far military hospital المستشفى العسكري ابن سينا مراكش",
+    "oms":"organisation mondiale sante who","far":"armee militaire forces armees royales",
+    "ordre-medecins":"cnom conseil national medecin","hopital-ibn-tofail":"hit hopital radiologie imagerie",
+    "centre-transfusion-sanguine":"cts sang don","croissant-rouge-marocain":"croissant rouge","armoiries-maroc":"royaume blason embleme"
+  };
+  function pretty(slug){
+    if(NAMES[slug]) return NAMES[slug];
+    return slug.split("-").map(function(w,i){return ACRO[w]?w.toUpperCase():(i===0?w.charAt(0).toUpperCase()+w.slice(1):w);}).join(" ");
+  }
+  function path(l,f){return "data/"+DIR[f]+"/"+l.id+(f==="nb"?"-nb":"")+"."+EXT[f];}
+  function size(kb){return kb>=1024?(kb/1024).toFixed(1)+" Mo":Math.round(kb)+" Ko";}
+
+  LOGOS.forEach(function(l){
+    l._t = norm([l.id,l.element,pretty(l.element),ALIAS[l.element]||"",l.variante,CATS[l.categorie]||l.categorie,l.description].join(" "));
+  });
+
+  // catégories
+  var counts = {};
+  LOGOS.forEach(function(l){counts[l.categorie]=(counts[l.categorie]||0)+1;});
+  var sel = $("cat");
+  sel.innerHTML = '<option value="">Toutes les catégories ('+LOGOS.length+')</option>' +
+    Object.keys(CATS).filter(function(k){return counts[k];}).map(function(k){
+      return '<option value="'+k+'">'+esc(CATS[k])+' ('+counts[k]+')</option>';}).join("");
+  $("count").textContent = LOGOS.length + " logos";
+
+  function render(){
+    var words = norm($("q").value).split(/\s+/).filter(Boolean);
+    var cat = sel.value, vec = $("vec").checked;
+    var res = LOGOS.filter(function(l){
+      if(cat && l.categorie!==cat) return false;
+      if(vec && !l.formats.svg && !l.formats.pdf) return false;
+      return words.every(function(w){return l._t.indexOf(w)>=0;});
+    });
+    $("info").textContent = res.length+" logo"+(res.length>1?"s":"")+" affiché"+(res.length>1?"s":"");
+    $("empty").style.display = res.length?"none":"block";
+    $("grid").innerHTML = res.map(function(l){
+      var tags = Object.keys(l.formats).filter(function(f){return f!=="nb";}).map(function(f){return '<span class="tag">'+FMT[f]+'</span>';}).join("");
+      return '<button class="card" data-id="'+esc(l.id)+'">'+
+        '<div class="thumb bgbox"><img loading="lazy" src="'+path(l,"png")+'" alt="'+esc(pretty(l.element)+" — "+l.variante)+'"></div>'+
+        '<div class="meta"><b>'+esc(pretty(l.element))+'</b><span>'+esc(l.variante)+'</span><div class="tags">'+tags+'</div></div></button>';
+    }).join("");
+  }
+
+  // dialogue
+  var dlg = $("dlg");
+  function open(id,noHash){
+    var l = LOGOS.filter(function(x){return x.id===id;})[0];
+    if(!l) return;
+    $("dt").textContent = pretty(l.element);
+    $("dv").textContent = l.variante;
+    $("dimg").src = path(l,"png"); $("dimg").alt = l.description;
+    var px = l.formats.png && l.formats.png.px ? " · PNG "+l.formats.png.px.replace("x","×")+" px" : "";
+    $("dd").innerHTML = esc(l.description)+px+" · id : <code>"+esc(l.id)+"</code>";
+    $("dl").innerHTML = ["png","svg","pdf","nb"].filter(function(f){return l.formats[f];}).map(function(f,i){
+      return '<a class="btn'+(f==="png"?" primary":"")+'" href="'+path(l,f)+'" download="'+esc(l.id+(f==="nb"?"-nb":"")+"."+EXT[f])+'">⬇ '+FMT[f]+' <small>'+size(l.formats[f].kb)+'</small></a>';
+    }).join("");
+    if(!dlg.open) dlg.showModal();
+    if(!noHash) try{history.replaceState(null,"","#"+l.id);}catch(e){}
+  }
+  function close(){ if(dlg.open) dlg.close(); try{history.replaceState(null,"",location.pathname+location.search);}catch(e){} }
+
+  $("grid").addEventListener("click",function(e){
+    var c = e.target.closest(".card"); if(c) open(c.getAttribute("data-id"));
+  });
+  $("dx").addEventListener("click",close);
+  dlg.addEventListener("click",function(e){ if(e.target===dlg) close(); });
+  dlg.addEventListener("close",function(){ try{history.replaceState(null,"",location.pathname+location.search);}catch(e){} });
+  $("q").addEventListener("input",render);
+  sel.addEventListener("change",render);
+  $("vec").addEventListener("change",render);
+  document.addEventListener("keydown",function(e){
+    if(e.key==="/" && document.activeElement!==$("q") && !dlg.open){e.preventDefault();$("q").focus();}
+  });
+
+  // fond d'aperçu
+  function setBg(v){
+    document.body.setAttribute("data-bg",v);
+    document.querySelectorAll(".seg button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-bg")===v);});
+    try{localStorage.setItem("logos-bg",v);}catch(e){}
+  }
+  document.querySelector(".seg").addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(b) setBg(b.getAttribute("data-bg"));
+  });
+  try{ var s=localStorage.getItem("logos-bg"); if(s) setBg(s); }catch(e){}
+
+  window.addEventListener("hashchange",function(){ var h=location.hash.slice(1); if(h) open(h,true); });
+  render();
+  if(location.hash.length>1) open(decodeURIComponent(location.hash.slice(1)),true);
+
+  // hors ligne (uniquement si servi en http/https)
+  if("serviceWorker" in navigator && /^https?:$/.test(location.protocol)){
+    navigator.serviceWorker.register("sw.js").catch(function(){});
+  }
+})();
+</script>
+</body>
+</html>

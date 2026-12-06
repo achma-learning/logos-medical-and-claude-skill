@@ -217,6 +217,28 @@
  },
  {
   "element": "ministere-sante",
+  "variante": "bandeau trilingue centré",
+  "id": "msps-entete-trilingue-centre",
+  "categorie": "ministere-sante",
+  "description": "En-tête MSPS : tifinagh à gauche, armoiries au centre, arabe à droite, « Royaume du Maroc » entre deux filets puis « Ministère de la Santé et de la Protection Sociale » sur toute la largeur — reconstruit à partir d'un scan (texte vectorisé, armoiries vectorielles)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-entete-trilingue-centre.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-entete-trilingue-centre.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-entete-trilingue-centre.png",
+    "format": "png",
+    "px": "2399x864"
+   }
+  ]
+ },
+ {
+  "element": "ministere-sante",
   "variante": "emblème seul — noir & blanc",
   "categorie": "ministere-sante",
   "id": "ms-embleme-nb",
@@ -373,6 +395,28 @@
  },
  {
   "element": "fmpm",
+  "variante": "nouveau logo, séparateur vertical",
+  "categorie": "fmpm-uca",
+  "id": "fmpm-nouveau-logo",
+  "description": "FMPM + UCA, nouvelle version vectorielle (palmes cuivre, MARRAKECH, séparateur vertical, texte ar/fr)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/fmpm-uca/fmpm-nouveau-logo.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/fmpm-uca/fmpm-nouveau-logo.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/fmpm-uca/fmpm-nouveau-logo.png",
+    "format": "png",
+    "px": "2400x969"
+   }
+  ]
+ },
+ {
+  "element": "fmpm",
   "variante": "texte bleu seul",
   "categorie": "fmpm-uca",
   "id": "fmpm-texte-bleu",
@@ -396,6 +440,20 @@
     "fichier": "assets/logos/fmpm-uca/fmpm-uca-encadre.png",
     "format": "png",
     "px": "345x159"
+   }
+  ]
+ },
+ {
+  "element": "fmpm",
+  "variante": "palmes cuivre + texte bleu, cartouche gris",
+  "categorie": "fmpm-uca",
+  "id": "fmpm-palmes-texte-bleu-cartouche-gris",
+  "description": "FMPM + UCA : palmes cuivre, MARRAKECH, texte ar/fr bleu dans un cartouche gris clair à barre verticale bleue",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/fmpm-uca/fmpm-palmes-texte-bleu-cartouche-gris.png",
+    "format": "png",
+    "px": "974x388"
    }
   ]
  },
@@ -860,6 +918,50 @@
     "fichier": "assets/logos/associations/amima-association-medecins-internes-marrakech.png",
     "format": "png",
     "px": "2000x2000"
+   }
+  ]
+ },
+ {
+  "element": "hopital-militaire-marrakech",
+  "variante": "badge rond Avicenne ar/fr",
+  "categorie": "militaire",
+  "id": "hopital-militaire-marrakech-badge-avicenne",
+  "description": "Hôpital Militaire Avicenne Marrakech — badge rond bilingue (écusson à caducée) ; anneau et textes redessinés en vectoriel, écusson vectorisé (tracé) depuis une photo d’écran, six inscriptions arabes recomposées en vectoriel (texte confirmé par l’utilisateur)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/militaire/hopital-militaire-marrakech-badge-avicenne.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/militaire/hopital-militaire-marrakech-badge-avicenne.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/militaire/hopital-militaire-marrakech-badge-avicenne.png",
+    "format": "png",
+    "px": "2000x2000"
+   }
+  ]
+ },
+ {
+  "element": "hopital-militaire-marrakech",
+  "variante": "écusson à caducée",
+  "categorie": "militaire",
+  "id": "hopital-militaire-marrakech-ecusson-caducee",
+  "description": "Hôpital Militaire Avicenne Marrakech — écusson jaune à caducée seul ; vectorisé (tracé) depuis une photo d’écran, six inscriptions arabes recomposées en vectoriel (texte confirmé par l’utilisateur)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/militaire/hopital-militaire-marrakech-ecusson-caducee.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/militaire/hopital-militaire-marrakech-ecusson-caducee.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/militaire/hopital-militaire-marrakech-ecusson-caducee.png",
+    "format": "png",
+    "px": "976x1400"
    }
   ]
  }
