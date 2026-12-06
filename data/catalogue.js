@@ -106,7 +106,7 @@ window.LOGOS = [
   "description": "Carte du Maroc avec les 12 régions",
   "formats": {
    "svg": {
-    "kb": 29.3
+    "kb": 29.1
    },
    "pdf": {
     "kb": 706.1
@@ -225,6 +225,88 @@ window.LOGOS = [
    },
    "nb": {
     "kb": 55.0
+   }
+  }
+ },
+ {
+  "id": "msps-entete-trilingue-centre",
+  "element": "ministere-sante",
+  "variante": "bandeau trilingue centré",
+  "categorie": "ministere-sante",
+  "description": "En-tête MSPS : tifinagh à gauche, armoiries au centre, arabe à droite, « Royaume du Maroc » entre deux filets puis « Ministère de la Santé et de la Protection Sociale » sur toute la largeur — reconstruit à partir d'un scan (texte vectorisé, armoiries vectorielles)",
+  "formats": {
+   "svg": {
+    "kb": 346.2
+   },
+   "pdf": {
+    "kb": 166.8
+   },
+   "png": {
+    "kb": 390.8,
+    "px": "2399x864"
+   },
+   "nb": {
+    "kb": 218.2
+   }
+  }
+ },
+ {
+  "id": "ms-embleme-nb",
+  "element": "ministere-sante",
+  "variante": "emblème seul — noir & blanc",
+  "categorie": "ministere-sante",
+  "description": "Emblème du Ministère de la Santé en niveaux de gris (impression N&B, fond transparent) — même rendu que le formulaire cessation/reprise",
+  "formats": {
+   "svg": {
+    "kb": 7.2
+   },
+   "pdf": {
+    "kb": 3.0
+   },
+   "png": {
+    "kb": 20.2,
+    "px": "1020x932"
+   },
+   "nb": {
+    "kb": 20.2
+   }
+  }
+ },
+ {
+  "id": "msps-logo-vertical-nb",
+  "element": "ministere-sante",
+  "variante": "vertical trilingue — noir & blanc",
+  "categorie": "ministere-sante",
+  "description": "Logo MSPS vertical trilingue en niveaux de gris (impression N&B, fond transparent)",
+  "formats": {
+   "svg": {
+    "kb": 182.3
+   },
+   "pdf": {
+    "kb": 38.9
+   },
+   "png": {
+    "kb": 99.5,
+    "px": "1655x1349"
+   },
+   "nb": {
+    "kb": 93.5
+   }
+  }
+ },
+ {
+  "id": "msps-logo-horizontal-nb",
+  "element": "ministere-sante",
+  "variante": "horizontal trilingue — noir & blanc",
+  "categorie": "ministere-sante",
+  "description": "Logo MSPS horizontal trilingue en niveaux de gris (impression N&B, fond transparent)",
+  "formats": {
+   "png": {
+    "kb": 29.0,
+    "px": "875x199"
+   },
+   "nb": {
+    "kb": 25.9
    }
   }
  },
@@ -683,7 +765,7 @@ window.LOGOS = [
   "description": "Faculté de Pharmacie — Université Paris-Saclay",
   "formats": {
    "svg": {
-    "kb": 19.7
+    "kb": 19.3
    },
    "png": {
     "kb": 83.4,
@@ -887,6 +969,50 @@ window.LOGOS = [
    },
    "nb": {
     "kb": 184.0
+   }
+  }
+ },
+ {
+  "id": "hopital-militaire-marrakech-badge-avicenne",
+  "element": "hopital-militaire-marrakech",
+  "variante": "badge rond Avicenne ar/fr",
+  "categorie": "militaire",
+  "description": "Hôpital Militaire Avicenne Marrakech — badge rond bilingue (écusson à caducée) ; anneau et textes redessinés en vectoriel, écusson vectorisé (tracé) depuis une photo d’écran, six inscriptions arabes recomposées en vectoriel (texte confirmé par l’utilisateur)",
+  "formats": {
+   "svg": {
+    "kb": 494.6
+   },
+   "pdf": {
+    "kb": 220.8
+   },
+   "png": {
+    "kb": 506.1,
+    "px": "2000x2000"
+   },
+   "nb": {
+    "kb": 254.6
+   }
+  }
+ },
+ {
+  "id": "hopital-militaire-marrakech-ecusson-caducee",
+  "element": "hopital-militaire-marrakech",
+  "variante": "écusson à caducée",
+  "categorie": "militaire",
+  "description": "Hôpital Militaire Avicenne Marrakech — écusson jaune à caducée seul ; vectorisé (tracé) depuis une photo d’écran, six inscriptions arabes recomposées en vectoriel (texte confirmé par l’utilisateur)",
+  "formats": {
+   "svg": {
+    "kb": 265.1
+   },
+   "pdf": {
+    "kb": 135.1
+   },
+   "png": {
+    "kb": 254.7,
+    "px": "976x1400"
+   },
+   "nb": {
+    "kb": 132.6
    }
   }
  }
