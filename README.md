@@ -1,6 +1,6 @@
 # logos-officiels-maroc
 
-Skill Claude : bibliothèque de **48 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
+Skill Claude : bibliothèque de **53 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
 
 ![catalogue](assets/catalogue.png)
 
@@ -24,8 +24,10 @@ assets/catalogue.json    index des logos (id, variante, fichiers)
 assets/catalogue.png     planche d'aperçu
 assets/logos/<catégorie>/ fichiers des logos (seul emplacement — pas de copie ailleurs)
 assets/couleur, assets/nb logos des formulaires PDF
-scripts/                 donner / optimiser / agrandir / vectoriser / planche + formulaires PDF
-outils/                  vérification du catalogue (hors skill)
+assets/site-template/    gabarit du site web (index.html, manifest.json, sw.js)
+scripts/                 donner / optimiser / agrandir / vectoriser / planche / construire_site + formulaires PDF
+outils/                  vérification du catalogue, publication du site (hors skill)
+index.html, sw.js, data/ site web des logos (GitHub Pages) — généré, ne pas éditer à la main
 build.sh                 planche + vérification + zip de la skill dans dist/
 CONTEXT.md               contexte du projet pour les assistants IA
 ```
@@ -53,6 +55,7 @@ CONTEXT.md               contexte du projet pour les assistants IA
 | `msps-logo-horizontal` | Logo MSPS horizontal : texte trilingue à gauche, emblème à droite | png |
 | `ms-entete-royaume-bleu` | Bandeau d'en-tête bleu : Royaume du Maroc / Ministère de la Santé + armoiries (ancien nom) | png |
 | `msps-entete-royaume` | Bandeau d'en-tête : Royaume du Maroc / Ministère de la Santé et de la Protection sociale + armoiries | png |
+| `msps-entete-trilingue-centre` | En-tête MSPS : tifinagh à gauche, armoiries au centre, arabe à droite, « Royaume du Maroc » entre deux filets puis « Ministère de la Santé et de la Protection Sociale » sur toute la largeur — reconstruit à partir d'un scan (texte vectorisé, armoiries vectorielles) | pdf, png, svg |
 | `ms-embleme-nb` | Emblème du Ministère de la Santé en niveaux de gris (impression N&B, fond transparent) — même rendu que le formulaire cessation/reprise | pdf, png, svg |
 | `msps-logo-vertical-nb` | Logo MSPS vertical trilingue en niveaux de gris (impression N&B, fond transparent) | pdf, png, svg |
 | `msps-logo-horizontal-nb` | Logo MSPS horizontal trilingue en niveaux de gris (impression N&B, fond transparent) | png |
@@ -75,6 +78,8 @@ CONTEXT.md               contexte du projet pour les assistants IA
 | `fmpm-uca-couleur` | FMPM + UCA (palmes cuivre + texte ar/fr, horizontal) | png |
 | `fmpm-texte-bleu` | FMPM texte seul ar/fr en bleu | png |
 | `fmpm-uca-encadre` | FMPM + UCA avec cadre arrondi (petit, 339 px) | png |
+| `fmpm-nouveau-logo` | FMPM + UCA, nouvelle version vectorielle (palmes cuivre, MARRAKECH, séparateur vertical, texte ar/fr) | pdf, png, svg |
+| `fmpm-palmes-texte-bleu-cartouche-gris` | FMPM + UCA : palmes cuivre, MARRAKECH, texte ar/fr bleu dans un cartouche gris clair à barre verticale bleue | png |
 | `uca-universite-cadi-ayyad` | Université Cadi Ayyad Marrakech — vectoriel | pdf, png, svg |
 
 ### international
@@ -103,6 +108,8 @@ CONTEXT.md               contexte du projet pour les assistants IA
 | `far-forces-armees-royales` | Forces Armées Royales (écusson) — vectoriel | pdf, png, svg |
 | `hopital-militaire-marrakech` | Hôpital Militaire Marrakech — écusson + texte | png |
 | `hopital-militaire-marrakech-v2` | Hôpital Militaire Marrakech — variante (écusson avec anneaux) | png |
+| `hopital-militaire-marrakech-badge-avicenne` | Hôpital Militaire Avicenne Marrakech — badge rond bilingue (écusson à caducée) ; anneau et textes redessinés en vectoriel, écusson vectorisé (tracé) depuis une photo d’écran, six inscriptions arabes recomposées en vectoriel (texte confirmé par l’utilisateur) | pdf, png, svg |
+| `hopital-militaire-marrakech-ecusson-caducee` | Hôpital Militaire Avicenne Marrakech — écusson jaune à caducée seul ; vectorisé (tracé) depuis une photo d’écran, six inscriptions arabes recomposées en vectoriel (texte confirmé par l’utilisateur) | pdf, png, svg |
 
 ### autres
 
