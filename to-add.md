@@ -10,4 +10,4 @@ Sources habituelles (dans cet ordre) : site officiel de l'organisme → [vector.
 
 | ✓ | Prio | Élément | Variantes | Remarque |
 |---|---|---|---|---|
-| [x] | — | ministere-sante | `msps-entete-trilingue-centre` (bandeau trilingue centré) | Source : scan d'un en-tête officiel MSPS, reconstruit en vectoriel (texte vectorisé, armoiries vectorielles). Ajouté le 2026-12-06. Variante N&B `msps-entete-trilingue-centre-nb` : en attente du nouveau `.skill` (non reçu). |
+| [x] | — | ministere-sante | `msps-entete-trilingue-centre` (+ N&B `msps-entete-trilingue-centre-nb`) | Source : scan d'un en-tête officiel MSPS, reconstruit en vectoriel (texte vectorisé, armoiries vectorielles) ; N&B générée par `scripts/nb_svg.py` (gamma 1.8). Ajouté le 2026-12-06. |

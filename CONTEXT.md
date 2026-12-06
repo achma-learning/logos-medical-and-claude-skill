@@ -2,7 +2,7 @@
 _Last synced: 2026-12-06 @ e473c5a_
 
 ## 1. What This Is (Plain English)
-- **In one sentence:** a Claude skill that keeps 53 cleaned-up official Moroccan logos (kingdom, Ministry of Health, CHU Marrakech, FMPM, WHO…) and hands the one you ask for back as a transparent PNG. It can also print two Marrakech Prefecture admin forms as PDFs, and the repo doubles as a searchable logo **website** (works offline and online, on GitHub Pages).
+- **In one sentence:** a Claude skill that keeps 54 cleaned-up official Moroccan logos (kingdom, Ministry of Health, CHU Marrakech, FMPM, WHO…) and hands the one you ask for back as a transparent PNG. It can also print two Marrakech Prefecture admin forms as PDFs, and the repo doubles as a searchable logo **website** (works offline and online, on GitHub Pages).
 - **Why it exists:** I keep needing these logos for letterheads, title pages, attestations and forms. Hunting for them online each time and cleaning off white backgrounds is a waste.
 - **Who uses it:** me, plus anyone I share the skill or repo with (medical students and residents in Marrakech). Public GitHub repo, MIT licence (`LICENSE`). The logos still belong to their institutions (`README.md`, "Avertissement").
 - **Vibe:** a polished personal tool. It's small, but the catalogue has to stay accurate because Claude trusts it blindly.
@@ -65,9 +65,9 @@ _Last synced: 2026-12-06 @ e473c5a_
 - `scripts/agrandir_logo.py` contains a hard-coded `/home/claude/...` model path. It's just a fallback location; leave it.
 
 ## 7. Current State
-- **Last shipped (2026-12-06, PR #3 + this PR):** synced skill v50. That added 5 logos (`msps-entete-trilingue-centre`, `fmpm-nouveau-logo`, `fmpm-palmes-texte-bleu-cartouche-gris`, `hopital-militaire-marrakech-badge-avicenne`, `hopital-militaire-marrakech-ecusson-caducee`), the site template and `construire_site.py`, for 53 logos total. Rebuilt the website. Added `outils/publier_site.sh`, the Avicenne name, FR/AR/EN aliases and B&W search synonyms.
+- **Last shipped (2026-12-06, PR #3 + this PR):** synced skill v50. That added 5 logos (`msps-entete-trilingue-centre`, `fmpm-nouveau-logo`, `fmpm-palmes-texte-bleu-cartouche-gris`, `hopital-militaire-marrakech-badge-avicenne`, `hopital-militaire-marrakech-ecusson-caducee`), the site template and `construire_site.py`, for 53 logos total. Rebuilt the website. Added `outils/publier_site.sh`, the Avicenne name, FR/AR/EN aliases and B&W search synonyms. Then synced skill v51: `msps-entete-trilingue-centre-nb` + `scripts/nb_svg.py` (SVG → darkened greyscale), for 54 logos.
 - **Working on now:** keeping the repo as a shareable backup of the skill.
-- **Next up:** add `msps-entete-trilingue-centre-nb` + `scripts/nb_svg.py` once the newer `.skill` (51 logos upstream, 54 here) is uploaded; the copy received on 2026-12-06 was still v50. Re-upload `dist/logos-officiels-maroc.zip` to Claude. Fill `to-add.md` with the logos that are still missing (currently empty).
+- **Next up:** Re-upload `dist/logos-officiels-maroc.zip` to Claude. Fill `to-add.md` with the logos that are still missing (currently empty).
 
 ## 8. Update Protocol (Verbatim)
 > **For the AI Assistant:** When asked to "Update CONTEXT.md":

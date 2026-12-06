@@ -1,6 +1,6 @@
 # logos-officiels-maroc
 
-Skill Claude : bibliothèque de **53 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
+Skill Claude : bibliothèque de **54 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
 
 ![catalogue](assets/catalogue.png)
 
@@ -25,7 +25,7 @@ assets/catalogue.png     planche d'aperçu
 assets/logos/<catégorie>/ fichiers des logos (seul emplacement — pas de copie ailleurs)
 assets/couleur, assets/nb logos des formulaires PDF
 assets/site-template/    gabarit du site web (index.html, manifest.json, sw.js)
-scripts/                 donner / optimiser / agrandir / vectoriser / planche / construire_site + formulaires PDF
+scripts/                 donner / optimiser / agrandir / vectoriser / nb_svg / planche / construire_site + formulaires PDF
 outils/                  vérification du catalogue, publication du site (hors skill)
 index.html, sw.js, data/ site web des logos (GitHub Pages) — généré, ne pas éditer à la main
 build.sh                 planche + vérification + zip de la skill dans dist/
@@ -56,6 +56,7 @@ CONTEXT.md               contexte du projet pour les assistants IA
 | `ms-entete-royaume-bleu` | Bandeau d'en-tête bleu : Royaume du Maroc / Ministère de la Santé + armoiries (ancien nom) | png |
 | `msps-entete-royaume` | Bandeau d'en-tête : Royaume du Maroc / Ministère de la Santé et de la Protection sociale + armoiries | png |
 | `msps-entete-trilingue-centre` | En-tête MSPS : tifinagh à gauche, armoiries au centre, arabe à droite, « Royaume du Maroc » entre deux filets puis « Ministère de la Santé et de la Protection Sociale » sur toute la largeur — reconstruit à partir d'un scan (texte vectorisé, armoiries vectorielles) | pdf, png, svg |
+| `msps-entete-trilingue-centre-nb` | Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-entete-trilingue-centre — pour impression N&B, fond transparent, vectorielle | pdf, png, svg |
 | `ms-embleme-nb` | Emblème du Ministère de la Santé en niveaux de gris (impression N&B, fond transparent) — même rendu que le formulaire cessation/reprise | pdf, png, svg |
 | `msps-logo-vertical-nb` | Logo MSPS vertical trilingue en niveaux de gris (impression N&B, fond transparent) | pdf, png, svg |
 | `msps-logo-horizontal-nb` | Logo MSPS horizontal trilingue en niveaux de gris (impression N&B, fond transparent) | png |

@@ -251,6 +251,28 @@ window.LOGOS = [
   }
  },
  {
+  "id": "msps-entete-trilingue-centre-nb",
+  "element": "ministere-sante",
+  "variante": "bandeau trilingue centré N&B",
+  "categorie": "ministere-sante",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-entete-trilingue-centre — pour impression N&B, fond transparent, vectorielle",
+  "formats": {
+   "svg": {
+    "kb": 346.5
+   },
+   "pdf": {
+    "kb": 166.7
+   },
+   "png": {
+    "kb": 364.5,
+    "px": "2399x864"
+   },
+   "nb": {
+    "kb": 198.4
+   }
+  }
+ },
+ {
   "id": "ms-embleme-nb",
   "element": "ministere-sante",
   "variante": "emblème seul — noir & blanc",
