@@ -64,6 +64,20 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .dbody p{margin:0 0 10px;color:var(--muted)}
 .dl{display:flex;gap:8px;flex-wrap:wrap}
 code{background:var(--bg);padding:1px 6px;border-radius:6px;border:1px solid var(--line)}
+/* sélecteur de région (variantes par région) */
+.reg{border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px;margin:0 0 12px}
+.reg legend{padding:0 6px;font-weight:600}
+.regtools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.regtools .chk{color:var(--text)}
+.reglist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:2px 12px}
+.reglist li{display:flex;align-items:center;gap:8px;padding:3px 6px;border-radius:8px}
+.reglist li.cur{background:var(--bg);outline:1px solid var(--accent)}
+.reglist button{border:0;background:none;color:var(--text);font:inherit;cursor:pointer;padding:0;text-align:left;flex:1}
+.reglist button:hover{color:var(--accent);text-decoration:underline}
+.reglist .ar{color:var(--muted);font-size:13px;white-space:nowrap}
+.reglist button{white-space:nowrap}
+.regdl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.regdl small{color:var(--muted)}
 #empty{display:none;text-align:center;color:var(--muted);padding:60px 0}
 footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);font-size:13px}
 @media (max-width:600px){h1 small{display:none}}
@@ -102,6 +116,7 @@ footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);f
   <div class="big bgbox"><img id="dimg" alt=""></div>
   <div class="dbody">
     <p id="dd"></p>
+    <fieldset class="reg" id="reg" hidden></fieldset>
     <div class="dl" id="dl"></div>
   </div>
 </dialog>
@@ -138,7 +153,7 @@ footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);f
     "hopital-ibn-tofail":"Hôpital Ibn Tofail","hopital-militaire-marrakech":"Hôpital militaire Avicenne Marrakech",
     "ligue-lutte-tuberculose":"Ligue contre la tuberculose",
     "ministere-jeunesse-culture-communication":"Ministère Jeunesse, Culture et Communication",
-    "ministere-sante":"Ministère de la Santé (MSPS)","ministere-transition-numerique":"Ministère de la Transition numérique",
+    "ministere-sante":"Ministère de la Santé (MSPS)","msps-direction-regionale":"Direction Régionale MSPS","ministere-transition-numerique":"Ministère de la Transition numérique",
     "oms":"OMS / WHO","ordre-medecins":"Ordre des médecins","region-marrakech-safi":"Région Marrakech-Safi",
     "universite-cadi-ayyad":"Université Cadi Ayyad"
   };
@@ -148,7 +163,8 @@ footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);f
     "hopital-militaire-marrakech":"hma avicenne ibn sina militaire armee far military hospital المستشفى العسكري ابن سينا مراكش",
     "oms":"organisation mondiale sante who","far":"armee militaire forces armees royales",
     "ordre-medecins":"cnom conseil national medecin","hopital-ibn-tofail":"hit hopital radiologie imagerie",
-    "centre-transfusion-sanguine":"cts sang don","croissant-rouge-marocain":"croissant rouge","armoiries-maroc":"royaume blason embleme"
+    "centre-transfusion-sanguine":"cts sang don","croissant-rouge-marocain":"croissant rouge","armoiries-maroc":"royaume blason embleme",
+    "msps-direction-regionale":"direction regionale drs dr region regional sante protection sociale entete en tete ministere msps المديرية الجهوية للصحة"
   };
   function pretty(slug){
     if(NAMES[slug]) return NAMES[slug];
@@ -172,6 +188,69 @@ footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);f
       return '<option value="'+k+'">'+esc(CATS[k])+' ('+counts[k]+')</option>';}).join("");
   $("count").textContent = LOGOS.length + " logos";
 
+  function isNb(l){return /-nb$/.test(l.id);}
+  function gkey(l){return l.element+(isNb(l)?"|nb":"");}
+  function regName(l){return l.variante.replace(/^Direction Régionale /,"").replace(/ N&B$/,"");}
+  function regAr(l){   // nom arabe lu dans la description de la variante couleur de la même région
+    var c = LOGOS.filter(function(x){return x.element===l.element && x.region===l.region && !isNb(x);})[0] || l;
+    var m = /المديرية الجهوية ([^)]+)\)/.exec(c.description); return m ? m[1] : "";
+  }
+  function siblings(l){return LOGOS.filter(function(x){return x.region && gkey(x)===gkey(l);});}
+  var regSel = {};   // élément -> {slug:true} : régions cochées (gardées d'une fiche à l'autre)
+
+  function renderRegions(l){
+    var box = $("reg");
+    if(!l.region){ box.hidden = true; box.innerHTML = ""; return; }
+    var sib = siblings(l), sel = regSel[l.element];
+    if(!sel){ sel = regSel[l.element] = {}; sel[l.region] = true; }   // 1re ouverture : région affichée cochée
+    var other = LOGOS.filter(function(x){return x.element===l.element && x.region===l.region && x.id!==l.id;})[0];
+    var nsel = sib.filter(function(x){return sel[x.region];}).length;
+    box.hidden = false;
+    box.innerHTML = '<legend>Région ('+sib.length+')</legend>'+
+      '<div class="regtools">'+
+        '<label class="chk"><input type="checkbox" id="regall"'+(nsel===sib.length?" checked":"")+'> Tout cocher</label>'+
+        (other ? '<div class="seg" role="group" aria-label="Couleur ou noir et blanc">'+
+          '<button type="button" data-go="'+esc(isNb(l)?other.id:l.id)+'" aria-pressed="'+!isNb(l)+'">Couleur</button>'+
+          '<button type="button" data-go="'+esc(isNb(l)?l.id:other.id)+'" aria-pressed="'+isNb(l)+'">N&amp;B</button></div>' : '')+
+        '<small>Cliquer un nom pour l’aperçu ; cocher pour télécharger plusieurs régions.</small>'+
+      '</div>'+
+      '<ul class="reglist">'+sib.map(function(x){
+        return '<li'+(x.id===l.id?' class="cur"':'')+'><input type="checkbox" data-reg="'+esc(x.region)+'" aria-label="'+esc(regName(x))+'"'+(sel[x.region]?" checked":"")+'>'+
+          '<button type="button" data-go="'+esc(x.id)+'">'+esc(regName(x))+'</button><span class="ar" dir="rtl" lang="ar">'+esc(regAr(x))+'</span></li>';
+      }).join("")+'</ul>'+
+      '<div class="regdl"><b>Sélection ('+nsel+')</b>'+["png","svg","pdf"].filter(function(f){return l.formats[f];}).map(function(f){
+        return '<button type="button" class="btn'+(f==="png"?" primary":"")+'" data-dlsel="'+f+'"'+(nsel?"":" disabled")+'>⬇ '+FMT[f]+'</button>';
+      }).join("")+'<small>(un fichier par région cochée)</small></div>';
+  }
+  $("reg").addEventListener("click",function(e){
+    var cur = LOGOS.filter(function(x){return x.id===$("dlg").getAttribute("data-id");})[0];
+    if(!cur) return;
+    var go = e.target.closest("[data-go]");
+    if(go){ open(go.getAttribute("data-go")); return; }
+    var d = e.target.closest("[data-dlsel]");
+    if(d){
+      var f = d.getAttribute("data-dlsel"), sel = regSel[cur.element]||{};
+      siblings(cur).filter(function(x){return sel[x.region];}).forEach(function(x,i){
+        setTimeout(function(){
+          var a = document.createElement("a"); a.href = path(x,f); a.download = x.id+"."+EXT[f];
+          document.body.appendChild(a); a.click(); a.remove();
+        }, i*300);
+      });
+    }
+  });
+  $("reg").addEventListener("change",function(e){
+    var cur = LOGOS.filter(function(x){return x.id===$("dlg").getAttribute("data-id");})[0];
+    if(!cur) return;
+    var sel = regSel[cur.element] || (regSel[cur.element] = {});
+    if(e.target.id==="regall"){
+      siblings(cur).forEach(function(x){ if(e.target.checked) sel[x.region]=true; else delete sel[x.region]; });
+    } else if(e.target.hasAttribute("data-reg")){
+      var r = e.target.getAttribute("data-reg");
+      if(e.target.checked) sel[r] = true; else delete sel[r];
+    }
+    renderRegions(cur);
+  });
+
   function render(){
     var words = norm($("q").value).split(/\s+/).filter(Boolean);
     var cat = sel.value, vec = $("vec").checked;
@@ -180,13 +259,25 @@ footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);f
       if(vec && !l.formats.svg && !l.formats.pdf) return false;
       return words.every(function(w){return l._t.indexOf(w)>=0;});
     });
-    $("info").textContent = res.length+" logo"+(res.length>1?"s":"")+" affiché"+(res.length>1?"s":"");
+    var total = res.length;
     $("empty").style.display = res.length?"none":"block";
+    // variantes par région : une seule carte par élément (+ couleur / N&B), la région se choisit dans la fiche
+    var grp = {};
+    res = res.filter(function(l){
+      if(!l.region) return true;
+      var k = gkey(l);
+      if(grp[k]){ grp[k]++; return false; }
+      grp[k] = 1; return true;
+    });
+    $("info").textContent = total+" logo"+(total>1?"s":"")+" affiché"+(total>1?"s":"")+(res.length<total?" ("+res.length+" fiches — variantes par région regroupées)":"");
     $("grid").innerHTML = res.map(function(l){
+      var n = l.region ? grp[gkey(l)] : 0;
       var tags = Object.keys(l.formats).filter(function(f){return f!=="nb";}).map(function(f){return '<span class="tag">'+FMT[f]+'</span>';}).join("");
+      if(n>1) tags = '<span class="tag">'+n+' régions</span>'+tags;
+      var v = n>1 ? (isNb(l)?"N&B — ":"")+"choisir la région ("+n+")" : l.variante;
       return '<button class="card" data-id="'+esc(l.id)+'">'+
         '<div class="thumb bgbox"><img loading="lazy" src="'+path(l,"png")+'" alt="'+esc(pretty(l.element)+" — "+l.variante)+'"></div>'+
-        '<div class="meta"><b>'+esc(pretty(l.element))+'</b><span>'+esc(l.variante)+'</span><div class="tags">'+tags+'</div></div></button>';
+        '<div class="meta"><b>'+esc(pretty(l.element))+'</b><span>'+esc(v)+'</span><div class="tags">'+tags+'</div></div></button>';
     }).join("");
   }
 
@@ -200,6 +291,8 @@ footer{max-width:1400px;margin:0 auto;padding:6px 16px 30px;color:var(--muted);f
     $("dimg").src = path(l,"png"); $("dimg").alt = l.description;
     var px = l.formats.png && l.formats.png.px ? " · PNG "+l.formats.png.px.replace("x","×")+" px" : "";
     $("dd").innerHTML = esc(l.description)+px+" · id : <code>"+esc(l.id)+"</code>";
+    dlg.setAttribute("data-id", l.id);
+    renderRegions(l);
     $("dl").innerHTML = ["png","svg","pdf","nb"].filter(function(f){return l.formats[f];}).map(function(f,i){
       return '<a class="btn'+(f==="png"?" primary":"")+'" href="'+path(l,f)+'" download="'+esc(l.id+(f==="nb"?"-nb":"")+"."+EXT[f])+'">⬇ '+FMT[f]+' <small>'+size(l.formats[f].kb)+'</small></a>';
     }).join("");

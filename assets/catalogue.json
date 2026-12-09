@@ -260,6 +260,558 @@
   ]
  },
  {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Tanger-Tétouan-Al Hoceïma",
+  "id": "msps-direction-regionale-tanger-tetouan-al-hoceima",
+  "categorie": "ministere-sante",
+  "region": "tanger-tetouan-al-hoceima",
+  "description": "En-tête de la Direction Régionale Tanger-Tétouan-Al Hoceïma du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية طنجة-تطوان-الحسيمة) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-tanger-tetouan-al-hoceima.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-tanger-tetouan-al-hoceima.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-tanger-tetouan-al-hoceima.png",
+    "format": "png",
+    "px": "2505x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Tanger-Tétouan-Al Hoceïma N&B",
+  "id": "msps-direction-regionale-tanger-tetouan-al-hoceima-nb",
+  "categorie": "ministere-sante",
+  "region": "tanger-tetouan-al-hoceima",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-tanger-tetouan-al-hoceima — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-tanger-tetouan-al-hoceima-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-tanger-tetouan-al-hoceima-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-tanger-tetouan-al-hoceima-nb.png",
+    "format": "png",
+    "px": "2505x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale l’Oriental",
+  "id": "msps-direction-regionale-oriental",
+  "categorie": "ministere-sante",
+  "region": "oriental",
+  "description": "En-tête de la Direction Régionale l’Oriental du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية للشرق) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-oriental.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-oriental.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-oriental.png",
+    "format": "png",
+    "px": "2399x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale l’Oriental N&B",
+  "id": "msps-direction-regionale-oriental-nb",
+  "categorie": "ministere-sante",
+  "region": "oriental",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-oriental — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-oriental-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-oriental-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-oriental-nb.png",
+    "format": "png",
+    "px": "2399x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Fès-Meknès",
+  "id": "msps-direction-regionale-fes-meknes",
+  "categorie": "ministere-sante",
+  "region": "fes-meknes",
+  "description": "En-tête de la Direction Régionale Fès-Meknès du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية فاس-مكناس) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-fes-meknes.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-fes-meknes.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-fes-meknes.png",
+    "format": "png",
+    "px": "2385x606"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Fès-Meknès N&B",
+  "id": "msps-direction-regionale-fes-meknes-nb",
+  "categorie": "ministere-sante",
+  "region": "fes-meknes",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-fes-meknes — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-fes-meknes-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-fes-meknes-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-fes-meknes-nb.png",
+    "format": "png",
+    "px": "2385x606"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Rabat-Salé-Kénitra",
+  "id": "msps-direction-regionale-rabat-sale-kenitra",
+  "categorie": "ministere-sante",
+  "region": "rabat-sale-kenitra",
+  "description": "En-tête de la Direction Régionale Rabat-Salé-Kénitra du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية الرباط-سلا-القنيطرة) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-rabat-sale-kenitra.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-rabat-sale-kenitra.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-rabat-sale-kenitra.png",
+    "format": "png",
+    "px": "2529x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Rabat-Salé-Kénitra N&B",
+  "id": "msps-direction-regionale-rabat-sale-kenitra-nb",
+  "categorie": "ministere-sante",
+  "region": "rabat-sale-kenitra",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-rabat-sale-kenitra — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-rabat-sale-kenitra-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-rabat-sale-kenitra-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-rabat-sale-kenitra-nb.png",
+    "format": "png",
+    "px": "2529x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Béni Mellal-Khénifra",
+  "id": "msps-direction-regionale-beni-mellal-khenifra",
+  "categorie": "ministere-sante",
+  "region": "beni-mellal-khenifra",
+  "description": "En-tête de la Direction Régionale Béni Mellal-Khénifra du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية بني ملال-خنيفرة) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-beni-mellal-khenifra.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-beni-mellal-khenifra.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-beni-mellal-khenifra.png",
+    "format": "png",
+    "px": "2470x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Béni Mellal-Khénifra N&B",
+  "id": "msps-direction-regionale-beni-mellal-khenifra-nb",
+  "categorie": "ministere-sante",
+  "region": "beni-mellal-khenifra",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-beni-mellal-khenifra — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-beni-mellal-khenifra-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-beni-mellal-khenifra-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-beni-mellal-khenifra-nb.png",
+    "format": "png",
+    "px": "2470x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Casablanca-Settat",
+  "id": "msps-direction-regionale-casablanca-settat",
+  "categorie": "ministere-sante",
+  "region": "casablanca-settat",
+  "description": "En-tête de la Direction Régionale Casablanca-Settat du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية الدار البيضاء-سطات) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-casablanca-settat.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-casablanca-settat.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-casablanca-settat.png",
+    "format": "png",
+    "px": "2510x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Casablanca-Settat N&B",
+  "id": "msps-direction-regionale-casablanca-settat-nb",
+  "categorie": "ministere-sante",
+  "region": "casablanca-settat",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-casablanca-settat — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-casablanca-settat-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-casablanca-settat-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-casablanca-settat-nb.png",
+    "format": "png",
+    "px": "2510x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Marrakech-Safi",
+  "id": "msps-direction-regionale-marrakech-safi",
+  "categorie": "ministere-sante",
+  "region": "marrakech-safi",
+  "description": "En-tête de la Direction Régionale Marrakech-Safi du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية مراكش-آسفي) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-marrakech-safi.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-marrakech-safi.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-marrakech-safi.png",
+    "format": "png",
+    "px": "2433x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Marrakech-Safi N&B",
+  "id": "msps-direction-regionale-marrakech-safi-nb",
+  "categorie": "ministere-sante",
+  "region": "marrakech-safi",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-marrakech-safi — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-marrakech-safi-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-marrakech-safi-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-marrakech-safi-nb.png",
+    "format": "png",
+    "px": "2433x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Drâa-Tafilalet",
+  "id": "msps-direction-regionale-draa-tafilalet",
+  "categorie": "ministere-sante",
+  "region": "draa-tafilalet",
+  "description": "En-tête de la Direction Régionale Drâa-Tafilalet du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية درعة-تافيلالت) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-draa-tafilalet.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-draa-tafilalet.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-draa-tafilalet.png",
+    "format": "png",
+    "px": "2422x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Drâa-Tafilalet N&B",
+  "id": "msps-direction-regionale-draa-tafilalet-nb",
+  "categorie": "ministere-sante",
+  "region": "draa-tafilalet",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-draa-tafilalet — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-draa-tafilalet-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-draa-tafilalet-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-draa-tafilalet-nb.png",
+    "format": "png",
+    "px": "2422x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Souss-Massa",
+  "id": "msps-direction-regionale-souss-massa",
+  "categorie": "ministere-sante",
+  "region": "souss-massa",
+  "description": "En-tête de la Direction Régionale Souss-Massa du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية سوس-ماسة) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-souss-massa.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-souss-massa.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-souss-massa.png",
+    "format": "png",
+    "px": "2395x606"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Souss-Massa N&B",
+  "id": "msps-direction-regionale-souss-massa-nb",
+  "categorie": "ministere-sante",
+  "region": "souss-massa",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-souss-massa — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-souss-massa-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-souss-massa-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-souss-massa-nb.png",
+    "format": "png",
+    "px": "2395x606"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Guelmim-Oued Noun",
+  "id": "msps-direction-regionale-guelmim-oued-noun",
+  "categorie": "ministere-sante",
+  "region": "guelmim-oued-noun",
+  "description": "En-tête de la Direction Régionale Guelmim-Oued Noun du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية كلميم-واد نون) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-guelmim-oued-noun.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-guelmim-oued-noun.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-guelmim-oued-noun.png",
+    "format": "png",
+    "px": "2447x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Guelmim-Oued Noun N&B",
+  "id": "msps-direction-regionale-guelmim-oued-noun-nb",
+  "categorie": "ministere-sante",
+  "region": "guelmim-oued-noun",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-guelmim-oued-noun — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-guelmim-oued-noun-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-guelmim-oued-noun-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-guelmim-oued-noun-nb.png",
+    "format": "png",
+    "px": "2447x608"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Laâyoune-Sakia El Hamra",
+  "id": "msps-direction-regionale-laayoune-sakia-el-hamra",
+  "categorie": "ministere-sante",
+  "region": "laayoune-sakia-el-hamra",
+  "description": "En-tête de la Direction Régionale Laâyoune-Sakia El Hamra du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية العيون-الساقية الحمراء) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-laayoune-sakia-el-hamra.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-laayoune-sakia-el-hamra.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-laayoune-sakia-el-hamra.png",
+    "format": "png",
+    "px": "2521x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Laâyoune-Sakia El Hamra N&B",
+  "id": "msps-direction-regionale-laayoune-sakia-el-hamra-nb",
+  "categorie": "ministere-sante",
+  "region": "laayoune-sakia-el-hamra",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-laayoune-sakia-el-hamra — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-laayoune-sakia-el-hamra-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-laayoune-sakia-el-hamra-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-laayoune-sakia-el-hamra-nb.png",
+    "format": "png",
+    "px": "2521x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Dakhla-Oued Ed-Dahab",
+  "id": "msps-direction-regionale-dakhla-oued-ed-dahab",
+  "categorie": "ministere-sante",
+  "region": "dakhla-oued-ed-dahab",
+  "description": "En-tête de la Direction Régionale Dakhla-Oued Ed-Dahab du MSPS : français à gauche (Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale), armoiries au centre, arabe + tifinagh à droite (المديرية الجهوية الداخلة-وادي الذهب) — texte vectorisé, généré par outils/entete_direction_regionale.py",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-dakhla-oued-ed-dahab.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-dakhla-oued-ed-dahab.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-dakhla-oued-ed-dahab.png",
+    "format": "png",
+    "px": "2518x610"
+   }
+  ]
+ },
+ {
+  "element": "msps-direction-regionale",
+  "variante": "Direction Régionale Dakhla-Oued Ed-Dahab N&B",
+  "id": "msps-direction-regionale-dakhla-oued-ed-dahab-nb",
+  "categorie": "ministere-sante",
+  "region": "dakhla-oued-ed-dahab",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-direction-regionale-dakhla-oued-ed-dahab — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-dakhla-oued-ed-dahab-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-dakhla-oued-ed-dahab-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-direction-regionale-dakhla-oued-ed-dahab-nb.png",
+    "format": "png",
+    "px": "2518x610"
+   }
+  ]
+ },
+ {
   "element": "ministere-sante",
   "variante": "emblème seul — noir & blanc",
   "categorie": "ministere-sante",

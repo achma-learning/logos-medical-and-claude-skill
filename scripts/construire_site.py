@@ -46,8 +46,11 @@ for e in cat:
     nb = os.path.join(sortie, "data", "png-nb", f"{e['id']}-nb.png")
     im.save(nb, optimize=True)
     formats["nb"] = {"kb": kb(nb)}
-    out.append({"id": e["id"], "element": e["element"], "variante": e["variante"],
-                "categorie": e["categorie"], "description": e["description"], "formats": formats})
+    item = {"id": e["id"], "element": e["element"], "variante": e["variante"],
+            "categorie": e["categorie"], "description": e["description"], "formats": formats}
+    if e.get("region"):          # variantes par région (sélecteur de région du site)
+        item["region"] = e["region"]
+    out.append(item)
 
 with open(os.path.join(sortie, "data", "catalogue.js"), "w", encoding="utf-8") as fh:
     fh.write("/* Généré par scripts/construire_site.py — ne pas éditer à la main. */\n")

@@ -1,6 +1,6 @@
 ---
 name: logos-officiels-maroc
-description: Bibliothèque de 54 logos marocains optimisés (PNG transparent + SVG/PDF vectoriels quand disponibles) — armoiries, drapeau et carte du Maroc, Région Marrakech-Safi (logo, drapeau) et armoiries de la ville de Marrakech, Ministère de la Santé / MSPS, CHU Mohammed VI et Hôpital Ibn Tofail, FMPM, Université Cadi Ayyad, associations AMIMA (médecins internes) et ALMOQUIM (médecins résidents) de Marrakech, OMS/WHO, Ordre des Médecins, Croissant-Rouge, Centre de Transfusion Sanguine, Fondation Mohammed V, FAR et Hôpital Militaire Avicenne de Marrakech — avec un script qui remet le logo demandé en PNG téléchargeable, plus les générateurs PDF des formulaires de la Préfecture de Marrakech (cessation/reprise de service, note de stage 5ème année). À utiliser DÈS que l'utilisateur demande, cite ou a besoin d'un logo, d'un emblème, des armoiries, d'un en-tête officiel, d'une page de garde, d'une attestation, d'un formulaire ou d'une lettre à en-tête — même s'il a joint son propre fichier.
+description: Bibliothèque de 78 logos marocains optimisés (PNG transparent + SVG/PDF vectoriels quand disponibles) — armoiries, drapeau et carte du Maroc, Région Marrakech-Safi (logo, drapeau) et armoiries de la ville de Marrakech, Ministère de la Santé / MSPS (+ 12 directions régionales), CHU Mohammed VI et Hôpital Ibn Tofail, FMPM, Université Cadi Ayyad, associations AMIMA (médecins internes) et ALMOQUIM (médecins résidents) de Marrakech, OMS/WHO, Ordre des Médecins, Croissant-Rouge, Centre de Transfusion Sanguine, Fondation Mohammed V, FAR et Hôpital Militaire Avicenne de Marrakech — avec un script qui remet le logo demandé en PNG téléchargeable, plus les générateurs PDF des formulaires de la Préfecture de Marrakech (cessation/reprise de service, note de stage 5ème année). À utiliser DÈS que l'utilisateur demande, cite ou a besoin d'un logo, d'un emblème, des armoiries, d'un en-tête officiel, d'une page de garde, d'une attestation, d'un formulaire ou d'une lettre à en-tête — même s'il a joint son propre fichier.
 ---
 
 # Logos officiels marocains + formulaires MS Marrakech
@@ -83,6 +83,37 @@ Chaque entrée = un **élément** (organisme) + une **variante** ; un élément 
 | ministere-sante | emblème seul — noir & blanc | `ms-embleme-nb` | svg, pdf, png 1020x932 |
 | ministere-sante | vertical trilingue — noir & blanc | `msps-logo-vertical-nb` | svg, pdf, png 1655x1349 |
 | ministere-sante | horizontal trilingue — noir & blanc | `msps-logo-horizontal-nb` | png 875x199 |
+
+### Directions Régionales MSPS (12 régions, couleur + N&B)
+
+En-tête « Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale <région> » (français à gauche, armoiries au centre, arabe + tifinagh à droite), une variante par région (découpage de 2015) et sa version N&B (`-nb`). **Demande « en-tête direction régionale » sans région → demander la région** (12 choix : donner la liste, ou proposer d'abord celle évoquée dans la conversation). Id : `msps-direction-regionale-<region>[-nb]`.
+
+| Élément | Variante | id | Formats |
+|---|---|---|---|
+| msps-direction-regionale | Direction Régionale Tanger-Tétouan-Al Hoceïma | `msps-direction-regionale-tanger-tetouan-al-hoceima` | svg, pdf, png 2505x610 |
+| msps-direction-regionale | Direction Régionale Tanger-Tétouan-Al Hoceïma N&B | `msps-direction-regionale-tanger-tetouan-al-hoceima-nb` | svg, pdf, png 2505x610 |
+| msps-direction-regionale | Direction Régionale l’Oriental | `msps-direction-regionale-oriental` | svg, pdf, png 2399x608 |
+| msps-direction-regionale | Direction Régionale l’Oriental N&B | `msps-direction-regionale-oriental-nb` | svg, pdf, png 2399x608 |
+| msps-direction-regionale | Direction Régionale Fès-Meknès | `msps-direction-regionale-fes-meknes` | svg, pdf, png 2385x606 |
+| msps-direction-regionale | Direction Régionale Fès-Meknès N&B | `msps-direction-regionale-fes-meknes-nb` | svg, pdf, png 2385x606 |
+| msps-direction-regionale | Direction Régionale Rabat-Salé-Kénitra | `msps-direction-regionale-rabat-sale-kenitra` | svg, pdf, png 2529x610 |
+| msps-direction-regionale | Direction Régionale Rabat-Salé-Kénitra N&B | `msps-direction-regionale-rabat-sale-kenitra-nb` | svg, pdf, png 2529x610 |
+| msps-direction-regionale | Direction Régionale Béni Mellal-Khénifra | `msps-direction-regionale-beni-mellal-khenifra` | svg, pdf, png 2470x608 |
+| msps-direction-regionale | Direction Régionale Béni Mellal-Khénifra N&B | `msps-direction-regionale-beni-mellal-khenifra-nb` | svg, pdf, png 2470x608 |
+| msps-direction-regionale | Direction Régionale Casablanca-Settat | `msps-direction-regionale-casablanca-settat` | svg, pdf, png 2510x610 |
+| msps-direction-regionale | Direction Régionale Casablanca-Settat N&B | `msps-direction-regionale-casablanca-settat-nb` | svg, pdf, png 2510x610 |
+| msps-direction-regionale | Direction Régionale Marrakech-Safi | `msps-direction-regionale-marrakech-safi` | svg, pdf, png 2433x608 |
+| msps-direction-regionale | Direction Régionale Marrakech-Safi N&B | `msps-direction-regionale-marrakech-safi-nb` | svg, pdf, png 2433x608 |
+| msps-direction-regionale | Direction Régionale Drâa-Tafilalet | `msps-direction-regionale-draa-tafilalet` | svg, pdf, png 2422x608 |
+| msps-direction-regionale | Direction Régionale Drâa-Tafilalet N&B | `msps-direction-regionale-draa-tafilalet-nb` | svg, pdf, png 2422x608 |
+| msps-direction-regionale | Direction Régionale Souss-Massa | `msps-direction-regionale-souss-massa` | svg, pdf, png 2395x606 |
+| msps-direction-regionale | Direction Régionale Souss-Massa N&B | `msps-direction-regionale-souss-massa-nb` | svg, pdf, png 2395x606 |
+| msps-direction-regionale | Direction Régionale Guelmim-Oued Noun | `msps-direction-regionale-guelmim-oued-noun` | svg, pdf, png 2447x608 |
+| msps-direction-regionale | Direction Régionale Guelmim-Oued Noun N&B | `msps-direction-regionale-guelmim-oued-noun-nb` | svg, pdf, png 2447x608 |
+| msps-direction-regionale | Direction Régionale Laâyoune-Sakia El Hamra | `msps-direction-regionale-laayoune-sakia-el-hamra` | svg, pdf, png 2521x610 |
+| msps-direction-regionale | Direction Régionale Laâyoune-Sakia El Hamra N&B | `msps-direction-regionale-laayoune-sakia-el-hamra-nb` | svg, pdf, png 2521x610 |
+| msps-direction-regionale | Direction Régionale Dakhla-Oued Ed-Dahab | `msps-direction-regionale-dakhla-oued-ed-dahab` | svg, pdf, png 2518x610 |
+| msps-direction-regionale | Direction Régionale Dakhla-Oued Ed-Dahab N&B | `msps-direction-regionale-dakhla-oued-ed-dahab-nb` | svg, pdf, png 2518x610 |
 
 ### CHU Mohammed VI Marrakech
 
