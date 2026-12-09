@@ -49,8 +49,10 @@ REGIONS = {
 ENCRE = "#1a1a1a"
 FICHIERS_POLICES = {
     "fr": "eb-garamond-latin-500-normal.woff2",
-    "ar": "aref-ruqaa-arabic-700-normal.woff2",
-    "ar-lat": "aref-ruqaa-latin-700-normal.woff2",   # le trait d'union des noms arabes
+    # Arabe : le scan utilise une linéale arrondie commerciale (type Hacen) ; El Messiri en est
+    # l'équivalent libre le plus proche (trait uniforme, terminaisons rondes, ة bouclé, kashida).
+    "ar": "el-messiri-arabic-700-normal.woff2",
+    "ar-lat": "el-messiri-latin-700-normal.woff2",   # le trait d'union des noms arabes
     "tif": "noto-sans-tifinagh-tifinagh-400-normal.woff2",
 }
 _cache = {}
@@ -117,7 +119,9 @@ def bloc(lignes, cx, y_haut, largeur_max):
             taille = largeur_max * upem / av
         y += avant
         w = av * taille / upem
-        paths.append(f'<path d="{chemin(g, taille, cx - w / 2, y)}"/>')
+        # tifinagh : Noto n'existe qu'en regular -> léger contour pour retrouver la graisse du scan
+        epais = f' stroke="{ENCRE}" stroke-width="2.2" stroke-linejoin="round"' if cle == "tif" else ""
+        paths.append(f'<path d="{chemin(g, taille, cx - w / 2, y)}"{epais}/>')
     return paths, y
 
 
@@ -142,12 +146,12 @@ def svg(slug):
         ("Direction Régionale " + fr, "fr", 66, 100),
     ], 500, 225, LARG)
     droite, _ = bloc([
-        ("المملكة المغربية", "ar", 74, 0),
+        ("المملكـة المغربيــة", "ar", 64, 0),
         ("ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⵍⵎⵖⵔⵉⴱ", "tif", 40, 68),
-        ("وزارة الصحة والحماية الاجتماعية", "ar", 74, 108),
+        ("وزارة الصحـــة والحماية الاجتماعية", "ar", 64, 104),
         ("ⵜⴰⵎⴰⵡⴰⵙⵜ ⵏ ⵜⴷⵓⵙⵉ ⴷ ⵓⵃⵔⴰⴳ ⴰⵏⴰⵎⵓⵏ", "tif", 40, 68),
-        ("المديرية الجهوية " + ar, "ar", 74, 110),
-    ], 2100, 200, LARG)
+        ("المديرية الجهوية " + ar, "ar", 64, 106),
+    ], 2090, 215, LARG)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
             f'viewBox="0 0 {W} {H}" width="{W}" height="{H}">\n'
