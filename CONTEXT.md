@@ -1,8 +1,8 @@
 # logos-officiels-maroc — AI Context File
-_Last synced: 2026-12-06 @ e473c5a_
+_Last synced: 2026-12-09 @ 0afbd20 (+ directions régionales)_
 
 ## 1. What This Is (Plain English)
-- **In one sentence:** a Claude skill that keeps 54 cleaned-up official Moroccan logos (kingdom, Ministry of Health, CHU Marrakech, FMPM, WHO…) and hands the one you ask for back as a transparent PNG. It can also print two Marrakech Prefecture admin forms as PDFs, and the repo doubles as a searchable logo **website** (works offline and online, on GitHub Pages).
+- **In one sentence:** a Claude skill that keeps 78 cleaned-up official Moroccan logos (kingdom, Ministry of Health and its 12 regional directorates, CHU Marrakech, FMPM, WHO…) and hands the one you ask for back as a transparent PNG. It can also print two Marrakech Prefecture admin forms as PDFs, and the repo doubles as a searchable logo **website** (works offline and online, on GitHub Pages).
 - **Why it exists:** I keep needing these logos for letterheads, title pages, attestations and forms. Hunting for them online each time and cleaning off white backgrounds is a waste.
 - **Who uses it:** me, plus anyone I share the skill or repo with (medical students and residents in Marrakech). Public GitHub repo, MIT licence (`LICENSE`). The logos still belong to their institutions (`README.md`, "Avertissement").
 - **Vibe:** a polished personal tool. It's small, but the catalogue has to stay accurate because Claude trusts it blindly.
@@ -26,7 +26,7 @@ _Last synced: 2026-12-06 @ e473c5a_
 - **CI:** none (`.github/` absent). The only Actions runs are GitHub's automatic « pages build and deployment ».
 
 ## 4. Code Map (The Important Files Only)
-- `SKILL.md`: **the brain.** Claude reads it, and its rules (RULE 1 hand out a logo, RULE 2 ask before putting one in a document) drive the behaviour. It also holds a catalogue table per category. Watch out: the frontmatter `description` is 976 chars, and claude.ai caps it at 1024.
+- `SKILL.md`: **the brain.** Claude reads it, and its rules (RULE 1 hand out a logo, RULE 2 ask before putting one in a document) drive the behaviour. It also holds a catalogue table per category. Watch out: the frontmatter `description` is 1017 chars, and claude.ai caps it at 1024.
 - `assets/catalogue.json`: **the source of truth** for which logos exist. Each entry has `element` (organisation), `variante`, `id`, `categorie`, `description` and `fichiers[]` (with `px` for the PNG). One element can have several variants.
 - `assets/logos/<categorie>/<id>.<png|svg|pdf>`: the logo files. Every entry has a PNG; SVG/PDF exist only when a vector version is available.
 - `assets/couleur/`, `assets/nb/`: the 3 form logos (colour, and B&W on white). `assets/nb/` is hard-wired into the form scripts (`scripts/formulaire_cessation_reprise.py:18-20`).
@@ -34,9 +34,10 @@ _Last synced: 2026-12-06 @ e473c5a_
 - `scripts/donner_logo.py`: **entry point.** Searches without accents across id/element/variant/category/description. Exit code 2 means several matches (Claude must ask which). It writes `<id>.png`; with `--nb` it writes `<id>-nb.png`.
 - `scripts/optimiser_logo.py`, `vectoriser_logo.py`, `agrandir_logo.py`: prepare new logos (strip background + crop, trace to SVG, upscale ×4).
 - `scripts/formulaire_cessation_reprise.py`, `formulaire_note_stage.py`: A4 PDF forms. `note_stage` imports helpers via `from formulaire_cessation_reprise import *`.
-- `scripts/construire_site.py` + `assets/site-template/` (`index.html`, `manifest.json`, `sw.js`): build the static website from `catalogue.json`. Display names and search synonyms live in the `NAMES` / `ALIAS` tables (keyed by **element**) of the template's `index.html`; variants whose id ends in `-nb` also get B&W synonyms (« noir et blanc », N&B, impression, black and white, أبيض وأسود).
+- `scripts/construire_site.py` + `assets/site-template/` (`index.html`, `manifest.json`, `sw.js`): build the static website from `catalogue.json`. Display names and search synonyms live in the `NAMES` / `ALIAS` tables (keyed by **element**) of the template's `index.html`; variants whose id ends in `-nb` also get B&W synonyms (« noir et blanc », N&B, impression, black and white, أبيض وأسود). Catalogue entries with a `region` field (passed through by `construire_site.py`) collapse to one card per element + colour/N&B. The dialog then shows a **region checklist**: click a name to preview it, tick regions to download several at once, and toggle Couleur/N&B.
 - Website output at the repo root (generated, don't hand-edit): `index.html`, `manifest.json`, `sw.js`, `icons/`, `data/catalogue.js`, `data/{png,svg,pdf,png-nb}/`.
 - `outils/publier_site.sh`: repo-only. Builds the site in a temp folder, then copies it to the root. Stale `data/` files are only listed, and deleted only with `--supprimer`.
+- `outils/entete_direction_regionale.py` + `outils/polices/`: repo-only generator of the 24 `msps-direction-regionale-<region>[-nb]` headers (12 regions × colour/B&W). Text is shaped with HarfBuzz and turned into SVG paths, so the output needs no fonts. The fonts are OFL woff2 subsets from Fontsource, all from the Noto family for a clean, modern look (the user's choice over matching the scan): Noto Sans 500 (French), Noto Kufi Arabic 600 (Arabic, no kashida), Noto Sans Tifinagh (lightly stroked). The French block has 5 lines (the region on its own line), so every region name is the same size. Region names live in its `REGIONS` table. Needs `fonttools brotli uharfbuzz cairosvg`. To change a region name: edit `REGIONS`, rerun the script, then update the `px` values in `catalogue.json` and the tables.
 - `outils/verifier_catalogue.py`: repo-only check (not shipped in the skill). It exits 1 if `assets/` ≠ `catalogue.json` ≠ the `SKILL.md` / `README.md` tables, or if the "bibliothèque de N logos" count is wrong.
 - `build.sh`: preview sheet + check + zip. The zip holds only `SKILL.md README.md LICENSE assets/ scripts/`.
 - `to-add.md` (lowercase on purpose; the skill's upstream text sometimes says `TO-ADD.md`): wishlist of missing logos, in the format `| [ ] | prio | element | variantes | remarque |`, plus a "Fait" section.
@@ -66,6 +67,7 @@ _Last synced: 2026-12-06 @ e473c5a_
 
 ## 7. Current State
 - **Last shipped (2026-12-06, PR #3 + this PR):** synced skill v50. That added 5 logos (`msps-entete-trilingue-centre`, `fmpm-nouveau-logo`, `fmpm-palmes-texte-bleu-cartouche-gris`, `hopital-militaire-marrakech-badge-avicenne`, `hopital-militaire-marrakech-ecusson-caducee`), the site template and `construire_site.py`, for 53 logos total. Rebuilt the website. Added `outils/publier_site.sh`, the Avicenne name, FR/AR/EN aliases and B&W search synonyms. Then synced skill v51: `msps-entete-trilingue-centre-nb` + `scripts/nb_svg.py` (SVG → darkened greyscale), for 54 logos.
+- **2026-12-09:** added the 12 MSPS regional-directorate headers (`msps-direction-regionale-<region>`) plus their N&B versions, for 78 logos. Layout copied from the official Béni Mellal-Khénifra header. The site's region checklist is new too. The Tifinagh ministry line copies the existing `msps-entete-trilingue-centre` letter for letter (ends in « ⵓⵃⵔⴰⴳ ⴰⵏⴰⵎⵓⵏ »). Fonts deliberately differ from the scan: the user chose a clean, modern style (Noto family) over imitating the scan's Gabriola-like Latin and Hacen-type Arabic.
 - **Working on now:** keeping the repo as a shareable backup of the skill.
 - **Next up:** Re-upload `dist/logos-officiels-maroc.zip` to Claude. Fill `to-add.md` with the logos that are still missing (currently empty).
 

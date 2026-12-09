@@ -1,6 +1,6 @@
 # logos-officiels-maroc
 
-Skill Claude : bibliothèque de **54 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
+Skill Claude : bibliothèque de **78 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
 
 ![catalogue](assets/catalogue.png)
 
@@ -26,7 +26,7 @@ assets/logos/<catégorie>/ fichiers des logos (seul emplacement — pas de copie
 assets/couleur, assets/nb logos des formulaires PDF
 assets/site-template/    gabarit du site web (index.html, manifest.json, sw.js)
 scripts/                 donner / optimiser / agrandir / vectoriser / nb_svg / planche / construire_site + formulaires PDF
-outils/                  vérification du catalogue, publication du site (hors skill)
+outils/                  vérification du catalogue, publication du site, générateur des en-têtes de directions régionales + polices OFL (hors skill)
 index.html, sw.js, data/ site web des logos (GitHub Pages) — généré, ne pas éditer à la main
 build.sh                 planche + vérification + zip de la skill dans dist/
 CONTEXT.md               contexte du projet pour les assistants IA
@@ -60,6 +60,37 @@ CONTEXT.md               contexte du projet pour les assistants IA
 | `ms-embleme-nb` | Emblème du Ministère de la Santé en niveaux de gris (impression N&B, fond transparent) — même rendu que le formulaire cessation/reprise | pdf, png, svg |
 | `msps-logo-vertical-nb` | Logo MSPS vertical trilingue en niveaux de gris (impression N&B, fond transparent) | pdf, png, svg |
 | `msps-logo-horizontal-nb` | Logo MSPS horizontal trilingue en niveaux de gris (impression N&B, fond transparent) | png |
+
+#### Directions régionales MSPS (12 régions, couleur + N&B)
+
+En-tête « Direction Régionale » : français à gauche, armoiries au centre, arabe + tifinagh à droite. Style sobre et moderne (Noto Sans, Noto Kufi Arabic, Noto Sans Tifinagh). Généré par `outils/entete_direction_regionale.py` (polices OFL dans `outils/polices/`).
+
+| id | description | formats |
+|---|---|---|
+| `msps-direction-regionale-tanger-tetouan-al-hoceima` | Direction Régionale Tanger-Tétouan-Al Hoceïma — couleur | pdf, png, svg |
+| `msps-direction-regionale-tanger-tetouan-al-hoceima-nb` | Direction Régionale Tanger-Tétouan-Al Hoceïma N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-oriental` | Direction Régionale l’Oriental — couleur | pdf, png, svg |
+| `msps-direction-regionale-oriental-nb` | Direction Régionale l’Oriental N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-fes-meknes` | Direction Régionale Fès-Meknès — couleur | pdf, png, svg |
+| `msps-direction-regionale-fes-meknes-nb` | Direction Régionale Fès-Meknès N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-rabat-sale-kenitra` | Direction Régionale Rabat-Salé-Kénitra — couleur | pdf, png, svg |
+| `msps-direction-regionale-rabat-sale-kenitra-nb` | Direction Régionale Rabat-Salé-Kénitra N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-beni-mellal-khenifra` | Direction Régionale Béni Mellal-Khénifra — couleur | pdf, png, svg |
+| `msps-direction-regionale-beni-mellal-khenifra-nb` | Direction Régionale Béni Mellal-Khénifra N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-casablanca-settat` | Direction Régionale Casablanca-Settat — couleur | pdf, png, svg |
+| `msps-direction-regionale-casablanca-settat-nb` | Direction Régionale Casablanca-Settat N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-marrakech-safi` | Direction Régionale Marrakech-Safi — couleur | pdf, png, svg |
+| `msps-direction-regionale-marrakech-safi-nb` | Direction Régionale Marrakech-Safi N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-draa-tafilalet` | Direction Régionale Drâa-Tafilalet — couleur | pdf, png, svg |
+| `msps-direction-regionale-draa-tafilalet-nb` | Direction Régionale Drâa-Tafilalet N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-souss-massa` | Direction Régionale Souss-Massa — couleur | pdf, png, svg |
+| `msps-direction-regionale-souss-massa-nb` | Direction Régionale Souss-Massa N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-guelmim-oued-noun` | Direction Régionale Guelmim-Oued Noun — couleur | pdf, png, svg |
+| `msps-direction-regionale-guelmim-oued-noun-nb` | Direction Régionale Guelmim-Oued Noun N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-laayoune-sakia-el-hamra` | Direction Régionale Laâyoune-Sakia El Hamra — couleur | pdf, png, svg |
+| `msps-direction-regionale-laayoune-sakia-el-hamra-nb` | Direction Régionale Laâyoune-Sakia El Hamra N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
+| `msps-direction-regionale-dakhla-oued-ed-dahab` | Direction Régionale Dakhla-Oued Ed-Dahab — couleur | pdf, png, svg |
+| `msps-direction-regionale-dakhla-oued-ed-dahab-nb` | Direction Régionale Dakhla-Oued Ed-Dahab N&B — noir & blanc (gris assombri, gamma 1.8) | pdf, png, svg |
 
 ### chu-marrakech
 
