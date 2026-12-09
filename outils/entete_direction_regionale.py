@@ -7,6 +7,7 @@ Mise en page (d'après l'en-tête officiel de la Direction Régionale Béni Mell
   Direction Régionale <région>), armoiries au centre, arabe + tifinagh à droite.
 
 Outil du dépôt (hors skill) : il lit les polices de outils/polices/ (OFL, voir LICENCES-OFL.txt).
+Polices : Noto Sans (français), Noto Kufi Arabic (arabe), Noto Sans Tifinagh — une seule famille, style sobre.
 Dépendances : pip install fonttools brotli uharfbuzz cairosvg pillow
 
 Usage :
@@ -48,11 +49,10 @@ REGIONS = {
 
 ENCRE = "#1a1a1a"
 FICHIERS_POLICES = {
-    "fr": "eb-garamond-latin-500-normal.woff2",
-    # Arabe : le scan utilise une linéale arrondie commerciale (type Hacen) ; El Messiri en est
-    # l'équivalent libre le plus proche (trait uniforme, terminaisons rondes, ة bouclé, kashida).
-    "ar": "el-messiri-arabic-700-normal.woff2",
-    "ar-lat": "el-messiri-latin-700-normal.woff2",   # le trait d'union des noms arabes
+    # Style sobre et moderne : une seule famille (Noto) pour les trois écritures.
+    "fr": "noto-sans-latin-500-normal.woff2",
+    "ar": "noto-kufi-arabic-arabic-600-normal.woff2",
+    "ar-lat": "noto-kufi-arabic-latin-600-normal.woff2",   # le trait d'union des noms arabes
     "tif": "noto-sans-tifinagh-tifinagh-400-normal.woff2",
 }
 _cache = {}
@@ -140,18 +140,21 @@ def svg(slug):
     W, H = 2600, 640
     LARG = 960                       # armoiries : x 1027…1573 -> ~45 px de blanc de chaque côté
     gauche, _ = bloc([
-        ("Royaume du Maroc", "fr", 66, 0),
-        ("Ministère de la Santé", "fr", 66, 100),
-        ("et de la Protection sociale", "fr", 66, 100),
-        ("Direction Régionale " + fr, "fr", 66, 100),
-    ], 500, 225, LARG)
+        # 5 lignes, en miroir des 5 lignes arabe/tifinagh : la région a sa propre ligne,
+        # donc même taille pour toutes les régions (même Tanger-Tétouan-Al Hoceïma)
+        ("Royaume du Maroc", "fr", 52, 0),
+        ("Ministère de la Santé", "fr", 52, 82.5),
+        ("et de la Protection sociale", "fr", 52, 82.5),
+        ("Direction Régionale", "fr", 52, 82.5),
+        (fr, "fr", 52, 82.5),                     # « de l’Oriental » reste en minuscule (suite de la ligne)
+    ], 500, 210, LARG)
     droite, _ = bloc([
-        ("المملكـة المغربيــة", "ar", 64, 0),
-        ("ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⵍⵎⵖⵔⵉⴱ", "tif", 40, 68),
-        ("وزارة الصحـــة والحماية الاجتماعية", "ar", 64, 104),
-        ("ⵜⴰⵎⴰⵡⴰⵙⵜ ⵏ ⵜⴷⵓⵙⵉ ⴷ ⵓⵃⵔⴰⴳ ⴰⵏⴰⵎⵓⵏ", "tif", 40, 68),
-        ("المديرية الجهوية " + ar, "ar", 64, 106),
-    ], 2090, 215, LARG)
+        ("المملكة المغربية", "ar", 52, 0),
+        ("ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⵍⵎⵖⵔⵉⴱ", "tif", 38, 64),
+        ("وزارة الصحة والحماية الاجتماعية", "ar", 52, 100),
+        ("ⵜⴰⵎⴰⵡⴰⵙⵜ ⵏ ⵜⴷⵓⵙⵉ ⴷ ⵓⵃⵔⴰⴳ ⴰⵏⴰⵎⵓⵏ", "tif", 38, 64),
+        ("المديرية الجهوية " + ar, "ar", 52, 102),
+    ], 2100, 210, LARG)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
             f'viewBox="0 0 {W} {H}" width="{W}" height="{H}">\n'

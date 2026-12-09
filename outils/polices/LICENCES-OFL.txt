@@ -1,8 +1,8 @@
 Polices utilisées par outils/entete_direction_regionale.py (sous-ensembles woff2 publiés par Fontsource).
 Toutes sous licence SIL Open Font License 1.1 — textes complets ci-dessous.
 
-=================== el-messiri ===================
-Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri)
+=================== noto-sans ===================
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic) NotoSans-Italic[wdth,wght].ttf: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -97,8 +97,8 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 
-=================== eb-garamond ===================
-Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12) EBGaramond-Italic[wght].ttf: Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+=================== noto-kufi-arabic ===================
+Copyright 2019-2022 Google LLC. All Rights Reserved.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

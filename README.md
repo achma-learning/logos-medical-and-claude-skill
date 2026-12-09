@@ -63,7 +63,7 @@ CONTEXT.md               contexte du projet pour les assistants IA
 
 #### Directions régionales MSPS (12 régions, couleur + N&B)
 
-En-tête « Direction Régionale » : français à gauche, armoiries au centre, arabe + tifinagh à droite. Généré par `outils/entete_direction_regionale.py` (polices OFL dans `outils/polices/`).
+En-tête « Direction Régionale » : français à gauche, armoiries au centre, arabe + tifinagh à droite. Style sobre et moderne (Noto Sans, Noto Kufi Arabic, Noto Sans Tifinagh). Généré par `outils/entete_direction_regionale.py` (polices OFL dans `outils/polices/`).
 
 | id | description | formats |
 |---|---|---|

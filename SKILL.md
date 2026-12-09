@@ -86,34 +86,34 @@ Chaque entrée = un **élément** (organisme) + une **variante** ; un élément 
 
 ### Directions Régionales MSPS (12 régions, couleur + N&B)
 
-En-tête « Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale <région> » (français à gauche, armoiries au centre, arabe + tifinagh à droite), une variante par région (découpage de 2015) et sa version N&B (`-nb`). **Demande « en-tête direction régionale » sans région → demander la région** (12 choix : donner la liste, ou proposer d'abord celle évoquée dans la conversation). Id : `msps-direction-regionale-<region>[-nb]`.
+En-tête « Royaume du Maroc / Ministère de la Santé / et de la Protection sociale / Direction Régionale / <région> » (français à gauche, armoiries au centre, arabe + tifinagh à droite ; style sobre, polices Noto), une variante par région (découpage de 2015) et sa version N&B (`-nb`). **Demande « en-tête direction régionale » sans région → demander la région** (12 choix : donner la liste, ou proposer d'abord celle évoquée dans la conversation). Id : `msps-direction-regionale-<region>[-nb]`.
 
 | Élément | Variante | id | Formats |
 |---|---|---|---|
-| msps-direction-regionale | Direction Régionale Tanger-Tétouan-Al Hoceïma | `msps-direction-regionale-tanger-tetouan-al-hoceima` | svg, pdf, png 2597x610 |
-| msps-direction-regionale | Direction Régionale Tanger-Tétouan-Al Hoceïma N&B | `msps-direction-regionale-tanger-tetouan-al-hoceima-nb` | svg, pdf, png 2597x610 |
-| msps-direction-regionale | Direction Régionale l’Oriental | `msps-direction-regionale-oriental` | svg, pdf, png 2498x608 |
-| msps-direction-regionale | Direction Régionale l’Oriental N&B | `msps-direction-regionale-oriental-nb` | svg, pdf, png 2498x608 |
-| msps-direction-regionale | Direction Régionale Fès-Meknès | `msps-direction-regionale-fes-meknes` | svg, pdf, png 2486x608 |
-| msps-direction-regionale | Direction Régionale Fès-Meknès N&B | `msps-direction-regionale-fes-meknes-nb` | svg, pdf, png 2486x608 |
-| msps-direction-regionale | Direction Régionale Rabat-Salé-Kénitra | `msps-direction-regionale-rabat-sale-kenitra` | svg, pdf, png 2596x610 |
-| msps-direction-regionale | Direction Régionale Rabat-Salé-Kénitra N&B | `msps-direction-regionale-rabat-sale-kenitra-nb` | svg, pdf, png 2596x610 |
-| msps-direction-regionale | Direction Régionale Béni Mellal-Khénifra | `msps-direction-regionale-beni-mellal-khenifra` | svg, pdf, png 2573x610 |
-| msps-direction-regionale | Direction Régionale Béni Mellal-Khénifra N&B | `msps-direction-regionale-beni-mellal-khenifra-nb` | svg, pdf, png 2573x610 |
-| msps-direction-regionale | Direction Régionale Casablanca-Settat | `msps-direction-regionale-casablanca-settat` | svg, pdf, png 2596x610 |
-| msps-direction-regionale | Direction Régionale Casablanca-Settat N&B | `msps-direction-regionale-casablanca-settat-nb` | svg, pdf, png 2596x610 |
-| msps-direction-regionale | Direction Régionale Marrakech-Safi | `msps-direction-regionale-marrakech-safi` | svg, pdf, png 2538x610 |
-| msps-direction-regionale | Direction Régionale Marrakech-Safi N&B | `msps-direction-regionale-marrakech-safi-nb` | svg, pdf, png 2538x610 |
-| msps-direction-regionale | Direction Régionale Drâa-Tafilalet | `msps-direction-regionale-draa-tafilalet` | svg, pdf, png 2514x610 |
-| msps-direction-regionale | Direction Régionale Drâa-Tafilalet N&B | `msps-direction-regionale-draa-tafilalet-nb` | svg, pdf, png 2514x610 |
-| msps-direction-regionale | Direction Régionale Souss-Massa | `msps-direction-regionale-souss-massa` | svg, pdf, png 2496x608 |
-| msps-direction-regionale | Direction Régionale Souss-Massa N&B | `msps-direction-regionale-souss-massa-nb` | svg, pdf, png 2496x608 |
-| msps-direction-regionale | Direction Régionale Guelmim-Oued Noun | `msps-direction-regionale-guelmim-oued-noun` | svg, pdf, png 2550x610 |
-| msps-direction-regionale | Direction Régionale Guelmim-Oued Noun N&B | `msps-direction-regionale-guelmim-oued-noun-nb` | svg, pdf, png 2550x610 |
-| msps-direction-regionale | Direction Régionale Laâyoune-Sakia El Hamra | `msps-direction-regionale-laayoune-sakia-el-hamra` | svg, pdf, png 2597x610 |
-| msps-direction-regionale | Direction Régionale Laâyoune-Sakia El Hamra N&B | `msps-direction-regionale-laayoune-sakia-el-hamra-nb` | svg, pdf, png 2597x610 |
-| msps-direction-regionale | Direction Régionale Dakhla-Oued Ed-Dahab | `msps-direction-regionale-dakhla-oued-ed-dahab` | svg, pdf, png 2596x610 |
-| msps-direction-regionale | Direction Régionale Dakhla-Oued Ed-Dahab N&B | `msps-direction-regionale-dakhla-oued-ed-dahab-nb` | svg, pdf, png 2596x610 |
+| msps-direction-regionale | Direction Régionale Tanger-Tétouan-Al Hoceïma | `msps-direction-regionale-tanger-tetouan-al-hoceima` | svg, pdf, png 2463x608 |
+| msps-direction-regionale | Direction Régionale Tanger-Tétouan-Al Hoceïma N&B | `msps-direction-regionale-tanger-tetouan-al-hoceima-nb` | svg, pdf, png 2463x608 |
+| msps-direction-regionale | Direction Régionale l’Oriental | `msps-direction-regionale-oriental` | svg, pdf, png 2342x606 |
+| msps-direction-regionale | Direction Régionale l’Oriental N&B | `msps-direction-regionale-oriental-nb` | svg, pdf, png 2342x606 |
+| msps-direction-regionale | Direction Régionale Fès-Meknès | `msps-direction-regionale-fes-meknes` | svg, pdf, png 2342x606 |
+| msps-direction-regionale | Direction Régionale Fès-Meknès N&B | `msps-direction-regionale-fes-meknes-nb` | svg, pdf, png 2342x606 |
+| msps-direction-regionale | Direction Régionale Rabat-Salé-Kénitra | `msps-direction-regionale-rabat-sale-kenitra` | svg, pdf, png 2412x608 |
+| msps-direction-regionale | Direction Régionale Rabat-Salé-Kénitra N&B | `msps-direction-regionale-rabat-sale-kenitra-nb` | svg, pdf, png 2412x608 |
+| msps-direction-regionale | Direction Régionale Béni Mellal-Khénifra | `msps-direction-regionale-beni-mellal-khenifra` | svg, pdf, png 2371x606 |
+| msps-direction-regionale | Direction Régionale Béni Mellal-Khénifra N&B | `msps-direction-regionale-beni-mellal-khenifra-nb` | svg, pdf, png 2371x606 |
+| msps-direction-regionale | Direction Régionale Casablanca-Settat | `msps-direction-regionale-casablanca-settat` | svg, pdf, png 2409x608 |
+| msps-direction-regionale | Direction Régionale Casablanca-Settat N&B | `msps-direction-regionale-casablanca-settat-nb` | svg, pdf, png 2409x608 |
+| msps-direction-regionale | Direction Régionale Marrakech-Safi | `msps-direction-regionale-marrakech-safi` | svg, pdf, png 2347x606 |
+| msps-direction-regionale | Direction Régionale Marrakech-Safi N&B | `msps-direction-regionale-marrakech-safi-nb` | svg, pdf, png 2347x606 |
+| msps-direction-regionale | Direction Régionale Drâa-Tafilalet | `msps-direction-regionale-draa-tafilalet` | svg, pdf, png 2342x606 |
+| msps-direction-regionale | Direction Régionale Drâa-Tafilalet N&B | `msps-direction-regionale-draa-tafilalet-nb` | svg, pdf, png 2342x606 |
+| msps-direction-regionale | Direction Régionale Souss-Massa | `msps-direction-regionale-souss-massa` | svg, pdf, png 2342x606 |
+| msps-direction-regionale | Direction Régionale Souss-Massa N&B | `msps-direction-regionale-souss-massa-nb` | svg, pdf, png 2342x606 |
+| msps-direction-regionale | Direction Régionale Guelmim-Oued Noun | `msps-direction-regionale-guelmim-oued-noun` | svg, pdf, png 2346x606 |
+| msps-direction-regionale | Direction Régionale Guelmim-Oued Noun N&B | `msps-direction-regionale-guelmim-oued-noun-nb` | svg, pdf, png 2346x606 |
+| msps-direction-regionale | Direction Régionale Laâyoune-Sakia El Hamra | `msps-direction-regionale-laayoune-sakia-el-hamra` | svg, pdf, png 2440x608 |
+| msps-direction-regionale | Direction Régionale Laâyoune-Sakia El Hamra N&B | `msps-direction-regionale-laayoune-sakia-el-hamra-nb` | svg, pdf, png 2440x608 |
+| msps-direction-regionale | Direction Régionale Dakhla-Oued Ed-Dahab | `msps-direction-regionale-dakhla-oued-ed-dahab` | svg, pdf, png 2419x608 |
+| msps-direction-regionale | Direction Régionale Dakhla-Oued Ed-Dahab N&B | `msps-direction-regionale-dakhla-oued-ed-dahab-nb` | svg, pdf, png 2419x608 |
 
 ### CHU Mohammed VI Marrakech
 
