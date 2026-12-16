@@ -158,7 +158,7 @@ En-tête « Royaume du Maroc / Ministère de la Santé / et de la Protection soc
 | ordre-medecins | emblème doré | `ordre-medecins-embleme` | svg, pdf, png 1202x1204 |
 | ordre-medecins | emblème couronné, légende « الهيئة الوطنية للطبيبات والأطباء » | `ordre-medecins-embleme-cnom` | svg, pdf, png 1632x1548 |
 | ordre-medecins | bandeau ar/fr | `ordre-medecins-bandeau` | png 881x122 |
-| ordre-medecins-dentistes | emblème rond couleur (ONMD) | `onmd-embleme` | svg, pdf, png 2000x2000 |
+| ordre-medecins-dentistes | emblème rond couleur (ONMD) | `onmd-embleme` | svg, pdf, png 2040x2040 |
 | ordre-medecins-dentistes | emblème rond turquoise | `onmd-embleme-turquoise` | svg, pdf, png 2000x2000 |
 | ordre-medecins-dentistes | badge rond, légende française | `onmd-badge-fr` | png 400x400 |
 | ordre-medecins-dentistes | en-tête trilingue (fr/en · emblème · ar/tifinagh) | `onmd-entete-trilingue` | png 1123x329 |

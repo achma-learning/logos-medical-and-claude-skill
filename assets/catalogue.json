@@ -1156,7 +1156,7 @@
   "variante": "emblème rond couleur",
   "categorie": "organismes-sante",
   "id": "onmd-embleme",
-  "description": "Ordre National des Médecins Dentistes (ONMD, هيئة أطباء الأسنان الوطنية) — emblème rond rouge/vert, légende arabe + « ONMD » — vectorisé (tracé)",
+  "description": "Ordre National des Médecins Dentistes (ONMD, هيئة أطباء الأسنان الوطنية) — emblème rond rouge/vert, légende arabe + « ONMD » — vectoriel (vector.ma)",
   "fichiers": [
    {
     "fichier": "assets/logos/organismes-sante/onmd-embleme.svg",
@@ -1169,7 +1169,7 @@
    {
     "fichier": "assets/logos/organismes-sante/onmd-embleme.png",
     "format": "png",
-    "px": "2000x2000"
+    "px": "2040x2040"
    }
   ]
  },

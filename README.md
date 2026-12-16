@@ -128,7 +128,7 @@ En-tête « Direction Régionale » : français à gauche, armoiries au centre, 
 | `ordre-medecins-embleme` | Conseil National de l'Ordre des Médecins — emblème doré — vectoriel | pdf, png, svg |
 | `ordre-medecins-embleme-cnom` | Conseil National de l'Ordre des Médecins — emblème actuel (légende « الهيئة الوطنية للطبيبات والأطباء ») — vectoriel | pdf, png, svg |
 | `ordre-medecins-bandeau` | Ordre National des Médecins — bandeau ar/tifinagh/fr + emblème | png |
-| `onmd-embleme` | Ordre National des Médecins Dentistes (ONMD) — emblème rond rouge/vert — vectorisé (tracé) | pdf, png, svg |
+| `onmd-embleme` | Ordre National des Médecins Dentistes (ONMD) — emblème rond rouge/vert — vectoriel (vector.ma) | pdf, png, svg |
 | `onmd-embleme-turquoise` | ONMD — emblème rond monochrome turquoise — vectorisé (tracé) | pdf, png, svg |
 | `onmd-badge-fr` | ONMD — badge rond, légende française | png |
 | `onmd-entete-trilingue` | ONMD — en-tête horizontal fr/en · emblème · ar/tifinagh | png |

@@ -1194,20 +1194,20 @@ window.LOGOS = [
   "element": "ordre-medecins-dentistes",
   "variante": "emblème rond couleur",
   "categorie": "organismes-sante",
-  "description": "Ordre National des Médecins Dentistes (ONMD, هيئة أطباء الأسنان الوطنية) — emblème rond rouge/vert, légende arabe + « ONMD » — vectorisé (tracé)",
+  "description": "Ordre National des Médecins Dentistes (ONMD, هيئة أطباء الأسنان الوطنية) — emblème rond rouge/vert, légende arabe + « ONMD » — vectoriel (vector.ma)",
   "formats": {
    "svg": {
-    "kb": 198.2
+    "kb": 89.3
    },
    "pdf": {
-    "kb": 102.0
+    "kb": 20.7
    },
    "png": {
-    "kb": 471.7,
-    "px": "2000x2000"
+    "kb": 518.1,
+    "px": "2040x2040"
    },
    "nb": {
-    "kb": 236.1
+    "kb": 304.8
    }
   }
  },
