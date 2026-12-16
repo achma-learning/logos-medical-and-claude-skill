@@ -1,6 +1,6 @@
 # logos-officiels-maroc
 
-Skill Claude : bibliothèque de **82 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
+Skill Claude : bibliothèque de **83 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
 
 ![catalogue](assets/catalogue.png)
 
@@ -126,7 +126,8 @@ En-tête « Direction Régionale » : français à gauche, armoiries au centre, 
 | id | description | formats |
 |---|---|---|
 | `ordre-medecins-embleme` | Conseil National de l'Ordre des Médecins — emblème doré — vectoriel | pdf, png, svg |
-| `ordre-medecins-bandeau` | Ordre National des Médecins — bandeau ar/fr + armoiries | png |
+| `ordre-medecins-embleme-cnom` | Conseil National de l'Ordre des Médecins — emblème actuel (légende « الهيئة الوطنية للطبيبات والأطباء ») — vectoriel | pdf, png, svg |
+| `ordre-medecins-bandeau` | Ordre National des Médecins — bandeau ar/tifinagh/fr + emblème | png |
 | `onmd-embleme` | Ordre National des Médecins Dentistes (ONMD) — emblème rond rouge/vert — vectorisé (tracé) | pdf, png, svg |
 | `onmd-embleme-turquoise` | ONMD — emblème rond monochrome turquoise — vectorisé (tracé) | pdf, png, svg |
 | `onmd-badge-fr` | ONMD — badge rond, légende française | png |

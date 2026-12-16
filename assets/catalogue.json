@@ -1117,15 +1117,37 @@
  },
  {
   "element": "ordre-medecins",
+  "variante": "emblème couronné, légende « الهيئة الوطنية للطبيبات والأطباء »",
+  "categorie": "organismes-sante",
+  "id": "ordre-medecins-embleme-cnom",
+  "description": "Conseil National de l'Ordre des Médecins — emblème actuel (couronne, étoile à caducée sur fond vert, légende « الهيئة الوطنية للطبيبات والأطباء », sans cartouche « طبيب ») — vectoriel (vector.ma)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/organismes-sante/ordre-medecins-embleme-cnom.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/organismes-sante/ordre-medecins-embleme-cnom.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/organismes-sante/ordre-medecins-embleme-cnom.png",
+    "format": "png",
+    "px": "1632x1548"
+   }
+  ]
+ },
+ {
+  "element": "ordre-medecins",
   "variante": "bandeau ar/fr",
   "categorie": "organismes-sante",
   "id": "ordre-medecins-bandeau",
-  "description": "Ordre National des Médecins — bandeau ar/fr + armoiries",
+  "description": "Ordre National des Médecins — bandeau ar/tifinagh/fr + emblème · « المملكة المغربية / Royaume du Maroc »",
   "fichiers": [
    {
     "fichier": "assets/logos/organismes-sante/ordre-medecins-bandeau.png",
     "format": "png",
-    "px": "586x81"
+    "px": "881x122"
    }
   ]
  },
