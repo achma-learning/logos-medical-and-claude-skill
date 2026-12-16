@@ -885,6 +885,28 @@ window.LOGOS = [
   }
  },
  {
+  "id": "dmp-direction-medicament-pharmacie",
+  "element": "dmp",
+  "variante": "logo vertical",
+  "categorie": "ministere-sante",
+  "description": "Direction des Médicaments et de la Pharmacie (DMP, Ministère de la Santé) — sigle dMP + nom ; missions reprises par l'AMMPS (loi 10-22) — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 98.7
+   },
+   "pdf": {
+    "kb": 49.1
+   },
+   "png": {
+    "kb": 119.4,
+    "px": "2001x1100"
+   },
+   "nb": {
+    "kb": 76.4
+   }
+  }
+ },
+ {
   "id": "chu-mohammed-vi-embleme",
   "element": "chu-mohammed-vi",
   "variante": "vertical grand",
@@ -1505,6 +1527,50 @@ window.LOGOS = [
    },
    "nb": {
     "kb": 132.0
+   }
+  }
+ },
+ {
+  "id": "pharmacie-enseigne",
+  "element": "pharmacie",
+  "variante": "enseigne verte",
+  "categorie": "autres",
+  "description": "Enseigne « PHARMACIE » — panneau vert, texte blanc, filet blanc et cadre noir — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 63.5
+   },
+   "pdf": {
+    "kb": 27.8
+   },
+   "png": {
+    "kb": 46.5,
+    "px": "2000x536"
+   },
+   "nb": {
+    "kb": 25.4
+   }
+  }
+ },
+ {
+  "id": "croissant-croix-sante",
+  "element": "symbole-croissant-croix",
+  "variante": "rouge",
+  "categorie": "autres",
+  "description": "Symbole santé / secours générique : croissant + croix rouges (#be1e2d) — vectoriel (géométrie reconstruite : 2 cercles + 2 rectangles). Ne pas confondre avec le logo du Croissant-Rouge Marocain",
+  "formats": {
+   "svg": {
+    "kb": 0.3
+   },
+   "pdf": {
+    "kb": 1.3
+   },
+   "png": {
+    "kb": 48.6,
+    "px": "1602x1443"
+   },
+   "nb": {
+    "kb": 29.4
    }
   }
  },

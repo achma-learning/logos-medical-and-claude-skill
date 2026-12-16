@@ -1,6 +1,6 @@
 ---
 name: logos-officiels-maroc
-description: Bibliothèque de 83 logos marocains optimisés (PNG transparent + SVG/PDF si disponibles) — armoiries, drapeau et carte du Maroc, Région Marrakech-Safi (logo, drapeau) et armoiries de la ville de Marrakech, Ministère de la Santé / MSPS (+ 12 directions régionales), CHU Mohammed VI et Hôpital Ibn Tofail, FMPM, Université Cadi Ayyad, associations AMIMA (médecins internes) et ALMOQUIM (médecins résidents) de Marrakech, OMS/WHO, Ordres des Médecins et des Dentistes, Croissant-Rouge, Centre de Transfusion Sanguine, Fondation Mohammed V, FAR et Hôpital Militaire Avicenne de Marrakech — avec un script qui remet le logo demandé en PNG téléchargeable, plus les générateurs PDF des formulaires de la Préfecture de Marrakech (cessation/reprise de service, note de stage 5ème année). À utiliser DÈS que l'utilisateur demande, cite ou a besoin d'un logo, d'un emblème, des armoiries, d'un en-tête officiel, d'une page de garde, d'une attestation, d'un formulaire ou d'une lettre à en-tête — même s'il a joint son propre fichier.
+description: Bibliothèque de 86 logos marocains optimisés (PNG transparent + SVG/PDF si disponibles) — armoiries, drapeau et carte du Maroc, Région Marrakech-Safi (logo, drapeau) et armoiries de la ville de Marrakech, Ministère de la Santé / MSPS (+ 12 directions régionales), CHU Mohammed VI et Hôpital Ibn Tofail, FMPM, Université Cadi Ayyad, associations AMIMA (médecins internes) et ALMOQUIM (médecins résidents) de Marrakech, OMS/WHO, Ordres des Médecins et des Dentistes, Croissant-Rouge, Centre de Transfusion Sanguine, Fondation Mohammed V, FAR et Hôpital Militaire Avicenne de Marrakech — avec un script qui remet le logo demandé en PNG téléchargeable, plus les générateurs PDF des formulaires de la Préfecture de Marrakech (cessation/reprise de service, note de stage 5ème année). À utiliser DÈS que l'utilisateur demande, cite ou a besoin d'un logo, d'un emblème, des armoiries, d'un en-tête officiel, d'une page de garde, d'une attestation, d'un formulaire ou d'une lettre à en-tête — même s'il a joint son propre fichier.
 ---
 
 # Logos officiels marocains + formulaires MS Marrakech
@@ -83,6 +83,7 @@ Chaque entrée = un **élément** (organisme) + une **variante** ; un élément 
 | ministere-sante | emblème seul — noir & blanc | `ms-embleme-nb` | svg, pdf, png 1020x932 |
 | ministere-sante | vertical trilingue — noir & blanc | `msps-logo-vertical-nb` | svg, pdf, png 1655x1349 |
 | ministere-sante | horizontal trilingue — noir & blanc | `msps-logo-horizontal-nb` | png 875x199 |
+| dmp | logo vertical | `dmp-direction-medicament-pharmacie` | svg, pdf, png 2001x1100 |
 
 ### Directions Régionales MSPS (12 régions, couleur + N&B)
 
@@ -186,6 +187,8 @@ En-tête « Royaume du Maroc / Ministère de la Santé / et de la Protection soc
 | banque-populaire | standard | `banque-populaire` | svg, pdf, png 1202x593 |
 | ministere-transition-numerique | en-tête | `ministere-transition-numerique` | svg, png 1629x603 |
 | ministere-jeunesse-culture-communication | blanc, fond sombre | `ministere-jeunesse-culture-communication` | svg, png 1632x592 |
+| pharmacie | enseigne verte | `pharmacie-enseigne` | svg, pdf, png 2000x536 |
+| symbole-croissant-croix | rouge | `croissant-croix-sante` | svg, pdf, png 1602x1443 |
 
 ## Optimisation appliquée (et pour tout nouveau logo)
 

@@ -870,6 +870,28 @@
   ]
  },
  {
+  "element": "dmp",
+  "variante": "logo vertical",
+  "categorie": "ministere-sante",
+  "id": "dmp-direction-medicament-pharmacie",
+  "description": "Direction des Médicaments et de la Pharmacie (DMP, Ministère de la Santé) — sigle dMP + nom ; missions reprises par l'AMMPS (loi 10-22) — vectorisé (tracé)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/dmp-direction-medicament-pharmacie.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/dmp-direction-medicament-pharmacie.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/dmp-direction-medicament-pharmacie.png",
+    "format": "png",
+    "px": "2001x1100"
+   }
+  ]
+ },
+ {
   "element": "chu-mohammed-vi",
   "variante": "vertical grand",
   "categorie": "chu-marrakech",
@@ -1456,6 +1478,50 @@
     "fichier": "assets/logos/autres/ministere-jeunesse-culture-communication.png",
     "format": "png",
     "px": "1632x592"
+   }
+  ]
+ },
+ {
+  "element": "pharmacie",
+  "variante": "enseigne verte",
+  "categorie": "autres",
+  "id": "pharmacie-enseigne",
+  "description": "Enseigne « PHARMACIE » — panneau vert, texte blanc, filet blanc et cadre noir — vectorisé (tracé)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/autres/pharmacie-enseigne.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/autres/pharmacie-enseigne.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/autres/pharmacie-enseigne.png",
+    "format": "png",
+    "px": "2000x536"
+   }
+  ]
+ },
+ {
+  "element": "symbole-croissant-croix",
+  "variante": "rouge",
+  "categorie": "autres",
+  "id": "croissant-croix-sante",
+  "description": "Symbole santé / secours générique : croissant + croix rouges (#be1e2d) — vectoriel (géométrie reconstruite : 2 cercles + 2 rectangles). Ne pas confondre avec le logo du Croissant-Rouge Marocain",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/autres/croissant-croix-sante.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/autres/croissant-croix-sante.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/autres/croissant-croix-sante.png",
+    "format": "png",
+    "px": "1602x1443"
    }
   ]
  },
