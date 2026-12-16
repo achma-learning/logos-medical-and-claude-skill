@@ -1168,6 +1168,82 @@ window.LOGOS = [
   }
  },
  {
+  "id": "onmd-embleme",
+  "element": "ordre-medecins-dentistes",
+  "variante": "emblème rond couleur",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes (ONMD, هيئة أطباء الأسنان الوطنية) — emblème rond rouge/vert, légende arabe + « ONMD » — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 198.2
+   },
+   "pdf": {
+    "kb": 102.0
+   },
+   "png": {
+    "kb": 471.7,
+    "px": "2000x2000"
+   },
+   "nb": {
+    "kb": 236.1
+   }
+  }
+ },
+ {
+  "id": "onmd-embleme-turquoise",
+  "element": "ordre-medecins-dentistes",
+  "variante": "emblème rond turquoise",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes (ONMD) — emblème rond monochrome turquoise, traits blancs — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 318.6
+   },
+   "pdf": {
+    "kb": 156.5
+   },
+   "png": {
+    "kb": 416.8,
+    "px": "2000x2000"
+   },
+   "nb": {
+    "kb": 220.0
+   }
+  }
+ },
+ {
+  "id": "onmd-badge-fr",
+  "element": "ordre-medecins-dentistes",
+  "variante": "badge rond, légende française",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes du Maroc — badge rond, légende en français (rouge), anneau vert",
+  "formats": {
+   "png": {
+    "kb": 196.6,
+    "px": "400x400"
+   },
+   "nb": {
+    "kb": 78.2
+   }
+  }
+ },
+ {
+  "id": "onmd-entete-trilingue",
+  "element": "ordre-medecins-dentistes",
+  "variante": "en-tête trilingue (fr/en · emblème · ar/tifinagh)",
+  "categorie": "organismes-sante",
+  "description": "ONMD — en-tête horizontal : « Royaume du Maroc / Kingdom of Morocco · Ordre National des Médecins Dentistes / National Order of Dentists » + emblème + arabe/tifinagh",
+  "formats": {
+   "png": {
+    "kb": 79.5,
+    "px": "1123x329"
+   },
+   "nb": {
+    "kb": 49.7
+   }
+  }
+ },
+ {
   "id": "croissant-rouge-marocain",
   "element": "croissant-rouge-marocain",
   "variante": "standard",

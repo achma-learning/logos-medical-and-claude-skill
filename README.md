@@ -1,6 +1,6 @@
 # logos-officiels-maroc
 
-Skill Claude : bibliothèque de **78 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
+Skill Claude : bibliothèque de **82 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
 
 ![catalogue](assets/catalogue.png)
 
@@ -127,6 +127,10 @@ En-tête « Direction Régionale » : français à gauche, armoiries au centre, 
 |---|---|---|
 | `ordre-medecins-embleme` | Conseil National de l'Ordre des Médecins — emblème doré — vectoriel | pdf, png, svg |
 | `ordre-medecins-bandeau` | Ordre National des Médecins — bandeau ar/fr + armoiries | png |
+| `onmd-embleme` | Ordre National des Médecins Dentistes (ONMD) — emblème rond rouge/vert — vectorisé (tracé) | pdf, png, svg |
+| `onmd-embleme-turquoise` | ONMD — emblème rond monochrome turquoise — vectorisé (tracé) | pdf, png, svg |
+| `onmd-badge-fr` | ONMD — badge rond, légende française | png |
+| `onmd-entete-trilingue` | ONMD — en-tête horizontal fr/en · emblème · ar/tifinagh | png |
 | `croissant-rouge-marocain` | Croissant-Rouge Marocain — vectoriel | pdf, png, svg |
 | `ligue-lutte-tuberculose` | Ligue Marocaine de Lutte contre la Tuberculose — vectoriel | pdf, png, svg |
 | `cts-centre-transfusion-sanguine` | Centre (Régional) de Transfusion Sanguine — générique, sans nom de ville — vectoriel | pdf, png, svg |

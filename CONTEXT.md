@@ -1,8 +1,8 @@
 # logos-officiels-maroc — AI Context File
-_Last synced: 2026-12-09 @ 0afbd20 (+ directions régionales)_
+_Last synced: 2026-12-16 @ 1311a59 (+ ONMD)_
 
 ## 1. What This Is (Plain English)
-- **In one sentence:** a Claude skill that keeps 78 cleaned-up official Moroccan logos (kingdom, Ministry of Health and its 12 regional directorates, CHU Marrakech, FMPM, WHO…) and hands the one you ask for back as a transparent PNG. It can also print two Marrakech Prefecture admin forms as PDFs, and the repo doubles as a searchable logo **website** (works offline and online, on GitHub Pages).
+- **In one sentence:** a Claude skill that keeps 82 cleaned-up official Moroccan logos (kingdom, Ministry of Health and its 12 regional directorates, CHU Marrakech, FMPM, the dentists' Order ONMD, WHO…) and hands the one you ask for back as a transparent PNG. It can also print two Marrakech Prefecture admin forms as PDFs, and the repo doubles as a searchable logo **website** (works offline and online, on GitHub Pages).
 - **Why it exists:** I keep needing these logos for letterheads, title pages, attestations and forms. Hunting for them online each time and cleaning off white backgrounds is a waste.
 - **Who uses it:** me, plus anyone I share the skill or repo with (medical students and residents in Marrakech). Public GitHub repo, MIT licence (`LICENSE`). The logos still belong to their institutions (`README.md`, "Avertissement").
 - **Vibe:** a polished personal tool. It's small, but the catalogue has to stay accurate because Claude trusts it blindly.
@@ -68,6 +68,7 @@ _Last synced: 2026-12-09 @ 0afbd20 (+ directions régionales)_
 ## 7. Current State
 - **Last shipped (2026-12-06, PR #3 + this PR):** synced skill v50. That added 5 logos (`msps-entete-trilingue-centre`, `fmpm-nouveau-logo`, `fmpm-palmes-texte-bleu-cartouche-gris`, `hopital-militaire-marrakech-badge-avicenne`, `hopital-militaire-marrakech-ecusson-caducee`), the site template and `construire_site.py`, for 53 logos total. Rebuilt the website. Added `outils/publier_site.sh`, the Avicenne name, FR/AR/EN aliases and B&W search synonyms. Then synced skill v51: `msps-entete-trilingue-centre-nb` + `scripts/nb_svg.py` (SVG → darkened greyscale), for 54 logos.
 - **2026-12-09:** added the 12 MSPS regional-directorate headers (`msps-direction-regionale-<region>`) plus their N&B versions, for 78 logos. Layout copied from the official Béni Mellal-Khénifra header. The site's region checklist is new too. The Tifinagh ministry line copies the existing `msps-entete-trilingue-centre` letter for letter (ends in « ⵓⵃⵔⴰⴳ ⴰⵏⴰⵎⵓⵏ »). Fonts deliberately differ from the scan: the user chose a clean, modern style (Noto family) over imitating the scan's Gabriola-like Latin and Hacen-type Arabic.
+- **2026-12-16:** added 4 logos of the Ordre National des Médecins Dentistes (element `ordre-medecins-dentistes`, ids `onmd-*`) from user-supplied images, for 82 logos. The red/green and turquoise round emblems are vectorised (vtracer, `--cercle`); the French-text badge stays PNG (400 px — its shaded star traces badly); the trilingual header stays PNG. A 74 px duplicate of the emblem was not added. Needs official `vtracer==0.6.11` (the `vtracer` 1.0.0 on PyPI is a different API). The description is now 1021/1024 chars.
 - **Working on now:** keeping the repo as a shareable backup of the skill.
 - **Next up:** Re-upload `dist/logos-officiels-maroc.zip` to Claude. Fill `to-add.md` with the logos that are still missing (currently empty).
 
