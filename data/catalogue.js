@@ -885,6 +885,28 @@ window.LOGOS = [
   }
  },
  {
+  "id": "dmp-direction-medicament-pharmacie",
+  "element": "dmp",
+  "variante": "logo vertical",
+  "categorie": "ministere-sante",
+  "description": "Direction des Médicaments et de la Pharmacie (DMP, Ministère de la Santé) — sigle dMP + nom ; missions reprises par l'AMMPS (loi 10-22) — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 98.7
+   },
+   "pdf": {
+    "kb": 49.1
+   },
+   "png": {
+    "kb": 119.4,
+    "px": "2001x1100"
+   },
+   "nb": {
+    "kb": 76.4
+   }
+  }
+ },
+ {
   "id": "chu-mohammed-vi-embleme",
   "element": "chu-mohammed-vi",
   "variante": "vertical grand",
@@ -1152,18 +1174,116 @@ window.LOGOS = [
   }
  },
  {
+  "id": "ordre-medecins-embleme-cnom",
+  "element": "ordre-medecins",
+  "variante": "emblème couronné, légende « الهيئة الوطنية للطبيبات والأطباء »",
+  "categorie": "organismes-sante",
+  "description": "Conseil National de l'Ordre des Médecins — emblème actuel (couronne, étoile à caducée sur fond vert, légende « الهيئة الوطنية للطبيبات والأطباء », sans cartouche « طبيب ») — vectoriel (vector.ma)",
+  "formats": {
+   "svg": {
+    "kb": 53.1
+   },
+   "pdf": {
+    "kb": 31.4
+   },
+   "png": {
+    "kb": 418.7,
+    "px": "1632x1548"
+   },
+   "nb": {
+    "kb": 220.3
+   }
+  }
+ },
+ {
   "id": "ordre-medecins-bandeau",
   "element": "ordre-medecins",
   "variante": "bandeau ar/fr",
   "categorie": "organismes-sante",
-  "description": "Ordre National des Médecins — bandeau ar/fr + armoiries",
+  "description": "Ordre National des Médecins — bandeau ar/tifinagh/fr + emblème · « المملكة المغربية / Royaume du Maroc »",
   "formats": {
    "png": {
-    "kb": 19.1,
-    "px": "586x81"
+    "kb": 100.1,
+    "px": "881x122"
    },
    "nb": {
-    "kb": 11.9
+    "kb": 51.8
+   }
+  }
+ },
+ {
+  "id": "onmd-embleme",
+  "element": "ordre-medecins-dentistes",
+  "variante": "emblème rond couleur",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes (ONMD, هيئة أطباء الأسنان الوطنية) — emblème rond rouge/vert, légende arabe + « ONMD » — vectoriel (vector.ma)",
+  "formats": {
+   "svg": {
+    "kb": 89.3
+   },
+   "pdf": {
+    "kb": 20.7
+   },
+   "png": {
+    "kb": 518.1,
+    "px": "2040x2040"
+   },
+   "nb": {
+    "kb": 304.8
+   }
+  }
+ },
+ {
+  "id": "onmd-embleme-turquoise",
+  "element": "ordre-medecins-dentistes",
+  "variante": "emblème rond turquoise",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes (ONMD) — emblème rond monochrome turquoise, traits blancs — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 318.6
+   },
+   "pdf": {
+    "kb": 156.5
+   },
+   "png": {
+    "kb": 416.8,
+    "px": "2000x2000"
+   },
+   "nb": {
+    "kb": 220.0
+   }
+  }
+ },
+ {
+  "id": "onmd-badge-fr",
+  "element": "ordre-medecins-dentistes",
+  "variante": "badge rond, légende française",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes du Maroc — badge rond, légende en français (rouge), anneau vert",
+  "formats": {
+   "png": {
+    "kb": 196.6,
+    "px": "400x400"
+   },
+   "nb": {
+    "kb": 78.2
+   }
+  }
+ },
+ {
+  "id": "onmd-entete-trilingue",
+  "element": "ordre-medecins-dentistes",
+  "variante": "en-tête trilingue (fr/en · emblème · ar/tifinagh)",
+  "categorie": "organismes-sante",
+  "description": "ONMD — en-tête horizontal : « Royaume du Maroc / Kingdom of Morocco · Ordre National des Médecins Dentistes / National Order of Dentists » + emblème + arabe/tifinagh",
+  "formats": {
+   "png": {
+    "kb": 79.5,
+    "px": "1123x329"
+   },
+   "nb": {
+    "kb": 49.7
    }
   }
  },
@@ -1407,6 +1527,50 @@ window.LOGOS = [
    },
    "nb": {
     "kb": 132.0
+   }
+  }
+ },
+ {
+  "id": "pharmacie-enseigne",
+  "element": "pharmacie",
+  "variante": "enseigne verte",
+  "categorie": "autres",
+  "description": "Enseigne « PHARMACIE » — panneau vert, texte blanc, filet blanc et cadre noir — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 63.5
+   },
+   "pdf": {
+    "kb": 27.8
+   },
+   "png": {
+    "kb": 46.5,
+    "px": "2000x536"
+   },
+   "nb": {
+    "kb": 25.4
+   }
+  }
+ },
+ {
+  "id": "croissant-croix-sante",
+  "element": "symbole-croissant-croix",
+  "variante": "rouge",
+  "categorie": "autres",
+  "description": "Symbole santé / secours générique : croissant + croix rouges (#be1e2d) — vectoriel (géométrie reconstruite : 2 cercles + 2 rectangles). Ne pas confondre avec le logo du Croissant-Rouge Marocain",
+  "formats": {
+   "svg": {
+    "kb": 0.3
+   },
+   "pdf": {
+    "kb": 1.3
+   },
+   "png": {
+    "kb": 48.6,
+    "px": "1602x1443"
+   },
+   "nb": {
+    "kb": 29.4
    }
   }
  },

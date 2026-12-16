@@ -1,6 +1,6 @@
 # logos-officiels-maroc
 
-Skill Claude : bibliothèque de **78 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
+Skill Claude : bibliothèque de **86 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
 
 ![catalogue](assets/catalogue.png)
 
@@ -60,6 +60,7 @@ CONTEXT.md               contexte du projet pour les assistants IA
 | `ms-embleme-nb` | Emblème du Ministère de la Santé en niveaux de gris (impression N&B, fond transparent) — même rendu que le formulaire cessation/reprise | pdf, png, svg |
 | `msps-logo-vertical-nb` | Logo MSPS vertical trilingue en niveaux de gris (impression N&B, fond transparent) | pdf, png, svg |
 | `msps-logo-horizontal-nb` | Logo MSPS horizontal trilingue en niveaux de gris (impression N&B, fond transparent) | png |
+| `dmp-direction-medicament-pharmacie` | Direction des Médicaments et de la Pharmacie (DMP, Ministère de la Santé) — sigle dMP + nom ; missions reprises par l'AMMPS (loi 10-22) — vectorisé (tracé) | pdf, png, svg |
 
 #### Directions régionales MSPS (12 régions, couleur + N&B)
 
@@ -126,7 +127,12 @@ En-tête « Direction Régionale » : français à gauche, armoiries au centre, 
 | id | description | formats |
 |---|---|---|
 | `ordre-medecins-embleme` | Conseil National de l'Ordre des Médecins — emblème doré — vectoriel | pdf, png, svg |
-| `ordre-medecins-bandeau` | Ordre National des Médecins — bandeau ar/fr + armoiries | png |
+| `ordre-medecins-embleme-cnom` | Conseil National de l'Ordre des Médecins — emblème actuel (légende « الهيئة الوطنية للطبيبات والأطباء ») — vectoriel | pdf, png, svg |
+| `ordre-medecins-bandeau` | Ordre National des Médecins — bandeau ar/tifinagh/fr + emblème | png |
+| `onmd-embleme` | Ordre National des Médecins Dentistes (ONMD) — emblème rond rouge/vert — vectoriel (vector.ma) | pdf, png, svg |
+| `onmd-embleme-turquoise` | ONMD — emblème rond monochrome turquoise — vectorisé (tracé) | pdf, png, svg |
+| `onmd-badge-fr` | ONMD — badge rond, légende française | png |
+| `onmd-entete-trilingue` | ONMD — en-tête horizontal fr/en · emblème · ar/tifinagh | png |
 | `croissant-rouge-marocain` | Croissant-Rouge Marocain — vectoriel | pdf, png, svg |
 | `ligue-lutte-tuberculose` | Ligue Marocaine de Lutte contre la Tuberculose — vectoriel | pdf, png, svg |
 | `cts-centre-transfusion-sanguine` | Centre (Régional) de Transfusion Sanguine — générique, sans nom de ville — vectoriel | pdf, png, svg |
@@ -151,6 +157,8 @@ En-tête « Direction Régionale » : français à gauche, armoiries au centre, 
 | `banque-populaire` | Banque Populaire du Maroc — vectoriel | pdf, png, svg |
 | `ministere-transition-numerique` | Ministère de la Transition numérique et de la Réforme de l'Administration (en-tête) | png, svg |
 | `ministere-jeunesse-culture-communication` | Ministère de la Jeunesse, de la Culture et de la Communication (blanc, pour fond sombre) | png, svg |
+| `pharmacie-enseigne` | Enseigne « PHARMACIE » — panneau vert, texte blanc, filet blanc et cadre noir — vectorisé (tracé) | pdf, png, svg |
+| `croissant-croix-sante` | Symbole santé / secours générique : croissant + croix rouges (#be1e2d) — vectoriel (géométrie reconstruite : 2 cercles + 2 rectangles). Ne pas confondre avec le logo du Croissant-Rouge Marocain | pdf, png, svg |
 
 ### region-marrakech-safi
 
