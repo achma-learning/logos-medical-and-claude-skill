@@ -870,6 +870,28 @@
   ]
  },
  {
+  "element": "ministere-sante",
+  "variante": "bandeau Direction des Ressources Humaines",
+  "id": "msps-drh-entete",
+  "categorie": "ministere-sante",
+  "description": "En-tête MSPS + Direction des Ressources Humaines (tifinagh · armoiries · arabe ; Royaume du Maroc ; Ministère de la Santé et de la Protection Sociale ; Direction des Ressources Humaines / مديرية الموارد البشرية) — reconstruit en vectoriel d'après une présentation officielle DRH (déc. 2026) : polices identifiées (Inter, Noto Kufi Arabic, Tajawal, Noto Sans Tifinagh style IRCAM), armoiries vectorielles",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-drh-entete.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-drh-entete.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-drh-entete.png",
+    "format": "png",
+    "px": "3600x1677"
+   }
+  ]
+ },
+ {
   "element": "chu-mohammed-vi",
   "variante": "vertical grand",
   "categorie": "chu-marrakech",
@@ -1492,6 +1514,28 @@
     "fichier": "assets/logos/associations/amima-association-medecins-internes-marrakech.png",
     "format": "png",
     "px": "2000x2000"
+   }
+  ]
+ },
+ {
+  "element": "amima",
+  "variante": "en-tête horizontal ar/fr",
+  "categorie": "associations",
+  "id": "amima-entete-horizontal",
+  "description": "A.M.I.M.A — en-tête horizontal : badge rond + nom en arabe (جمعية الأطباء الداخليين بمراكش), filet rouge, nom en français (Association des Médecins Internes de Marrakech) — reconstruit en vectoriel d’après un communiqué (déc. 2026) : polices Noto Kufi Arabic et Dosis",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/associations/amima-entete-horizontal.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/associations/amima-entete-horizontal.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/associations/amima-entete-horizontal.png",
+    "format": "png",
+    "px": "2924x498"
    }
   ]
  },

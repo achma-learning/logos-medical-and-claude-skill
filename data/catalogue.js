@@ -18,7 +18,7 @@ window.LOGOS = [
     "px": "1719x1752"
    },
    "nb": {
-    "kb": 526.8
+    "kb": 523.6
    }
   }
  },
@@ -34,7 +34,7 @@ window.LOGOS = [
     "px": "900x920"
    },
    "nb": {
-    "kb": 206.8
+    "kb": 205.5
    }
   }
  },
@@ -50,7 +50,7 @@ window.LOGOS = [
     "px": "703x261"
    },
    "nb": {
-    "kb": 52.4
+    "kb": 52.2
    }
   }
  },
@@ -72,7 +72,7 @@ window.LOGOS = [
     "px": "2000x1300"
    },
    "nb": {
-    "kb": 15.9
+    "kb": 14.9
    }
   }
  },
@@ -94,7 +94,7 @@ window.LOGOS = [
     "px": "1657x1761"
    },
    "nb": {
-    "kb": 23.2
+    "kb": 22.0
    }
   }
  },
@@ -116,7 +116,7 @@ window.LOGOS = [
     "px": "1656x1760"
    },
    "nb": {
-    "kb": 49.8
+    "kb": 48.6
    }
   }
  },
@@ -132,7 +132,7 @@ window.LOGOS = [
     "px": "1955x2043"
    },
    "nb": {
-    "kb": 46.5
+    "kb": 45.8
    }
   }
  },
@@ -154,7 +154,7 @@ window.LOGOS = [
     "px": "1194x1092"
    },
    "nb": {
-    "kb": 24.1
+    "kb": 24.0
    }
   }
  },
@@ -176,7 +176,7 @@ window.LOGOS = [
     "px": "1736x1415"
    },
    "nb": {
-    "kb": 159.6
+    "kb": 158.5
    }
   }
  },
@@ -192,7 +192,7 @@ window.LOGOS = [
     "px": "875x199"
    },
    "nb": {
-    "kb": 29.0
+    "kb": 28.6
    }
   }
  },
@@ -208,7 +208,7 @@ window.LOGOS = [
     "px": "1564x288"
    },
    "nb": {
-    "kb": 103.2
+    "kb": 102.9
    }
   }
  },
@@ -224,7 +224,7 @@ window.LOGOS = [
     "px": "1209x193"
    },
    "nb": {
-    "kb": 55.0
+    "kb": 54.4
    }
   }
  },
@@ -246,7 +246,7 @@ window.LOGOS = [
     "px": "2399x864"
    },
    "nb": {
-    "kb": 218.2
+    "kb": 216.3
    }
   }
  },
@@ -268,7 +268,7 @@ window.LOGOS = [
     "px": "2399x864"
    },
    "nb": {
-    "kb": 198.4
+    "kb": 196.8
    }
   }
  },
@@ -290,7 +290,7 @@ window.LOGOS = [
     "px": "2463x608"
    },
    "nb": {
-    "kb": 196.7
+    "kb": 195.5
    }
   },
   "region": "tanger-tetouan-al-hoceima"
@@ -313,7 +313,7 @@ window.LOGOS = [
     "px": "2463x608"
    },
    "nb": {
-    "kb": 181.4
+    "kb": 180.5
    }
   },
   "region": "tanger-tetouan-al-hoceima"
@@ -336,7 +336,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 189.5
+    "kb": 188.5
    }
   },
   "region": "oriental"
@@ -359,7 +359,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 175.2
+    "kb": 174.4
    }
   },
   "region": "oriental"
@@ -382,7 +382,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 191.0
+    "kb": 189.8
    }
   },
   "region": "fes-meknes"
@@ -405,7 +405,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 176.3
+    "kb": 175.6
    }
   },
   "region": "fes-meknes"
@@ -428,7 +428,7 @@ window.LOGOS = [
     "px": "2412x608"
    },
    "nb": {
-    "kb": 194.2
+    "kb": 193.1
    }
   },
   "region": "rabat-sale-kenitra"
@@ -451,7 +451,7 @@ window.LOGOS = [
     "px": "2412x608"
    },
    "nb": {
-    "kb": 179.3
+    "kb": 178.5
    }
   },
   "region": "rabat-sale-kenitra"
@@ -474,7 +474,7 @@ window.LOGOS = [
     "px": "2371x606"
    },
    "nb": {
-    "kb": 194.4
+    "kb": 193.3
    }
   },
   "region": "beni-mellal-khenifra"
@@ -497,7 +497,7 @@ window.LOGOS = [
     "px": "2371x606"
    },
    "nb": {
-    "kb": 179.4
+    "kb": 178.6
    }
   },
   "region": "beni-mellal-khenifra"
@@ -520,7 +520,7 @@ window.LOGOS = [
     "px": "2409x608"
    },
    "nb": {
-    "kb": 193.6
+    "kb": 192.5
    }
   },
   "region": "casablanca-settat"
@@ -543,7 +543,7 @@ window.LOGOS = [
     "px": "2409x608"
    },
    "nb": {
-    "kb": 178.7
+    "kb": 177.9
    }
   },
   "region": "casablanca-settat"
@@ -566,7 +566,7 @@ window.LOGOS = [
     "px": "2347x606"
    },
    "nb": {
-    "kb": 192.8
+    "kb": 191.7
    }
   },
   "region": "marrakech-safi"
@@ -589,7 +589,7 @@ window.LOGOS = [
     "px": "2347x606"
    },
    "nb": {
-    "kb": 177.9
+    "kb": 177.1
    }
   },
   "region": "marrakech-safi"
@@ -612,7 +612,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 190.9
+    "kb": 189.9
    }
   },
   "region": "draa-tafilalet"
@@ -635,7 +635,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 176.3
+    "kb": 175.5
    }
   },
   "region": "draa-tafilalet"
@@ -658,7 +658,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 191.6
+    "kb": 190.5
    }
   },
   "region": "souss-massa"
@@ -681,7 +681,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 176.9
+    "kb": 176.1
    }
   },
   "region": "souss-massa"
@@ -704,7 +704,7 @@ window.LOGOS = [
     "px": "2346x606"
    },
    "nb": {
-    "kb": 193.5
+    "kb": 192.4
    }
   },
   "region": "guelmim-oued-noun"
@@ -727,7 +727,7 @@ window.LOGOS = [
     "px": "2346x606"
    },
    "nb": {
-    "kb": 178.5
+    "kb": 177.7
    }
   },
   "region": "guelmim-oued-noun"
@@ -750,7 +750,7 @@ window.LOGOS = [
     "px": "2440x608"
    },
    "nb": {
-    "kb": 196.1
+    "kb": 194.9
    }
   },
   "region": "laayoune-sakia-el-hamra"
@@ -773,7 +773,7 @@ window.LOGOS = [
     "px": "2440x608"
    },
    "nb": {
-    "kb": 180.9
+    "kb": 180.0
    }
   },
   "region": "laayoune-sakia-el-hamra"
@@ -796,7 +796,7 @@ window.LOGOS = [
     "px": "2419x608"
    },
    "nb": {
-    "kb": 195.9
+    "kb": 194.8
    }
   },
   "region": "dakhla-oued-ed-dahab"
@@ -819,7 +819,7 @@ window.LOGOS = [
     "px": "2419x608"
    },
    "nb": {
-    "kb": 180.7
+    "kb": 179.8
    }
   },
   "region": "dakhla-oued-ed-dahab"
@@ -842,7 +842,7 @@ window.LOGOS = [
     "px": "1020x932"
    },
    "nb": {
-    "kb": 20.2
+    "kb": 20.1
    }
   }
  },
@@ -864,7 +864,7 @@ window.LOGOS = [
     "px": "1655x1349"
    },
    "nb": {
-    "kb": 93.5
+    "kb": 92.6
    }
   }
  },
@@ -880,7 +880,29 @@ window.LOGOS = [
     "px": "875x199"
    },
    "nb": {
-    "kb": 25.9
+    "kb": 25.5
+   }
+  }
+ },
+ {
+  "id": "msps-drh-entete",
+  "element": "ministere-sante",
+  "variante": "bandeau Direction des Ressources Humaines",
+  "categorie": "ministere-sante",
+  "description": "En-tête MSPS + Direction des Ressources Humaines (tifinagh · armoiries · arabe ; Royaume du Maroc ; Ministère de la Santé et de la Protection Sociale ; Direction des Ressources Humaines / مديرية الموارد البشرية) — reconstruit en vectoriel d'après une présentation officielle DRH (déc. 2026) : polices identifiées (Inter, Noto Kufi Arabic, Tajawal, Noto Sans Tifinagh style IRCAM), armoiries vectorielles",
+  "formats": {
+   "svg": {
+    "kb": 591.1
+   },
+   "pdf": {
+    "kb": 246.4
+   },
+   "png": {
+    "kb": 640.2,
+    "px": "3600x1677"
+   },
+   "nb": {
+    "kb": 361.6
    }
   }
  },
@@ -896,7 +918,7 @@ window.LOGOS = [
     "px": "724x863"
    },
    "nb": {
-    "kb": 117.0
+    "kb": 116.4
    }
   }
  },
@@ -912,7 +934,7 @@ window.LOGOS = [
     "px": "1004x498"
    },
    "nb": {
-    "kb": 94.4
+    "kb": 93.3
    }
   }
  },
@@ -928,7 +950,7 @@ window.LOGOS = [
     "px": "1044x202"
    },
    "nb": {
-    "kb": 45.0
+    "kb": 44.8
    }
   }
  },
@@ -944,7 +966,7 @@ window.LOGOS = [
     "px": "163x246"
    },
    "nb": {
-    "kb": 14.4
+    "kb": 14.3
    }
   }
  },
@@ -960,7 +982,7 @@ window.LOGOS = [
     "px": "690x141"
    },
    "nb": {
-    "kb": 28.5
+    "kb": 28.4
    }
   }
  },
@@ -992,7 +1014,7 @@ window.LOGOS = [
     "px": "1709x696"
    },
    "nb": {
-    "kb": 174.0
+    "kb": 172.7
    }
   }
  },
@@ -1014,7 +1036,7 @@ window.LOGOS = [
     "px": "2400x969"
    },
    "nb": {
-    "kb": 120.3
+    "kb": 117.9
    }
   }
  },
@@ -1030,7 +1052,7 @@ window.LOGOS = [
     "px": "1744x899"
    },
    "nb": {
-    "kb": 109.6
+    "kb": 108.4
    }
   }
  },
@@ -1046,7 +1068,7 @@ window.LOGOS = [
     "px": "345x159"
    },
    "nb": {
-    "kb": 16.9
+    "kb": 16.8
    }
   }
  },
@@ -1062,7 +1084,7 @@ window.LOGOS = [
     "px": "974x388"
    },
    "nb": {
-    "kb": 110.7
+    "kb": 110.3
    }
   }
  },
@@ -1084,7 +1106,7 @@ window.LOGOS = [
     "px": "949x1191"
    },
    "nb": {
-    "kb": 67.1
+    "kb": 64.9
    }
   }
  },
@@ -1103,7 +1125,7 @@ window.LOGOS = [
     "px": "2612x700"
    },
    "nb": {
-    "kb": 134.7
+    "kb": 131.5
    }
   }
  },
@@ -1125,7 +1147,7 @@ window.LOGOS = [
     "px": "1199x385"
    },
    "nb": {
-    "kb": 68.1
+    "kb": 66.6
    }
   }
  },
@@ -1147,7 +1169,7 @@ window.LOGOS = [
     "px": "1202x1204"
    },
    "nb": {
-    "kb": 138.2
+    "kb": 136.4
    }
   }
  },
@@ -1163,7 +1185,7 @@ window.LOGOS = [
     "px": "586x81"
    },
    "nb": {
-    "kb": 11.9
+    "kb": 11.8
    }
   }
  },
@@ -1185,7 +1207,7 @@ window.LOGOS = [
     "px": "1190x1190"
    },
    "nb": {
-    "kb": 99.9
+    "kb": 98.4
    }
   }
  },
@@ -1207,7 +1229,7 @@ window.LOGOS = [
     "px": "1199x852"
    },
    "nb": {
-    "kb": 45.1
+    "kb": 44.6
    }
   }
  },
@@ -1229,7 +1251,7 @@ window.LOGOS = [
     "px": "1160x1224"
    },
    "nb": {
-    "kb": 109.3
+    "kb": 108.3
    }
   }
  },
@@ -1251,7 +1273,7 @@ window.LOGOS = [
     "px": "930x1205"
    },
    "nb": {
-    "kb": 61.6
+    "kb": 60.8
    }
   }
  },
@@ -1273,7 +1295,7 @@ window.LOGOS = [
     "px": "560x1201"
    },
    "nb": {
-    "kb": 56.0
+    "kb": 55.2
    }
   }
  },
@@ -1295,7 +1317,7 @@ window.LOGOS = [
     "px": "725x1185"
    },
    "nb": {
-    "kb": 119.7
+    "kb": 117.9
    }
   }
  },
@@ -1311,7 +1333,7 @@ window.LOGOS = [
     "px": "928x417"
    },
    "nb": {
-    "kb": 51.6
+    "kb": 51.3
    }
   }
  },
@@ -1327,7 +1349,7 @@ window.LOGOS = [
     "px": "919x455"
    },
    "nb": {
-    "kb": 57.0
+    "kb": 56.8
    }
   }
  },
@@ -1346,7 +1368,7 @@ window.LOGOS = [
     "px": "2040x397"
    },
    "nb": {
-    "kb": 54.2
+    "kb": 53.5
    }
   }
  },
@@ -1368,7 +1390,7 @@ window.LOGOS = [
     "px": "1202x593"
    },
    "nb": {
-    "kb": 33.8
+    "kb": 33.5
    }
   }
  },
@@ -1387,7 +1409,7 @@ window.LOGOS = [
     "px": "1629x603"
    },
    "nb": {
-    "kb": 151.0
+    "kb": 149.9
    }
   }
  },
@@ -1406,7 +1428,7 @@ window.LOGOS = [
     "px": "1632x592"
    },
    "nb": {
-    "kb": 132.0
+    "kb": 130.7
    }
   }
  },
@@ -1422,7 +1444,7 @@ window.LOGOS = [
     "px": "336x366"
    },
    "nb": {
-    "kb": 9.1
+    "kb": 8.7
    }
   }
  },
@@ -1438,7 +1460,7 @@ window.LOGOS = [
     "px": "341x428"
    },
    "nb": {
-    "kb": 43.8
+    "kb": 43.5
    }
   }
  },
@@ -1476,7 +1498,7 @@ window.LOGOS = [
     "px": "2000x1333"
    },
    "nb": {
-    "kb": 23.8
+    "kb": 23.5
    }
   }
  },
@@ -1498,7 +1520,7 @@ window.LOGOS = [
     "px": "822x1600"
    },
    "nb": {
-    "kb": 154.5
+    "kb": 151.4
    }
   }
  },
@@ -1520,7 +1542,7 @@ window.LOGOS = [
     "px": "1992x1992"
    },
    "nb": {
-    "kb": 270.1
+    "kb": 266.3
    }
   }
  },
@@ -1542,7 +1564,29 @@ window.LOGOS = [
     "px": "2000x2000"
    },
    "nb": {
-    "kb": 184.0
+    "kb": 181.4
+   }
+  }
+ },
+ {
+  "id": "amima-entete-horizontal",
+  "element": "amima",
+  "variante": "en-tête horizontal ar/fr",
+  "categorie": "associations",
+  "description": "A.M.I.M.A — en-tête horizontal : badge rond + nom en arabe (جمعية الأطباء الداخليين بمراكش), filet rouge, nom en français (Association des Médecins Internes de Marrakech) — reconstruit en vectoriel d’après un communiqué (déc. 2026) : polices Noto Kufi Arabic et Dosis",
+  "formats": {
+   "svg": {
+    "kb": 209.6
+   },
+   "pdf": {
+    "kb": 77.9
+   },
+   "png": {
+    "kb": 168.3,
+    "px": "2924x498"
+   },
+   "nb": {
+    "kb": 93.3
    }
   }
  },
@@ -1564,7 +1608,7 @@ window.LOGOS = [
     "px": "2000x2000"
    },
    "nb": {
-    "kb": 254.6
+    "kb": 251.1
    }
   }
  },
@@ -1586,7 +1630,7 @@ window.LOGOS = [
     "px": "976x1400"
    },
    "nb": {
-    "kb": 132.6
+    "kb": 130.0
    }
   }
  }
