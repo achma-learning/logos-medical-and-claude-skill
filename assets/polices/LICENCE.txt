@@ -1,0 +1,5 @@
+Polices incluses — toutes sous SIL Open Font License 1.1 (https://openfontlicense.org) :
+- Noto Sans Tifinagh, Noto Kufi Arabic — © The Noto Project Authors (github.com/notofonts)
+- Tajawal — © Boutros Fonts / Mourad Boutros (Google Fonts)
+- Inter — © The Inter Project Authors (github.com/rsms/inter)
+Sous-ensembles (arabe / latin de base) issus des paquets @fontsource, convertis en TTF.
