@@ -892,6 +892,28 @@
   ]
  },
  {
+  "element": "dmp",
+  "variante": "logo vertical",
+  "categorie": "ministere-sante",
+  "id": "dmp-direction-medicament-pharmacie",
+  "description": "Direction des Médicaments et de la Pharmacie (DMP, Ministère de la Santé) — sigle dMP + nom ; missions reprises par l'AMMPS (loi 10-22) — vectorisé (tracé)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/dmp-direction-medicament-pharmacie.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/dmp-direction-medicament-pharmacie.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/dmp-direction-medicament-pharmacie.png",
+    "format": "png",
+    "px": "2001x1100"
+   }
+  ]
+ },
+ {
   "element": "chu-mohammed-vi",
   "variante": "vertical grand",
   "categorie": "chu-marrakech",
@@ -1139,15 +1161,109 @@
  },
  {
   "element": "ordre-medecins",
+  "variante": "emblème couronné, légende « الهيئة الوطنية للطبيبات والأطباء »",
+  "categorie": "organismes-sante",
+  "id": "ordre-medecins-embleme-cnom",
+  "description": "Conseil National de l'Ordre des Médecins — emblème actuel (couronne, étoile à caducée sur fond vert, légende « الهيئة الوطنية للطبيبات والأطباء », sans cartouche « طبيب ») — vectoriel (vector.ma)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/organismes-sante/ordre-medecins-embleme-cnom.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/organismes-sante/ordre-medecins-embleme-cnom.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/organismes-sante/ordre-medecins-embleme-cnom.png",
+    "format": "png",
+    "px": "1632x1548"
+   }
+  ]
+ },
+ {
+  "element": "ordre-medecins",
   "variante": "bandeau ar/fr",
   "categorie": "organismes-sante",
   "id": "ordre-medecins-bandeau",
-  "description": "Ordre National des Médecins — bandeau ar/fr + armoiries",
+  "description": "Ordre National des Médecins — bandeau ar/tifinagh/fr + emblème · « المملكة المغربية / Royaume du Maroc »",
   "fichiers": [
    {
     "fichier": "assets/logos/organismes-sante/ordre-medecins-bandeau.png",
     "format": "png",
-    "px": "586x81"
+    "px": "881x122"
+   }
+  ]
+ },
+ {
+  "element": "ordre-medecins-dentistes",
+  "variante": "emblème rond couleur",
+  "categorie": "organismes-sante",
+  "id": "onmd-embleme",
+  "description": "Ordre National des Médecins Dentistes (ONMD, هيئة أطباء الأسنان الوطنية) — emblème rond rouge/vert, légende arabe + « ONMD » — vectoriel (vector.ma)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/organismes-sante/onmd-embleme.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/organismes-sante/onmd-embleme.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/organismes-sante/onmd-embleme.png",
+    "format": "png",
+    "px": "2040x2040"
+   }
+  ]
+ },
+ {
+  "element": "ordre-medecins-dentistes",
+  "variante": "emblème rond turquoise",
+  "categorie": "organismes-sante",
+  "id": "onmd-embleme-turquoise",
+  "description": "Ordre National des Médecins Dentistes (ONMD) — emblème rond monochrome turquoise, traits blancs — vectorisé (tracé)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/organismes-sante/onmd-embleme-turquoise.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/organismes-sante/onmd-embleme-turquoise.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/organismes-sante/onmd-embleme-turquoise.png",
+    "format": "png",
+    "px": "2000x2000"
+   }
+  ]
+ },
+ {
+  "element": "ordre-medecins-dentistes",
+  "variante": "badge rond, légende française",
+  "categorie": "organismes-sante",
+  "id": "onmd-badge-fr",
+  "description": "Ordre National des Médecins Dentistes du Maroc — badge rond, légende en français (rouge), anneau vert",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/organismes-sante/onmd-badge-fr.png",
+    "format": "png",
+    "px": "400x400"
+   }
+  ]
+ },
+ {
+  "element": "ordre-medecins-dentistes",
+  "variante": "en-tête trilingue (fr/en · emblème · ar/tifinagh)",
+  "categorie": "organismes-sante",
+  "id": "onmd-entete-trilingue",
+  "description": "ONMD — en-tête horizontal : « Royaume du Maroc / Kingdom of Morocco · Ordre National des Médecins Dentistes / National Order of Dentists » + emblème + arabe/tifinagh",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/organismes-sante/onmd-entete-trilingue.png",
+    "format": "png",
+    "px": "1123x329"
    }
   ]
  },
@@ -1384,6 +1500,50 @@
     "fichier": "assets/logos/autres/ministere-jeunesse-culture-communication.png",
     "format": "png",
     "px": "1632x592"
+   }
+  ]
+ },
+ {
+  "element": "pharmacie",
+  "variante": "enseigne verte",
+  "categorie": "autres",
+  "id": "pharmacie-enseigne",
+  "description": "Enseigne « PHARMACIE » — panneau vert, texte blanc, filet blanc et cadre noir — vectorisé (tracé)",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/autres/pharmacie-enseigne.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/autres/pharmacie-enseigne.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/autres/pharmacie-enseigne.png",
+    "format": "png",
+    "px": "2000x536"
+   }
+  ]
+ },
+ {
+  "element": "symbole-croissant-croix",
+  "variante": "rouge",
+  "categorie": "autres",
+  "id": "croissant-croix-sante",
+  "description": "Symbole santé / secours générique : croissant + croix rouges (#be1e2d) — vectoriel (géométrie reconstruite : 2 cercles + 2 rectangles). Ne pas confondre avec le logo du Croissant-Rouge Marocain",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/autres/croissant-croix-sante.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/autres/croissant-croix-sante.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/autres/croissant-croix-sante.png",
+    "format": "png",
+    "px": "1602x1443"
    }
   ]
  },

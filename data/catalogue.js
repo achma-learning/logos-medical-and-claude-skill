@@ -18,7 +18,7 @@ window.LOGOS = [
     "px": "1719x1752"
    },
    "nb": {
-    "kb": 523.6
+    "kb": 526.8
    }
   }
  },
@@ -34,7 +34,7 @@ window.LOGOS = [
     "px": "900x920"
    },
    "nb": {
-    "kb": 205.5
+    "kb": 206.8
    }
   }
  },
@@ -50,7 +50,7 @@ window.LOGOS = [
     "px": "703x261"
    },
    "nb": {
-    "kb": 52.2
+    "kb": 52.4
    }
   }
  },
@@ -72,7 +72,7 @@ window.LOGOS = [
     "px": "2000x1300"
    },
    "nb": {
-    "kb": 14.9
+    "kb": 15.9
    }
   }
  },
@@ -94,7 +94,7 @@ window.LOGOS = [
     "px": "1657x1761"
    },
    "nb": {
-    "kb": 22.0
+    "kb": 23.2
    }
   }
  },
@@ -116,7 +116,7 @@ window.LOGOS = [
     "px": "1656x1760"
    },
    "nb": {
-    "kb": 48.6
+    "kb": 49.8
    }
   }
  },
@@ -132,7 +132,7 @@ window.LOGOS = [
     "px": "1955x2043"
    },
    "nb": {
-    "kb": 45.8
+    "kb": 46.5
    }
   }
  },
@@ -154,7 +154,7 @@ window.LOGOS = [
     "px": "1194x1092"
    },
    "nb": {
-    "kb": 24.0
+    "kb": 24.1
    }
   }
  },
@@ -176,7 +176,7 @@ window.LOGOS = [
     "px": "1736x1415"
    },
    "nb": {
-    "kb": 158.5
+    "kb": 159.6
    }
   }
  },
@@ -192,7 +192,7 @@ window.LOGOS = [
     "px": "875x199"
    },
    "nb": {
-    "kb": 28.6
+    "kb": 29.0
    }
   }
  },
@@ -208,7 +208,7 @@ window.LOGOS = [
     "px": "1564x288"
    },
    "nb": {
-    "kb": 102.9
+    "kb": 103.2
    }
   }
  },
@@ -224,7 +224,7 @@ window.LOGOS = [
     "px": "1209x193"
    },
    "nb": {
-    "kb": 54.4
+    "kb": 55.0
    }
   }
  },
@@ -246,7 +246,7 @@ window.LOGOS = [
     "px": "2399x864"
    },
    "nb": {
-    "kb": 216.3
+    "kb": 218.2
    }
   }
  },
@@ -268,7 +268,7 @@ window.LOGOS = [
     "px": "2399x864"
    },
    "nb": {
-    "kb": 196.8
+    "kb": 198.4
    }
   }
  },
@@ -290,7 +290,7 @@ window.LOGOS = [
     "px": "2463x608"
    },
    "nb": {
-    "kb": 195.5
+    "kb": 196.7
    }
   },
   "region": "tanger-tetouan-al-hoceima"
@@ -313,7 +313,7 @@ window.LOGOS = [
     "px": "2463x608"
    },
    "nb": {
-    "kb": 180.5
+    "kb": 181.4
    }
   },
   "region": "tanger-tetouan-al-hoceima"
@@ -336,7 +336,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 188.5
+    "kb": 189.5
    }
   },
   "region": "oriental"
@@ -359,7 +359,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 174.4
+    "kb": 175.2
    }
   },
   "region": "oriental"
@@ -382,7 +382,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 189.8
+    "kb": 191.0
    }
   },
   "region": "fes-meknes"
@@ -405,7 +405,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 175.6
+    "kb": 176.3
    }
   },
   "region": "fes-meknes"
@@ -428,7 +428,7 @@ window.LOGOS = [
     "px": "2412x608"
    },
    "nb": {
-    "kb": 193.1
+    "kb": 194.2
    }
   },
   "region": "rabat-sale-kenitra"
@@ -451,7 +451,7 @@ window.LOGOS = [
     "px": "2412x608"
    },
    "nb": {
-    "kb": 178.5
+    "kb": 179.3
    }
   },
   "region": "rabat-sale-kenitra"
@@ -474,7 +474,7 @@ window.LOGOS = [
     "px": "2371x606"
    },
    "nb": {
-    "kb": 193.3
+    "kb": 194.4
    }
   },
   "region": "beni-mellal-khenifra"
@@ -497,7 +497,7 @@ window.LOGOS = [
     "px": "2371x606"
    },
    "nb": {
-    "kb": 178.6
+    "kb": 179.4
    }
   },
   "region": "beni-mellal-khenifra"
@@ -520,7 +520,7 @@ window.LOGOS = [
     "px": "2409x608"
    },
    "nb": {
-    "kb": 192.5
+    "kb": 193.6
    }
   },
   "region": "casablanca-settat"
@@ -543,7 +543,7 @@ window.LOGOS = [
     "px": "2409x608"
    },
    "nb": {
-    "kb": 177.9
+    "kb": 178.7
    }
   },
   "region": "casablanca-settat"
@@ -566,7 +566,7 @@ window.LOGOS = [
     "px": "2347x606"
    },
    "nb": {
-    "kb": 191.7
+    "kb": 192.8
    }
   },
   "region": "marrakech-safi"
@@ -589,7 +589,7 @@ window.LOGOS = [
     "px": "2347x606"
    },
    "nb": {
-    "kb": 177.1
+    "kb": 177.9
    }
   },
   "region": "marrakech-safi"
@@ -612,7 +612,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 189.9
+    "kb": 190.9
    }
   },
   "region": "draa-tafilalet"
@@ -635,7 +635,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 175.5
+    "kb": 176.3
    }
   },
   "region": "draa-tafilalet"
@@ -658,7 +658,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 190.5
+    "kb": 191.6
    }
   },
   "region": "souss-massa"
@@ -681,7 +681,7 @@ window.LOGOS = [
     "px": "2342x606"
    },
    "nb": {
-    "kb": 176.1
+    "kb": 176.9
    }
   },
   "region": "souss-massa"
@@ -704,7 +704,7 @@ window.LOGOS = [
     "px": "2346x606"
    },
    "nb": {
-    "kb": 192.4
+    "kb": 193.5
    }
   },
   "region": "guelmim-oued-noun"
@@ -727,7 +727,7 @@ window.LOGOS = [
     "px": "2346x606"
    },
    "nb": {
-    "kb": 177.7
+    "kb": 178.5
    }
   },
   "region": "guelmim-oued-noun"
@@ -750,7 +750,7 @@ window.LOGOS = [
     "px": "2440x608"
    },
    "nb": {
-    "kb": 194.9
+    "kb": 196.1
    }
   },
   "region": "laayoune-sakia-el-hamra"
@@ -773,7 +773,7 @@ window.LOGOS = [
     "px": "2440x608"
    },
    "nb": {
-    "kb": 180.0
+    "kb": 180.9
    }
   },
   "region": "laayoune-sakia-el-hamra"
@@ -796,7 +796,7 @@ window.LOGOS = [
     "px": "2419x608"
    },
    "nb": {
-    "kb": 194.8
+    "kb": 195.9
    }
   },
   "region": "dakhla-oued-ed-dahab"
@@ -819,7 +819,7 @@ window.LOGOS = [
     "px": "2419x608"
    },
    "nb": {
-    "kb": 179.8
+    "kb": 180.7
    }
   },
   "region": "dakhla-oued-ed-dahab"
@@ -842,7 +842,7 @@ window.LOGOS = [
     "px": "1020x932"
    },
    "nb": {
-    "kb": 20.1
+    "kb": 20.2
    }
   }
  },
@@ -864,7 +864,7 @@ window.LOGOS = [
     "px": "1655x1349"
    },
    "nb": {
-    "kb": 92.6
+    "kb": 93.5
    }
   }
  },
@@ -880,7 +880,7 @@ window.LOGOS = [
     "px": "875x199"
    },
    "nb": {
-    "kb": 25.5
+    "kb": 25.9
    }
   }
  },
@@ -902,7 +902,29 @@ window.LOGOS = [
     "px": "3600x1677"
    },
    "nb": {
-    "kb": 361.6
+    "kb": 365.4
+   }
+  }
+ },
+ {
+  "id": "dmp-direction-medicament-pharmacie",
+  "element": "dmp",
+  "variante": "logo vertical",
+  "categorie": "ministere-sante",
+  "description": "Direction des Médicaments et de la Pharmacie (DMP, Ministère de la Santé) — sigle dMP + nom ; missions reprises par l'AMMPS (loi 10-22) — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 98.7
+   },
+   "pdf": {
+    "kb": 49.1
+   },
+   "png": {
+    "kb": 119.4,
+    "px": "2001x1100"
+   },
+   "nb": {
+    "kb": 76.4
    }
   }
  },
@@ -918,7 +940,7 @@ window.LOGOS = [
     "px": "724x863"
    },
    "nb": {
-    "kb": 116.4
+    "kb": 117.0
    }
   }
  },
@@ -934,7 +956,7 @@ window.LOGOS = [
     "px": "1004x498"
    },
    "nb": {
-    "kb": 93.3
+    "kb": 94.4
    }
   }
  },
@@ -950,7 +972,7 @@ window.LOGOS = [
     "px": "1044x202"
    },
    "nb": {
-    "kb": 44.8
+    "kb": 45.0
    }
   }
  },
@@ -966,7 +988,7 @@ window.LOGOS = [
     "px": "163x246"
    },
    "nb": {
-    "kb": 14.3
+    "kb": 14.4
    }
   }
  },
@@ -982,7 +1004,7 @@ window.LOGOS = [
     "px": "690x141"
    },
    "nb": {
-    "kb": 28.4
+    "kb": 28.5
    }
   }
  },
@@ -1014,7 +1036,7 @@ window.LOGOS = [
     "px": "1709x696"
    },
    "nb": {
-    "kb": 172.7
+    "kb": 174.0
    }
   }
  },
@@ -1036,7 +1058,7 @@ window.LOGOS = [
     "px": "2400x969"
    },
    "nb": {
-    "kb": 117.9
+    "kb": 120.3
    }
   }
  },
@@ -1052,7 +1074,7 @@ window.LOGOS = [
     "px": "1744x899"
    },
    "nb": {
-    "kb": 108.4
+    "kb": 109.6
    }
   }
  },
@@ -1068,7 +1090,7 @@ window.LOGOS = [
     "px": "345x159"
    },
    "nb": {
-    "kb": 16.8
+    "kb": 16.9
    }
   }
  },
@@ -1084,7 +1106,7 @@ window.LOGOS = [
     "px": "974x388"
    },
    "nb": {
-    "kb": 110.3
+    "kb": 110.7
    }
   }
  },
@@ -1106,7 +1128,7 @@ window.LOGOS = [
     "px": "949x1191"
    },
    "nb": {
-    "kb": 64.9
+    "kb": 67.1
    }
   }
  },
@@ -1125,7 +1147,7 @@ window.LOGOS = [
     "px": "2612x700"
    },
    "nb": {
-    "kb": 131.5
+    "kb": 134.7
    }
   }
  },
@@ -1147,7 +1169,7 @@ window.LOGOS = [
     "px": "1199x385"
    },
    "nb": {
-    "kb": 66.6
+    "kb": 68.1
    }
   }
  },
@@ -1169,7 +1191,29 @@ window.LOGOS = [
     "px": "1202x1204"
    },
    "nb": {
-    "kb": 136.4
+    "kb": 138.2
+   }
+  }
+ },
+ {
+  "id": "ordre-medecins-embleme-cnom",
+  "element": "ordre-medecins",
+  "variante": "emblème couronné, légende « الهيئة الوطنية للطبيبات والأطباء »",
+  "categorie": "organismes-sante",
+  "description": "Conseil National de l'Ordre des Médecins — emblème actuel (couronne, étoile à caducée sur fond vert, légende « الهيئة الوطنية للطبيبات والأطباء », sans cartouche « طبيب ») — vectoriel (vector.ma)",
+  "formats": {
+   "svg": {
+    "kb": 53.1
+   },
+   "pdf": {
+    "kb": 31.4
+   },
+   "png": {
+    "kb": 418.7,
+    "px": "1632x1548"
+   },
+   "nb": {
+    "kb": 220.3
    }
   }
  },
@@ -1178,14 +1222,90 @@ window.LOGOS = [
   "element": "ordre-medecins",
   "variante": "bandeau ar/fr",
   "categorie": "organismes-sante",
-  "description": "Ordre National des Médecins — bandeau ar/fr + armoiries",
+  "description": "Ordre National des Médecins — bandeau ar/tifinagh/fr + emblème · « المملكة المغربية / Royaume du Maroc »",
   "formats": {
    "png": {
-    "kb": 19.1,
-    "px": "586x81"
+    "kb": 100.1,
+    "px": "881x122"
    },
    "nb": {
-    "kb": 11.8
+    "kb": 51.8
+   }
+  }
+ },
+ {
+  "id": "onmd-embleme",
+  "element": "ordre-medecins-dentistes",
+  "variante": "emblème rond couleur",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes (ONMD, هيئة أطباء الأسنان الوطنية) — emblème rond rouge/vert, légende arabe + « ONMD » — vectoriel (vector.ma)",
+  "formats": {
+   "svg": {
+    "kb": 89.3
+   },
+   "pdf": {
+    "kb": 20.7
+   },
+   "png": {
+    "kb": 518.1,
+    "px": "2040x2040"
+   },
+   "nb": {
+    "kb": 304.8
+   }
+  }
+ },
+ {
+  "id": "onmd-embleme-turquoise",
+  "element": "ordre-medecins-dentistes",
+  "variante": "emblème rond turquoise",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes (ONMD) — emblème rond monochrome turquoise, traits blancs — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 318.6
+   },
+   "pdf": {
+    "kb": 156.5
+   },
+   "png": {
+    "kb": 416.8,
+    "px": "2000x2000"
+   },
+   "nb": {
+    "kb": 220.0
+   }
+  }
+ },
+ {
+  "id": "onmd-badge-fr",
+  "element": "ordre-medecins-dentistes",
+  "variante": "badge rond, légende française",
+  "categorie": "organismes-sante",
+  "description": "Ordre National des Médecins Dentistes du Maroc — badge rond, légende en français (rouge), anneau vert",
+  "formats": {
+   "png": {
+    "kb": 196.6,
+    "px": "400x400"
+   },
+   "nb": {
+    "kb": 78.2
+   }
+  }
+ },
+ {
+  "id": "onmd-entete-trilingue",
+  "element": "ordre-medecins-dentistes",
+  "variante": "en-tête trilingue (fr/en · emblème · ar/tifinagh)",
+  "categorie": "organismes-sante",
+  "description": "ONMD — en-tête horizontal : « Royaume du Maroc / Kingdom of Morocco · Ordre National des Médecins Dentistes / National Order of Dentists » + emblème + arabe/tifinagh",
+  "formats": {
+   "png": {
+    "kb": 79.5,
+    "px": "1123x329"
+   },
+   "nb": {
+    "kb": 49.7
    }
   }
  },
@@ -1207,7 +1327,7 @@ window.LOGOS = [
     "px": "1190x1190"
    },
    "nb": {
-    "kb": 98.4
+    "kb": 99.9
    }
   }
  },
@@ -1229,7 +1349,7 @@ window.LOGOS = [
     "px": "1199x852"
    },
    "nb": {
-    "kb": 44.6
+    "kb": 45.1
    }
   }
  },
@@ -1251,7 +1371,7 @@ window.LOGOS = [
     "px": "1160x1224"
    },
    "nb": {
-    "kb": 108.3
+    "kb": 109.3
    }
   }
  },
@@ -1273,7 +1393,7 @@ window.LOGOS = [
     "px": "930x1205"
    },
    "nb": {
-    "kb": 60.8
+    "kb": 61.6
    }
   }
  },
@@ -1295,7 +1415,7 @@ window.LOGOS = [
     "px": "560x1201"
    },
    "nb": {
-    "kb": 55.2
+    "kb": 56.0
    }
   }
  },
@@ -1317,7 +1437,7 @@ window.LOGOS = [
     "px": "725x1185"
    },
    "nb": {
-    "kb": 117.9
+    "kb": 119.7
    }
   }
  },
@@ -1333,7 +1453,7 @@ window.LOGOS = [
     "px": "928x417"
    },
    "nb": {
-    "kb": 51.3
+    "kb": 51.6
    }
   }
  },
@@ -1349,7 +1469,7 @@ window.LOGOS = [
     "px": "919x455"
    },
    "nb": {
-    "kb": 56.8
+    "kb": 57.0
    }
   }
  },
@@ -1368,7 +1488,7 @@ window.LOGOS = [
     "px": "2040x397"
    },
    "nb": {
-    "kb": 53.5
+    "kb": 54.2
    }
   }
  },
@@ -1390,7 +1510,7 @@ window.LOGOS = [
     "px": "1202x593"
    },
    "nb": {
-    "kb": 33.5
+    "kb": 33.8
    }
   }
  },
@@ -1409,7 +1529,7 @@ window.LOGOS = [
     "px": "1629x603"
    },
    "nb": {
-    "kb": 149.9
+    "kb": 151.0
    }
   }
  },
@@ -1428,7 +1548,51 @@ window.LOGOS = [
     "px": "1632x592"
    },
    "nb": {
-    "kb": 130.7
+    "kb": 132.0
+   }
+  }
+ },
+ {
+  "id": "pharmacie-enseigne",
+  "element": "pharmacie",
+  "variante": "enseigne verte",
+  "categorie": "autres",
+  "description": "Enseigne « PHARMACIE » — panneau vert, texte blanc, filet blanc et cadre noir — vectorisé (tracé)",
+  "formats": {
+   "svg": {
+    "kb": 63.5
+   },
+   "pdf": {
+    "kb": 27.8
+   },
+   "png": {
+    "kb": 46.5,
+    "px": "2000x536"
+   },
+   "nb": {
+    "kb": 25.4
+   }
+  }
+ },
+ {
+  "id": "croissant-croix-sante",
+  "element": "symbole-croissant-croix",
+  "variante": "rouge",
+  "categorie": "autres",
+  "description": "Symbole santé / secours générique : croissant + croix rouges (#be1e2d) — vectoriel (géométrie reconstruite : 2 cercles + 2 rectangles). Ne pas confondre avec le logo du Croissant-Rouge Marocain",
+  "formats": {
+   "svg": {
+    "kb": 0.3
+   },
+   "pdf": {
+    "kb": 1.3
+   },
+   "png": {
+    "kb": 48.6,
+    "px": "1602x1443"
+   },
+   "nb": {
+    "kb": 29.4
    }
   }
  },
@@ -1444,7 +1608,7 @@ window.LOGOS = [
     "px": "336x366"
    },
    "nb": {
-    "kb": 8.7
+    "kb": 9.1
    }
   }
  },
@@ -1460,7 +1624,7 @@ window.LOGOS = [
     "px": "341x428"
    },
    "nb": {
-    "kb": 43.5
+    "kb": 43.8
    }
   }
  },
@@ -1498,7 +1662,7 @@ window.LOGOS = [
     "px": "2000x1333"
    },
    "nb": {
-    "kb": 23.5
+    "kb": 23.8
    }
   }
  },
@@ -1520,7 +1684,7 @@ window.LOGOS = [
     "px": "822x1600"
    },
    "nb": {
-    "kb": 151.4
+    "kb": 154.5
    }
   }
  },
@@ -1542,7 +1706,7 @@ window.LOGOS = [
     "px": "1992x1992"
    },
    "nb": {
-    "kb": 266.3
+    "kb": 270.1
    }
   }
  },
@@ -1564,7 +1728,7 @@ window.LOGOS = [
     "px": "2000x2000"
    },
    "nb": {
-    "kb": 181.4
+    "kb": 184.0
    }
   }
  },
@@ -1586,7 +1750,7 @@ window.LOGOS = [
     "px": "2924x498"
    },
    "nb": {
-    "kb": 93.3
+    "kb": 94.9
    }
   }
  },
@@ -1608,7 +1772,7 @@ window.LOGOS = [
     "px": "2000x2000"
    },
    "nb": {
-    "kb": 251.1
+    "kb": 254.6
    }
   }
  },
@@ -1630,7 +1794,7 @@ window.LOGOS = [
     "px": "976x1400"
    },
    "nb": {
-    "kb": 130.0
+    "kb": 132.6
    }
   }
  }
