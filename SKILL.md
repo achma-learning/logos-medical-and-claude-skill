@@ -1,6 +1,6 @@
 ---
 name: logos-officiels-maroc
-description: Bibliothèque de 86 logos marocains optimisés (PNG transparent + SVG/PDF si disponibles) — armoiries, drapeau et carte du Maroc, Région Marrakech-Safi (logo, drapeau) et armoiries de la ville de Marrakech, Ministère de la Santé / MSPS (+ 12 directions régionales), CHU Mohammed VI et Hôpital Ibn Tofail, FMPM, Université Cadi Ayyad, associations AMIMA (médecins internes) et ALMOQUIM (médecins résidents) de Marrakech, OMS/WHO, Ordres des Médecins et des Dentistes, Croissant-Rouge, Centre de Transfusion Sanguine, Fondation Mohammed V, FAR et Hôpital Militaire Avicenne de Marrakech — avec un script qui remet le logo demandé en PNG téléchargeable, plus les générateurs PDF des formulaires de la Préfecture de Marrakech (cessation/reprise de service, note de stage 5ème année). À utiliser DÈS que l'utilisateur demande, cite ou a besoin d'un logo, d'un emblème, des armoiries, d'un en-tête officiel, d'une page de garde, d'une attestation, d'un formulaire ou d'une lettre à en-tête — même s'il a joint son propre fichier.
+description: Bibliothèque de 88 logos marocains optimisés (PNG transparent + SVG/PDF si disponibles) — armoiries, drapeau et carte du Maroc, Région Marrakech-Safi (logo, drapeau) et armoiries de la ville de Marrakech, Ministère de la Santé / MSPS (+ 12 directions régionales), CHU Mohammed VI et Hôpital Ibn Tofail, FMPM, Université Cadi Ayyad, associations AMIMA (médecins internes) et ALMOQUIM (médecins résidents) de Marrakech, OMS/WHO, Ordres des Médecins et des Dentistes, Croissant-Rouge, Centre de Transfusion Sanguine, Fondation Mohammed V, FAR et Hôpital Militaire Avicenne de Marrakech — avec un script qui remet le logo demandé en PNG téléchargeable, plus les générateurs PDF des formulaires de la Préfecture de Marrakech (cessation/reprise de service, note de stage 5ème année). À utiliser DÈS que l'utilisateur demande, cite ou a besoin d'un logo, d'un emblème, des armoiries, d'un en-tête officiel, d'une page de garde, d'une attestation, d'un formulaire ou d'une lettre à en-tête — même s'il a joint son propre fichier.
 ---
 
 # Logos officiels marocains + formulaires MS Marrakech
@@ -84,6 +84,7 @@ Chaque entrée = un **élément** (organisme) + une **variante** ; un élément 
 | ministere-sante | vertical trilingue — noir & blanc | `msps-logo-vertical-nb` | svg, pdf, png 1655x1349 |
 | ministere-sante | horizontal trilingue — noir & blanc | `msps-logo-horizontal-nb` | png 875x199 |
 | dmp | logo vertical | `dmp-direction-medicament-pharmacie` | svg, pdf, png 2001x1100 |
+| ministere-sante | bandeau Direction des Ressources Humaines (DRH), vectoriel | `msps-drh-entete` | svg, pdf, png 3600x1677 |
 
 ### Directions Régionales MSPS (12 régions, couleur + N&B)
 
@@ -144,6 +145,7 @@ En-tête « Royaume du Maroc / Ministère de la Santé / et de la Protection soc
 |---|---|---|---|
 | almoquim | badge rond | `almoquim-association-medecins-residents-marrakech` | svg, pdf, png 2000x2000 |
 | amima | badge rond | `amima-association-medecins-internes-marrakech` | svg, pdf, png 2000x2000 |
+| amima | en-tête horizontal ar/fr | `amima-entete-horizontal` | svg, pdf, png 2924x498 |
 
 ### International
 
@@ -189,6 +191,20 @@ En-tête « Royaume du Maroc / Ministère de la Santé / et de la Protection soc
 | ministere-jeunesse-culture-communication | blanc, fond sombre | `ministere-jeunesse-culture-communication` | svg, png 1632x592 |
 | pharmacie | enseigne verte | `pharmacie-enseigne` | svg, pdf, png 2000x536 |
 | symbole-croissant-croix | rouge | `croissant-croix-sante` | svg, pdf, png 1602x1443 |
+
+## Polices des en-têtes officiels (reconstruction vectorielle haute fidélité)
+
+Polices identifiées sur les en-têtes MSPS récents (comparaison glyphe par glyphe), fournies dans `assets/polices/` (OFL) :
+
+| Langue | Police | Notes |
+|---|---|---|
+| Français | **Inter** Bold (« Royaume du Maroc »), Regular (ministère, direction) | ministère : interlettrage ≈ −38/1000 em ; direction : ≈ +20/1000 em |
+| Arabe (bloc MS) | **Noto Kufi Arabic** SemiBold (1re ligne), Regular | successeur de Droid Arabic Kufi ; justifier par kashida (ـ) ; « والحمايةالاجتماعية » sans espace comme l'original |
+| Arabe (direction) | **Tajawal** Regular | |
+| Tifinagh | **Noto Sans Tifinagh** au dessin IRCAM | ⵣ dessiné comme ⴳ (X à barre haute), ⵃ redessiné « )–( » ; fûts amincis (~1,3 px sur 3500 px) |
+
+Outils : `scripts/texte_vectoriel.py` (texte → chemins SVG avec HarfBuzz/fontTools, amincissement géométrique shapely) et `scripts/entete_msps_drh.py` (modèle complet : chaque ligne ajustée sur sa boîte d'encre mesurée, armoiries vectorielles). Dépendances : `pip install --break-system-packages uharfbuzz fonttools shapely cairosvg`.
+Pour un nouvel en-tête : mesurer les boîtes d'encre des lignes sur l'original, réutiliser ces polices, comparer en superposition avant d'ajouter.
 
 ## Optimisation appliquée (et pour tout nouveau logo)
 

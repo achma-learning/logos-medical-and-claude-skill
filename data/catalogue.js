@@ -885,6 +885,28 @@ window.LOGOS = [
   }
  },
  {
+  "id": "msps-drh-entete",
+  "element": "ministere-sante",
+  "variante": "bandeau Direction des Ressources Humaines",
+  "categorie": "ministere-sante",
+  "description": "En-tête MSPS + Direction des Ressources Humaines (tifinagh · armoiries · arabe ; Royaume du Maroc ; Ministère de la Santé et de la Protection Sociale ; Direction des Ressources Humaines / مديرية الموارد البشرية) — reconstruit en vectoriel d'après une présentation officielle DRH (déc. 2026) : polices identifiées (Inter, Noto Kufi Arabic, Tajawal, Noto Sans Tifinagh style IRCAM), armoiries vectorielles",
+  "formats": {
+   "svg": {
+    "kb": 591.1
+   },
+   "pdf": {
+    "kb": 246.4
+   },
+   "png": {
+    "kb": 640.2,
+    "px": "3600x1677"
+   },
+   "nb": {
+    "kb": 365.4
+   }
+  }
+ },
+ {
   "id": "dmp-direction-medicament-pharmacie",
   "element": "dmp",
   "variante": "logo vertical",
@@ -1707,6 +1729,28 @@ window.LOGOS = [
    },
    "nb": {
     "kb": 184.0
+   }
+  }
+ },
+ {
+  "id": "amima-entete-horizontal",
+  "element": "amima",
+  "variante": "en-tête horizontal ar/fr",
+  "categorie": "associations",
+  "description": "A.M.I.M.A — en-tête horizontal : badge rond + nom en arabe (جمعية الأطباء الداخليين بمراكش), filet rouge, nom en français (Association des Médecins Internes de Marrakech) — reconstruit en vectoriel d’après un communiqué (déc. 2026) : polices Noto Kufi Arabic et Dosis",
+  "formats": {
+   "svg": {
+    "kb": 209.6
+   },
+   "pdf": {
+    "kb": 77.9
+   },
+   "png": {
+    "kb": 168.3,
+    "px": "2924x498"
+   },
+   "nb": {
+    "kb": 94.9
    }
   }
  },

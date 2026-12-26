@@ -16,3 +16,5 @@ Sources habituelles (dans cet ordre) : site officiel de l'organisme → [vector.
 | [x] | — | ordre-medecins-dentistes | `onmd-embleme` (SVG vector.ma), `onmd-embleme-turquoise` (vectorisé), `onmd-badge-fr`, `onmd-entete-trilingue` | Source : images fournies par l'utilisateur ; emblèmes ronds vectorisés (tracé). Ajouté le 2026-12-16. Manque : version vectorielle officielle du badge à légende française. |
 | [x] | — | ordre-medecins | `ordre-medecins-embleme-cnom` (vectoriel vector.ma) ; `ordre-medecins-bandeau` remplacé par une copie plus nette (881×122) | Ajouté le 2026-12-16. |
 | [x] | — | dmp, pharmacie, symbole-croissant-croix | `dmp-direction-medicament-pharmacie`, `pharmacie-enseigne` (vectorisés), `croissant-croix-sante` (géométrie reconstruite) | Images fournies par l'utilisateur. Ajouté le 2026-12-16. |
+| [x] | — | amima | `amima-entete-horizontal` | En-tête horizontal ar/fr, reconstruit en vectoriel d’après un communiqué scanné (pas le fichier original de l’association). Ajouté le 2026-12-24. |
+| [x] | — | ministere-sante | `msps-drh-entete` | Repris de la skill installée (absent du dépôt), avec polices et scripts. Ajouté le 2026-12-24. |
