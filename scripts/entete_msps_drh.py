@@ -6,7 +6,10 @@ Polices identifiées :
   arabe MS  : Noto Kufi Arabic (successeur de Droid Arabic Kufi)
   arabe DRH : Tajawal
   français  : Inter (Bold / Regular resserré)
-Usage : entete_msps_drh.py <armoiries.svg> <sortie.svg>
+Usage : entete_msps_drh.py <armoiries.svg> <sortie.svg> [--msps-maroc]
+  --msps-maroc : en-tête du ministère seul (sans le bloc DRH), logo `msps-maroc` ; détails relevés sur
+  l'image d'en-tête d'une liste officielle du MSPS (PDF, déc. 2026) : 1re ligne tifinagh grasse, filets
+  bleu vif, encre #231f20, kashida dans « الاجتمـاعية ».
 (armoiries : assets/logos/royaume/armoiries-maroc.svg ; modèle pour reconstruire d'autres en-têtes)
 """
 import re, sys
@@ -17,8 +20,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from texte_vectoriel import Font, FlatPen, eroded_d
 
 ARM, OUT = sys.argv[1:3]
+MAROC = "--msps-maroc" in sys.argv[3:]
 F = os.path.join(os.path.dirname(__file__), "..", "assets", "polices") + "/"
-INK, RULE, SEP = "#252827", "#558dae", "#7a8c94"
+INK, RULE, SEP = ("#231f20", "#2786c5", None) if MAROC else ("#252827", "#558dae", "#7a8c94")
 
 tif = Font(F + "NotoSansTifinagh-Regular.ttf")
 kufiB = Font(F + "NotoKufiArabic-SemiBold.ttf")
@@ -92,13 +96,20 @@ def tifinagh(line, box, thin):
 TIF = [("ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⵍⵎⵖⵔⵉⴱ", (341, 138, 1386, 240)),
        ("ⵜⴰⵎⴰⵡⴰⵙⵜ ⵍ ⵜⴷⵓⵙⵉ", (339, 310, 1383, 411)),     # « ⵍ » : tel que dessiné dans l'original
        ("ⴷ ⵓⵃⵔⴰⵣ ⴰⵏⴰⵎⵓⵏ", (341, 475, 1384, 576))]
-for line, box in TIF:
-    tifinagh(line, box, 1.3)
+if MAROC:           # lignes légèrement plus larges que sur l'en-tête DRH
+    TIF = [(t, (b[0], b[1], 1398, b[3])) for t, b in TIF]
+GRAS = 4.0          # msps-maroc : 1re ligne épaissie (érosion négative), boîte réduite d'autant
+for i, (line, box) in enumerate(TIF):
+    if MAROC and i == 0:
+        tifinagh(line, (box[0] + GRAS, box[1] + GRAS, box[2] - GRAS, box[3] - GRAS), -GRAS)
+    else:
+        tifinagh(line, box, 0.0 if MAROC else 1.3)
 
 # --- Arabe MS (Noto Kufi), justifié par kashida comme l'original
-fit(kufiB, "المملكـــة المغربيـــة", (2181, 101, 3194, 235))
-fit(kufiR, "وزارة الصـــــــحـــــــة", (2182, 292, 3195, 430))
-fit(kufiR, "والحمايةالاجتماعية", (2180, 465, 3194, 589))
+ESP = "\u2009" if MAROC else " "      # msps-maroc : espace fine entre les mots
+fit(kufiB, f"المملكـــة{ESP}المغربيـــة", (2181, 101, 3194, 235))
+fit(kufiR, f"وزارة{ESP}الصــــــحــــــــة" if MAROC else "وزارة الصـــــــحـــــــة", (2182, 292, 3195, 430))
+fit(kufiR, "والحمايةالاجتمـاعية" if MAROC else "والحمايةالاجتماعية", (2180, 465, 3194, 589))
 
 # --- Armoiries vectorielles
 arm = open(ARM, encoding="utf-8").read()
@@ -106,8 +117,8 @@ vb = re.search(r'viewBox="([^"]+)"', arm).group(1)
 inner = re.sub(r"^.*?<svg[^>]*>", "", arm, flags=re.S)
 inner = re.sub(r"</svg>\s*$", "", inner.strip())
 _, _, vw, vh = map(float, vb.split())
-H = 588; W = H * vw / vh
-parts.append(f'<svg x="{1781.5 - W / 2:.1f}" y="36" width="{W:.1f}" height="{H}" viewBox="{vb}">{inner}</svg>')
+H = 562 if MAROC else 588; W = H * vw / vh
+parts.append(f'<svg x="{1781.5 - W / 2:.1f}" y="{330 - H // 2}" width="{W:.1f}" height="{H}" viewBox="{vb}">{inner}</svg>')
 
 # --- Royaume du Maroc + filets bleus, Ministère…
 fit(interB, "Royaume du Maroc", (1097, 699, 2428, 834), track=True)
@@ -116,13 +127,14 @@ for a, b in [(341, 983), (2558, 3198)]:
 fit(interR, "Ministère de la Santé et de la Protection Sociale", (340, 899, 3204, 1007), track=True)
 
 # --- Bloc DRH
-fit(interR, "Direction des", (332, 1223, 1199, 1326), track=True)
-fit(interR, "Ressources Humaines", (39, 1387, 1494, 1491), track=True)
-parts.append(f'<rect x="1757" y="1168" width="10" height="431" fill="{SEP}"/>')
-fit(taj, "مديرية الموارد البشرية", (2051, 1219, 3470, 1361))
-tifinagh("ⵜⴰⵎⵀⵍⴰ ⵏ ⵉⵙⵓⴳⴰⵎ ⵉⵏⵃⴳⴰⵏⵏ", (2025, 1392, 3490, 1493), 0.0)
+if not MAROC:
+    fit(interR, "Direction des", (332, 1223, 1199, 1326), track=True)
+    fit(interR, "Ressources Humaines", (39, 1387, 1494, 1491), track=True)
+    parts.append(f'<rect x="1757" y="1168" width="10" height="431" fill="{SEP}"/>')
+    fit(taj, "مديرية الموارد البشرية", (2051, 1219, 3470, 1361))
+    tifinagh("ⵜⴰⵎⵀⵍⴰ ⵏ ⵉⵙⵓⴳⴰⵎ ⵉⵏⵃⴳⴰⵏⵏ", (2025, 1392, 3490, 1493), 0.0)
 
-VB = (0, 0, 3531, 1639)
+VB = (311, 20, 2922, 1016) if MAROC else (0, 0, 3531, 1639)
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
        f'viewBox="{" ".join(map(str, VB))}" width="{VB[2]}" height="{VB[3]}">\n' + "\n".join(parts) + "\n</svg>\n")
 open(OUT, "w", encoding="utf-8").write(svg)
