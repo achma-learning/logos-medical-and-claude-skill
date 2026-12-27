@@ -1,6 +1,6 @@
 # logos-officiels-maroc
 
-Skill Claude : bibliothèque de **88 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
+Skill Claude : bibliothèque de **90 logos officiels marocains** (PNG transparent + SVG/PDF vectoriels quand disponibles) et générateurs PDF des formulaires de la Préfecture de Marrakech.
 
 ![catalogue](assets/catalogue.png)
 
@@ -57,6 +57,8 @@ CONTEXT.md               contexte du projet pour les assistants IA
 | `msps-entete-royaume` | Bandeau d'en-tête : Royaume du Maroc / Ministère de la Santé et de la Protection sociale + armoiries | png |
 | `msps-entete-trilingue-centre` | En-tête MSPS : tifinagh à gauche, armoiries au centre, arabe à droite, « Royaume du Maroc » entre deux filets puis « Ministère de la Santé et de la Protection Sociale » sur toute la largeur — reconstruit à partir d'un scan (texte vectorisé, armoiries vectorielles) | pdf, png, svg |
 | `msps-entete-trilingue-centre-nb` | Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-entete-trilingue-centre — pour impression N&B, fond transparent, vectorielle | pdf, png, svg |
+| `msps-maroc` | MSPS Maroc — en-tête officiel récent (tifinagh · armoiries · arabe ; « Royaume du Maroc » entre deux filets bleus ; « Ministère de la Santé et de la Protection Sociale ») — reconstruit en vectoriel d'après l'en-tête d'une liste officielle du MSPS (PDF, déc. 2026) : polices Inter, Noto Kufi Arabic, Noto Sans Tifinagh, armoiries vectorielles | pdf, png, svg |
+| `msps-maroc-nb` | Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-maroc — pour impression N&B, fond transparent, vectorielle | pdf, png, svg |
 | `msps-drh-entete` | En-tête MSPS + Direction des Ressources Humaines (tifinagh · armoiries · arabe ; Royaume du Maroc ; Ministère de la Santé et de la Protection Sociale ; Direction des Ressources Humaines / مديرية الموارد البشرية) — reconstruit en vectoriel d'après une présentation officielle DRH (déc. 2026) : polices identifiées (Inter, Noto Kufi Arabic, Tajawal, Noto Sans Tifinagh style IRCAM), armoiries vectorielles | pdf, png, svg |
 | `ms-embleme-nb` | Emblème du Ministère de la Santé en niveaux de gris (impression N&B, fond transparent) — même rendu que le formulaire cessation/reprise | pdf, png, svg |
 | `msps-logo-vertical-nb` | Logo MSPS vertical trilingue en niveaux de gris (impression N&B, fond transparent) | pdf, png, svg |

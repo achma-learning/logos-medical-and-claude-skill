@@ -18,3 +18,4 @@ Sources habituelles (dans cet ordre) : site officiel de l'organisme → [vector.
 | [x] | — | dmp, pharmacie, symbole-croissant-croix | `dmp-direction-medicament-pharmacie`, `pharmacie-enseigne` (vectorisés), `croissant-croix-sante` (géométrie reconstruite) | Images fournies par l'utilisateur. Ajouté le 2026-12-16. |
 | [x] | — | amima | `amima-entete-horizontal` | En-tête horizontal ar/fr, reconstruit en vectoriel d’après un communiqué scanné (pas le fichier original de l’association). Ajouté le 2026-12-24. |
 | [x] | — | ministere-sante | `msps-drh-entete` | Repris de la skill installée (absent du dépôt), avec polices et scripts. Ajouté le 2026-12-24. |
+| [x] | — | ministere-sante | `msps-maroc` (+ N&B `msps-maroc-nb`) | Source : image d’en-tête (350 px) d’une liste officielle MSPS en PDF, reconstruite en vectoriel par `scripts/entete_msps_drh.py --msps-maroc` ; N&B par `scripts/nb_svg.py` (gamma 1.8). Ajouté le 2026-12-27. |

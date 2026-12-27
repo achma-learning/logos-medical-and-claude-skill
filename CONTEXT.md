@@ -2,7 +2,7 @@
 _Last synced: 2026-12-16 @ 1311a59 (+ ONMD)_
 
 ## 1. What This Is (Plain English)
-- **In one sentence:** a Claude skill that keeps 88 cleaned-up official Moroccan logos (kingdom, Ministry of Health and its 12 regional directorates, CHU Marrakech, FMPM, the dentists' Order ONMD, WHO…) and hands the one you ask for back as a transparent PNG. It can also print two Marrakech Prefecture admin forms as PDFs, and the repo doubles as a searchable logo **website** (works offline and online, on GitHub Pages).
+- **In one sentence:** a Claude skill that keeps 90 cleaned-up official Moroccan logos (kingdom, Ministry of Health and its 12 regional directorates, CHU Marrakech, FMPM, the dentists' Order ONMD, WHO…) and hands the one you ask for back as a transparent PNG. It can also print two Marrakech Prefecture admin forms as PDFs, and the repo doubles as a searchable logo **website** (works offline and online, on GitHub Pages).
 - **Why it exists:** I keep needing these logos for letterheads, title pages, attestations and forms. Hunting for them online each time and cleaning off white backgrounds is a waste.
 - **Who uses it:** me, plus anyone I share the skill or repo with (medical students and residents in Marrakech). Public GitHub repo, MIT licence (`LICENSE`). The logos still belong to their institutions (`README.md`, "Avertissement").
 - **Vibe:** a polished personal tool. It's small, but the catalogue has to stay accurate because Claude trusts it blindly.
@@ -72,6 +72,7 @@ _Last synced: 2026-12-16 @ 1311a59 (+ ONMD)_
 - **2026-12-16 (bis):** added `dmp-direction-medicament-pharmacie` (ministere-sante; DMP's role passed to the AMMPS under law 10-22, so it's mostly for older documents), `pharmacie-enseigne` and `croissant-croix-sante` (autres), for 86 logos. DMP and the sign are traced (upscaled ×5 first). The crescent+cross was rebuilt by hand as exact geometry (2 fitted circles + 2 rectangles, 7-line SVG; no pixel differs from the source by more than 0.5 alpha) — a good method for any purely geometric logo.
 - **2026-12-24:** added `amima-entete-horizontal` (vector rebuild from a scanned AMIMA letterhead: Noto Kufi Arabic + Dosis) and synced `msps-drh-entete` from the installed skill, with its fonts (`assets/polices/`) and scripts (`scripts/texte_vectoriel.py`, `scripts/entete_msps_drh.py`), for 80 logos.
 - **2026-12-26:** merged both branches (ONMD/CNOM/pharmacy logos and the AMIMA + DRH headers), 88 logos in total.
+- **2026-12-27:** added `msps-maroc` + `msps-maroc-nb`, for 90 logos. Vector rebuild of the 350 px header image in an official MSPS PDF, made with `scripts/entete_msps_drh.py --msps-maroc` (the flag leaves the DRH output unchanged). Same layout as `msps-entete-trilingue-centre`, but a distinct variant: Inter instead of Arial-like Latin, blue rules, light Tifinagh on lines 2–3. The coat of arms is the library vector, more detailed than the simplified drawing in the PDF.
 - **Working on now:** keeping the repo as a shareable backup of the skill.
 - **Next up:** Re-upload `dist/logos-officiels-maroc.zip` to Claude. Fill `to-add.md` with the logos that are still missing (currently empty).
 

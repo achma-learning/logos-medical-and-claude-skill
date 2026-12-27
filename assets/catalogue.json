@@ -260,6 +260,50 @@
   ]
  },
  {
+  "element": "ministere-sante",
+  "variante": "MSPS Maroc, filets bleus",
+  "id": "msps-maroc",
+  "categorie": "ministere-sante",
+  "description": "MSPS Maroc — en-tête officiel récent (tifinagh · armoiries · arabe ; « Royaume du Maroc » entre deux filets bleus ; « Ministère de la Santé et de la Protection Sociale ») — reconstruit en vectoriel d'après l'en-tête d'une liste officielle du MSPS (PDF, déc. 2026) : polices Inter, Noto Kufi Arabic, Noto Sans Tifinagh, armoiries vectorielles",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-maroc.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-maroc.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-maroc.png",
+    "format": "png",
+    "px": "3000x1043"
+   }
+  ]
+ },
+ {
+  "element": "ministere-sante",
+  "variante": "MSPS Maroc N&B",
+  "id": "msps-maroc-nb",
+  "categorie": "ministere-sante",
+  "description": "Version noir et blanc (niveaux de gris assombris, gamma 1.8) de msps-maroc — pour impression N&B, fond transparent, vectorielle",
+  "fichiers": [
+   {
+    "fichier": "assets/logos/ministere-sante/msps-maroc-nb.svg",
+    "format": "svg"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-maroc-nb.pdf",
+    "format": "pdf"
+   },
+   {
+    "fichier": "assets/logos/ministere-sante/msps-maroc-nb.png",
+    "format": "png",
+    "px": "3000x1043"
+   }
+  ]
+ },
+ {
   "element": "msps-direction-regionale",
   "variante": "Direction Régionale Tanger-Tétouan-Al Hoceïma",
   "id": "msps-direction-regionale-tanger-tetouan-al-hoceima",
